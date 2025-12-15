@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://umkf2k7skegc"]
+
+[ext_resource type="Resource" uid="uid://cfuthwuxgd71u" path="res://data/effects/thunder_drop0.tres" id="1_g5cmm"]
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_vdx1v"]
+[ext_resource type="Resource" uid="uid://cepsgsf5m20ha" path="res://data/effects/thunder_drop1.tres" id="2_5dapn"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_7bcgh"]
+[ext_resource type="Texture2D" uid="uid://bpeax3n2qlj2m" path="res://img/icons/skills/lightning_attack.png" id="3_aphwk"]
+
+[resource]
+script = ExtResource("2_7bcgh")
+c_name = "Thunder Drop"
+id = ""
+description = "One foe: Heavy physical lightning damage + Paralysis (3 turns)
+[HIT: 100%/40%]"
+is_basic_attack = false
+icon = ExtResource("3_aphwk")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 20
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 0
+effects = Array[ExtResource("1_vdx1v")]([ExtResource("1_g5cmm"), ExtResource("2_5dapn")])
+can_target_dead = false
+skips_effects_on_miss = true
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 0
+damage_type = 0
+notes = ""
+music_override = ""

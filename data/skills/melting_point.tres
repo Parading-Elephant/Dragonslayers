@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=11 format=3 uid="uid://cq7ljtwxfijyh"]
+
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_dei0c"]
+[ext_resource type="Script" uid="uid://bprqqan3gwgq1" path="res://data/resource_bases/skill_effects/damage_effect.gd" id="1_o7kc1"]
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_yr7tm"]
+[ext_resource type="Script" uid="uid://1kijnnragb0e" path="res://data/resource_bases/skill_effects/state_effect.gd" id="2_5jwlp"]
+[ext_resource type="Texture2D" uid="uid://cdolfkk0tggn7" path="res://img/icons/states/pdef_down.png" id="3_o68kg"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="4_e0hgw"]
+[ext_resource type="Texture2D" uid="uid://b8dldswfkl8ql" path="res://img/icons/items/empty.png" id="6_rawp6"]
+
+[sub_resource type="Resource" id="Resource_d8jea"]
+script = ExtResource("1_o7kc1")
+damage_formula = 0
+user_patk_weight = 0.0
+user_matk_weight = 2.5
+target_pdef_weight = 0.0
+target_mdef_weight = 1.25
+flat_damage = 0
+percentile_damage = 0.0
+can_miss = true
+base_accuracy = 0
+element = 2
+damage_type = 2
+eff_phylum = 0
+damage_capped_to_hp = false
+double_damage_vs_inactionable = false
+double_damage_vs_hasnt_acted = false
+lost_hp_mult = 0.0
+c_name = ""
+notes = ""
+has_animation = true
+animation = "atk_fire"
+targeting_type = 0
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""
+
+[sub_resource type="Resource" id="Resource_784v2"]
+script = ExtResource("4_e0hgw")
+c_name = "P.DEF—"
+id = "pdef_down"
+is_indefinite = false
+base_turns = 3
+type = 2
+ailment_subtype = 0
+icon = ExtResource("3_o68kg")
+is_hidden = false
+hide_duration = false
+ends_on_death = true
+ends_on_damage_taken = false
+ends_on_action_taken = false
+stackable = false
+irremovable = false
+modifies_stats = true
+prevents_action = false
+prevents_targeting_enemies = false
+prevents_targeting_allies = false
+blocks_buffs = false
+flat_damage_at_end_of_turn = false
+percentile_damage_at_end_of_turn = false
+flat_healing_at_end_of_turn = false
+percentile_healing_at_end_of_turn = false
+prevents_healing = false
+reduces_priority = false
+prevents_skill_use = false
+prevents_item_use = false
+triggers_effect = false
+is_defeated = false
+required_allies_with_same_state = 0
+magnitude = 0
+outgoing_pdmg_mod = 1.0
+incoming_pdmg_mod = 1.4
+outgoing_mdmg_mod = 1.0
+incoming_mdmg_mod = 1.0
+spd_mod = 1.0
+hit_mod = 0
+eva_mod = 0
+a_eva_mod = 0
+outgoing_healing_mod = 1.0
+incoming_healing_mod = 1.0
+effect_trigger = 0
+
+[sub_resource type="Resource" id="Resource_u0fkq"]
+script = ExtResource("2_5jwlp")
+type = 1
+can_miss = false
+is_indefinite = false
+base_turns = 3
+state = SubResource("Resource_784v2")
+base_accuracy = 100
+ailment_resistance_type = 0
+magnitude_formula = 0
+flat_magnitude = 0
+matk_weight = 0.0
+c_name = ""
+notes = ""
+has_animation = true
+animation = "debuff"
+targeting_type = 0
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""
+
+[resource]
+script = ExtResource("1_dei0c")
+c_name = "Melting Point"
+id = ""
+description = "(Enemy) Fire damage + P.DEF— (3 turns)
+[HIT: 110%]"
+is_basic_attack = false
+icon = ExtResource("6_rawp6")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 12
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 0
+effects = Array[ExtResource("1_yr7tm")]([SubResource("Resource_d8jea"), SubResource("Resource_u0fkq")])
+can_target_dead = false
+skips_effects_on_miss = true
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 2
+damage_type = 2
+notes = ""
+music_override = ""

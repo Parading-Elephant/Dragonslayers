@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PatronData" load_steps=3 format=3 uid="uid://cdhxscg3vu13f"]
+
+[ext_resource type="Script" uid="uid://ceu1re5ietaw4" path="res://data/resource_bases/facilities/patron_data.gd" id="1_ubsvq"]
+[ext_resource type="Texture2D" uid="uid://bblgtqimnssud" path="res://img/portraits/black_knight.png" id="2_i28no"]
+
+[resource]
+script = ExtResource("1_ubsvq")
+c_name = "Black Knight"
+id = "black_knight"
+initial_location_id = "town_4_tavern"
+prejoin_quote = "The strong should venture together."
+join_quote = "Cheat me and you die."
+pre_recruit_name = ""
+min_fame = 600
+has_attribute = true
+attribute = "Blackheart"
+small_portrait = ExtResource("2_i28no")

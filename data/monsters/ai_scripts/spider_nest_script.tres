@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="AIScript" load_steps=20 format=3 uid="uid://dqs4yd76xsxha"]
+
+[ext_resource type="Script" uid="uid://c7pn0ftabih21" path="res://data/resource_bases/ai_script.gd" id="1_42qpr"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_0w8oa"]
+[ext_resource type="Resource" uid="uid://p2fyqr2g4yeu" path="res://data/skills/disgorge_recluse_r.tres" id="2_spilf"]
+[ext_resource type="Resource" uid="uid://pvs4rmof1ms4" path="res://data/skills/disgorge_recluse_t.tres" id="3_wh84u"]
+[ext_resource type="Resource" uid="uid://7ify7jq57ub1" path="res://data/skills/disgorge_recluse_wa.tres" id="4_njn5o"]
+[ext_resource type="Resource" uid="uid://cmnwnhq0tqsa8" path="res://data/skills/disgorge_recluse_wi.tres" id="5_x2e1i"]
+[ext_resource type="Resource" uid="uid://c4oodsvn1lo76" path="res://data/skills/disgorge_trapdoor_r.tres" id="6_7ty6m"]
+[ext_resource type="Resource" uid="uid://bjc43ge1sbtio" path="res://data/skills/disgorge_trapdoor_t.tres" id="7_hs7up"]
+[ext_resource type="Resource" uid="uid://c4yup3fls2vdl" path="res://data/skills/disgorge_trapdoor_wa.tres" id="8_xo7q0"]
+[ext_resource type="Resource" uid="uid://ffmgw8sktbtc" path="res://data/skills/disgorge_trapdoor_wi.tres" id="9_o82gb"]
+[ext_resource type="Resource" uid="uid://cay4cbrbe1hir" path="res://data/skills/disgorge_water_r.tres" id="10_mi25w"]
+[ext_resource type="Resource" uid="uid://diih20485p5m3" path="res://data/skills/disgorge_water_t.tres" id="11_w1i0t"]
+[ext_resource type="Resource" uid="uid://b5427rq7rfxpa" path="res://data/skills/disgorge_water_wa.tres" id="12_0boin"]
+[ext_resource type="Resource" uid="uid://3x73nt3okcw4" path="res://data/skills/disgorge_water_wi.tres" id="13_sfrnx"]
+[ext_resource type="Resource" uid="uid://c7a7blrw1v1o" path="res://data/skills/disgorge_widow_r.tres" id="14_d8y5j"]
+[ext_resource type="Resource" uid="uid://dl42qo2tnib7a" path="res://data/skills/disgorge_widow_t.tres" id="15_hm0qj"]
+[ext_resource type="Resource" uid="uid://dxp3krjuu8eo5" path="res://data/skills/disgorge_widow_wa.tres" id="16_0ddlb"]
+[ext_resource type="Resource" uid="uid://bboqd5lkj4joj" path="res://data/skills/disgorge_widow_wi.tres" id="17_s54n8"]
+[ext_resource type="Script" uid="uid://busvd8u01g3dx" path="res://data/resource_bases/ai_step.gd" id="19_6dt6w"]
+
+[resource]
+script = ExtResource("1_42qpr")
+action_count = 1
+skills = Array[ExtResource("2_0w8oa")]([ExtResource("2_spilf"), ExtResource("3_wh84u"), ExtResource("4_njn5o"), ExtResource("5_x2e1i"), ExtResource("6_7ty6m"), ExtResource("7_hs7up"), ExtResource("8_xo7q0"), ExtResource("9_o82gb"), ExtResource("10_mi25w"), ExtResource("11_w1i0t"), ExtResource("12_0boin"), ExtResource("13_sfrnx"), ExtResource("14_d8y5j"), ExtResource("15_hm0qj"), ExtResource("16_0ddlb"), ExtResource("17_s54n8")])
+skills_alt = Array[ExtResource("2_0w8oa")]([])
+skills_2D = Array[ExtResource("19_6dt6w")]([])
+skills_2D_alt = Array[ExtResource("19_6dt6w")]([])
+random_reroll_rate = 1.0
+post_loop_index = 0
+func_name = "z_spider_nest"
+func2_name = "random"
+extra_action_at_round_end = false
+round_end_func_name = ""
+death_action_func = "z_spider_nest_death"
+targeting_algorithm = "none"

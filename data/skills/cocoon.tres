@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=7 format=3 uid="uid://chg8kyvuinfr0"]
+
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_4ct7m"]
+[ext_resource type="Resource" uid="uid://c53t5nlusliig" path="res://data/effects/cocoon0.tres" id="1_h15nm"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_o4dr4"]
+[ext_resource type="Resource" uid="uid://cm6t31kmkahbx" path="res://data/effects/cocoon1.tres" id="2_ydb16"]
+[ext_resource type="Resource" uid="uid://dr2aexsx4vj0r" path="res://data/effects/cocoon2.tres" id="3_ygdap"]
+[ext_resource type="Texture2D" uid="uid://b8dldswfkl8ql" path="res://img/icons/items/empty.png" id="5_kpvhv"]
+
+[resource]
+script = ExtResource("1_o4dr4")
+c_name = "Cocoon"
+id = "cocoon"
+description = "(Enemy) All Stats Down"
+is_basic_attack = false
+icon = ExtResource("5_kpvhv")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 80
+required_state = ""
+speed_multiplier = 1.0
+priority = -1
+targeting_type = 0
+effects = Array[ExtResource("1_4ct7m")]([ExtResource("1_h15nm"), ExtResource("2_ydb16"), ExtResource("3_ygdap")])
+can_target_dead = false
+skips_effects_on_miss = false
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 0
+damage_type = 0
+notes = ""
+music_override = ""

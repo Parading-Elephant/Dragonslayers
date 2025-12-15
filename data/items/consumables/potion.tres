@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=4 format=3 uid="uid://5f7if5vi7oe2"]
+
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="1_eab4t"]
+[ext_resource type="Resource" uid="uid://c114qcr566c1g" path="res://data/skills/potion.tres" id="1_kdcfd"]
+[ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="2_0e754"]
+
+[resource]
+script = ExtResource("1_eab4t")
+c_name = "Poultice"
+id = "potion"
+description = "Use: Restore 100 HP.
+Quasi-magical tonic mass-produced at the Camelot School of Alchemy."
+usable_in_battle = true
+usable_in_dungeon = false
+consumed_on_use = true
+is_material = false
+battle_skill = ExtResource("1_kdcfd")
+value = 0
+icon = ExtResource("2_0e754")

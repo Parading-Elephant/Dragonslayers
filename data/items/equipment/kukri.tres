@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="EquipmentData" load_steps=5 format=3 uid="uid://cewlvqs684cyj"]
+
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_3ce72"]
+[ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="1_wj5kg"]
+[ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="2_l0aoe"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="3_4ywti"]
+
+[resource]
+script = ExtResource("2_l0aoe")
+type = 1
+w_class = 1
+a_class = 0
+a_subtype = 0
+character_locked = false
+characters = Array[String]([])
+replaces_basic_attack = false
+granted_skills = Array[ExtResource("1_3ce72")]([])
+innate_states = Array[ExtResource("3_4ywti")]([])
+max_hp_e = 0
+max_mp_e = 0
+patk_e = 15
+pdef_e = 0
+matk_e = 0
+mdef_e = 0
+aatk_e = 0
+adef_e = 0
+eva_e = 0
+spd_e = 0
+c_name = "Kukri"
+id = ""
+description = "P.ATK +15"
+usable_in_battle = false
+usable_in_dungeon = false
+consumed_on_use = true
+is_material = false
+value = 0
+icon = ExtResource("1_wj5kg")

@@ -1,0 +1,40 @@
+[gd_scene load_steps=4 format=3 uid="uid://umf6wphitakq"]
+
+[ext_resource type="Script" uid="uid://css5nddar73wp" path="res://game_over.gd" id="1_5vrlm"]
+[ext_resource type="Texture2D" uid="uid://dgd0fspx20l4" path="res://img/game_over.png" id="2_ilcv2"]
+[ext_resource type="FontFile" uid="uid://d2pbsphuhj5fv" path="res://comic.ttf" id="3_j3n7m"]
+
+[node name="game_over" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5vrlm")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_ilcv2")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -386.0
+offset_top = -186.0
+offset_right = 387.0
+offset_bottom = 97.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_j3n7m")
+theme_override_font_sizes/font_size = 200
+text = "you died"
+
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]

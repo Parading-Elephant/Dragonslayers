@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="LairData" load_steps=20 format=3 uid="uid://b3khdmldy6opl"]
+
+[ext_resource type="Resource" uid="uid://b18wh006m5tsy" path="res://data/monsters/lion_regal.tres" id="1_gy50e"]
+[ext_resource type="Script" uid="uid://cupllfpeo2yg4" path="res://data/resource_bases/lair_data.gd" id="1_n7aj0"]
+[ext_resource type="Texture2D" uid="uid://1eb1xgau36pu" path="res://img/backgrounds/battle.png" id="1_w2p6j"]
+[ext_resource type="Resource" uid="uid://c6v5eeuw1n0yn" path="res://data/events/_lions_den_prebattle.tres" id="2_2qn1p"]
+[ext_resource type="Resource" uid="uid://jw7qhf4ttsxe" path="res://data/monsters/lion_raging.tres" id="2_rygly"]
+[ext_resource type="Script" uid="uid://d0hjnuy24j60q" path="res://data/resource_bases/formation_data.gd" id="3_ogbyf"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="3_wbfkw"]
+[ext_resource type="Resource" uid="uid://i7tmn2tmk8dm" path="res://data/items/equipment/lionheart.tres" id="4_7m6dx"]
+[ext_resource type="Resource" uid="uid://cp6pbfyi3756r" path="res://data/items/equipment/scarlet_mane.tres" id="5_ondvt"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="7_ao1fk"]
+[ext_resource type="Resource" uid="uid://7fjx1eltmqdu" path="res://data/lairs/abandoned_court.tres" id="8_mquuw"]
+[ext_resource type="Resource" uid="uid://bmerv18od3oq7" path="res://data/towns/royal_city.tres" id="9_y1mkg"]
+[ext_resource type="Resource" uid="uid://dm3c5u158n8l6" path="res://data/lairs/ravaged_hall.tres" id="10_ikx75"]
+[ext_resource type="Script" uid="uid://c24s4mekeqrmo" path="res://data/resource_bases/location_data.gd" id="10_o4e03"]
+[ext_resource type="Resource" uid="uid://cvuxi4cgwqt7j" path="res://data/lairs/mt_woe.tres" id="11_w7chw"]
+[ext_resource type="Resource" uid="uid://dy3bultbq7ggf" path="res://data/lairs/sacred_glade.tres" id="12_3q1i6"]
+[ext_resource type="Resource" uid="uid://dl6ijwlsic8n6" path="res://data/lairs/dreadful_crevice.tres" id="13_4sgtq"]
+[ext_resource type="Resource" uid="uid://tdtp0s0dp4rk" path="res://data/skills/rend.tres" id="14_c7o8t"]
+
+[sub_resource type="Resource" id="Resource_kg5qc"]
+script = ExtResource("3_ogbyf")
+enemies = Array[ExtResource("3_wbfkw")]([ExtResource("1_gy50e"), ExtResource("2_rygly")])
+can_flee = false
+enemy_sprite_positions = Array[Vector2]([Vector2(350, 288), Vector2(550, 288)])
+summon_blacklisted = Array[bool]([])
+type = 0
+music_override = ""
+
+[resource]
+script = ExtResource("1_n7aj0")
+is_cleared = null
+background = ExtResource("1_w2p6j")
+formation = SubResource("Resource_kg5qc")
+entry_event = ExtResource("2_2qn1p")
+gold = 3000
+fame = 150
+xp = 1000
+items = Array[ExtResource("7_ao1fk")]([ExtResource("4_7m6dx"), ExtResource("5_ondvt")])
+has_skill = null
+skill_absorbed = ExtResource("14_c7o8t")
+absorb_penalty_stat = 2
+absorb_penalty_value = 3
+locations_unlocked = Array[ExtResource("10_o4e03")]([ExtResource("8_mquuw"), ExtResource("9_y1mkg"), ExtResource("10_ikx75"), ExtResource("11_w7chw"), ExtResource("12_3q1i6"), ExtResource("13_4sgtq")])
+c_name = "Lions' Den"
+id = "lions_den"
+initially_known = null
+coordinates = null

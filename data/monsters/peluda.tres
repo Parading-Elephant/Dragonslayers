@@ -1,0 +1,62 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=9 format=3 uid="uid://e0afbla8ptb5"]
+
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_4vakq"]
+[ext_resource type="Resource" uid="uid://77vg32rnwpm0" path="res://data/monsters/ai_scripts/peluda_script.tres" id="1_fv16b"]
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="2_517e7"]
+[ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="3_3eu5n"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="4_l1rtn"]
+[ext_resource type="Texture2D" uid="uid://u7q4qpcnh2b7" path="res://img/Enemies/peluda.png" id="5_ro3xc"]
+
+[sub_resource type="Resource" id="Resource_cflgd"]
+script = ExtResource("2_517e7")
+none = 1.0
+bleed = 1.0
+poison = 0.0
+stun = 0.25
+sleep = 0.25
+paralysis = 0.25
+blind = 1.0
+fear = 0.5
+rage = 1.0
+death = 0.0
+wound = 1.0
+curse = 1.0
+petrify = 0.0
+
+[sub_resource type="Resource" id="Resource_qt3ph"]
+script = ExtResource("3_3eu5n")
+none = 1.0
+force = 1.0
+fire = 1.0
+ice = 0.0
+lightning = 2.0
+dark = 1.0
+holy = 1.0
+
+[resource]
+script = ExtResource("1_4vakq")
+c_name = "Peluda"
+id = ""
+ai_script = ExtResource("1_fv16b")
+innate_states = Array[ExtResource("4_l1rtn")]([])
+phylum = 2
+element_resistances = SubResource("Resource_qt3ph")
+ailment_resistances = SubResource("Resource_cflgd")
+level = 0
+max_hp = 4500
+max_mp = 0
+patk = 72
+pdef = 56
+matk = 50
+mdef = 54
+aatk = 0
+adef = 0
+eva = 0
+spd = 1
+xp = 0
+gold = 0
+number_of_drops = 0
+item_drops = Array[String]([])
+drop_rates = Array[int]([])
+sprite = ExtResource("5_ro3xc")
+exclude_from_spreadsheet_view = false

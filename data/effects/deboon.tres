@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="StateRemovalEffect" load_steps=2 format=3 uid="uid://dqlcgf734au3w"]
+
+[ext_resource type="Script" uid="uid://b1g0w1c12c6m" path="res://data/resource_bases/skill_effects/state_removal_effect.gd" id="1_2bm3j"]
+
+[resource]
+script = ExtResource("1_2bm3j")
+removes_specific_id = ""
+removes_buffs = true
+removes_debuffs = false
+removes_ailments = false
+ailment_types_to_remove = Array[bool]([])
+can_miss = false
+accuracy = 100
+c_name = ""
+notes = ""
+has_animation = true
+animation = "debuff"
+targeting_type = 0
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""

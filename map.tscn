@@ -1,0 +1,570 @@
+[gd_scene load_steps=42 format=3 uid="uid://c01evbqr2uofy"]
+
+[ext_resource type="Script" uid="uid://bxty6hn1koxvc" path="res://map.gd" id="1_4810r"]
+[ext_resource type="PackedScene" uid="uid://b7pc4hb7w4e6p" path="res://location.tscn" id="1_lux2m"]
+[ext_resource type="Texture2D" uid="uid://bay65vscjcdux" path="res://img/map_background.png" id="2_ixeqq"]
+[ext_resource type="Resource" uid="uid://bp13hlh2lagju" path="res://data/lairs/sleepy_hollow.tres" id="4_lqv4o"]
+[ext_resource type="Texture2D" uid="uid://cmclbip8er2ci" path="res://img/map_icons/cave.png" id="4_w0sas"]
+[ext_resource type="Resource" uid="uid://undpi2arb86a" path="res://data/lairs/test_lair.tres" id="5_871ke"]
+[ext_resource type="Texture2D" uid="uid://bpgnco2xaac8h" path="res://img/map_icons/town.png" id="6_io5g0"]
+[ext_resource type="Resource" uid="uid://cbctvwex8yl3o" path="res://data/towns/test_town_1.tres" id="6_uax4i"]
+[ext_resource type="Texture2D" uid="uid://pk04x2rg7dgq" path="res://img/map_icons/town_highlit.png" id="7_1euyi"]
+[ext_resource type="Resource" uid="uid://dt36wukc1djie" path="res://data/lairs/test_lair_ogre.tres" id="7_o3gdl"]
+[ext_resource type="Resource" uid="uid://lcnamuu78t46" path="res://data/towns/test_town_2.tres" id="8_mdv04"]
+[ext_resource type="Resource" uid="uid://c5ifp4uok886v" path="res://data/lairs/pleistocene_vestige.tres" id="8_tosg4"]
+[ext_resource type="PackedScene" uid="uid://c7w2nc0sgmqii" path="res://status_window.tscn" id="9_2xi30"]
+[ext_resource type="Resource" uid="uid://c122mqwrhjp34" path="res://data/lairs/nameless_ruin.tres" id="11_04k27"]
+[ext_resource type="Resource" uid="uid://d1cls8et7jb8y" path="res://data/lairs/where_the_goat_stopped.tres" id="12_sprcv"]
+[ext_resource type="Resource" uid="uid://b3khdmldy6opl" path="res://data/lairs/lions_den.tres" id="13_klqj2"]
+[ext_resource type="Resource" uid="uid://cwxkj5eaujvs3" path="res://data/lairs/dont_click_on_this_one.tres" id="14_3dg0m"]
+[ext_resource type="Resource" uid="uid://b6yemqfqpn1u1" path="res://data/lairs/newmade_nest.tres" id="15_dcty5"]
+[ext_resource type="Resource" uid="uid://bu31kkl374skh" path="res://data/lairs/the_pinnacle.tres" id="16_eb1xa"]
+[ext_resource type="Resource" uid="uid://bh164kajactpi" path="res://data/lairs/giants_garden.tres" id="18_4ah5t"]
+[ext_resource type="Resource" uid="uid://dqgmumpq4yu4c" path="res://data/towns/hidden_village.tres" id="18_r7iqn"]
+[ext_resource type="PackedScene" uid="uid://7ego5a8wkcig" path="res://player_map.tscn" id="19_0tgtm"]
+[ext_resource type="Resource" uid="uid://bmerv18od3oq7" path="res://data/towns/royal_city.tres" id="19_pbas1"]
+[ext_resource type="Resource" uid="uid://dm3c5u158n8l6" path="res://data/lairs/ravaged_hall.tres" id="20_4pnwk"]
+[ext_resource type="Resource" uid="uid://dl6ijwlsic8n6" path="res://data/lairs/dreadful_crevice.tres" id="21_2yifd"]
+[ext_resource type="Script" uid="uid://b2bg3gwrbw4i3" path="res://item_list_custom.gd" id="21_gv1g3"]
+[ext_resource type="Resource" uid="uid://7fjx1eltmqdu" path="res://data/lairs/abandoned_court.tres" id="22_yfmtd"]
+[ext_resource type="Resource" uid="uid://cvuxi4cgwqt7j" path="res://data/lairs/mt_woe.tres" id="23_0uqpi"]
+[ext_resource type="Resource" uid="uid://dy3bultbq7ggf" path="res://data/lairs/sacred_glade.tres" id="23_3hft0"]
+[ext_resource type="Resource" uid="uid://caf4vgl54jyst" path="res://data/lairs/bridge.tres" id="25_4h846"]
+[ext_resource type="Resource" uid="uid://c6n6eflet6aoi" path="res://data/lairs/bacchus_grove.tres" id="26_tx8yd"]
+[ext_resource type="Resource" uid="uid://5oxt2p208myb" path="res://data/lairs/wyrdwood.tres" id="27_6178c"]
+[ext_resource type="Resource" uid="uid://dl14fkbc6ll3d" path="res://data/lairs/scrapyard.tres" id="28_5o8mp"]
+[ext_resource type="Resource" uid="uid://bt8lghesvgiue" path="res://data/towns/town_4.tres" id="29_l60ny"]
+[ext_resource type="Resource" uid="uid://brq5dl12il5qr" path="res://data/lairs/swiss_earth.tres" id="32_2nea0"]
+[ext_resource type="Resource" uid="uid://5fxlply20450" path="res://data/towns/oasis.tres" id="33_0vmdf"]
+[ext_resource type="Resource" uid="uid://b8u5ny6lfcolp" path="res://data/lairs/riverbed.tres" id="34_dslns"]
+[ext_resource type="PackedScene" uid="uid://d14bjcslx4eaw" path="res://debug_menu.tscn" id="35_npjk2"]
+[ext_resource type="Resource" uid="uid://bkvfdo8hwc17a" path="res://data/lairs/plateau.tres" id="35_ukjas"]
+[ext_resource type="Resource" uid="uid://b2kuphyunp7g" path="res://data/lairs/buried_chamber.tres" id="36_ali6s"]
+[ext_resource type="Resource" uid="uid://c8c0tovuabdpc" path="res://data/lairs/chapel.tres" id="37_cc4wy"]
+
+[node name="Map" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4810r")
+metadata/_edit_lock_ = true
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(416, 320)
+texture = ExtResource("2_ixeqq")
+
+[node name="Locations" type="Control" parent="."]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="SleepyHollow" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 744.0
+offset_top = 296.0
+offset_right = 784.0
+offset_bottom = 336.0
+texture_pressed = ExtResource("4_w0sas")
+texture_hover = null
+c_name = "Sleepy Hollow"
+location_data = ExtResource("4_lqv4o")
+
+[node name="OldLivadeia" parent="Locations" instance=ExtResource("1_lux2m")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 112.0
+offset_top = 200.0
+offset_right = 152.0
+offset_bottom = 240.0
+texture_normal = ExtResource("6_io5g0")
+texture_pressed = ExtResource("7_1euyi")
+texture_hover = null
+texture_disabled = ExtResource("6_io5g0")
+texture_focused = ExtResource("7_1euyi")
+c_name = "Old Livadeia"
+_is_known = true
+location_data = ExtResource("6_uax4i")
+
+[node name="Dungeon" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 40.0
+offset_bottom = 40.0
+texture_hover = null
+c_name = "Dungeon"
+_is_known = true
+location_data = ExtResource("5_871ke")
+
+[node name="Town2" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 240.0
+offset_top = 392.0
+offset_right = 280.0
+offset_bottom = 432.0
+texture_normal = ExtResource("6_io5g0")
+texture_pressed = ExtResource("7_1euyi")
+texture_hover = null
+texture_disabled = ExtResource("6_io5g0")
+texture_focused = ExtResource("7_1euyi")
+c_name = "Town 2"
+_is_known = true
+location_data = ExtResource("8_mdv04")
+
+[node name="CauldronPass" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 160.0
+offset_top = 280.0
+offset_right = 200.0
+offset_bottom = 320.0
+texture_hover = null
+c_name = "Cauldron Pass"
+_is_known = true
+location_data = ExtResource("7_o3gdl")
+
+[node name="PleistoceneVestige" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 352.0
+offset_right = 168.0
+offset_bottom = 392.0
+texture_hover = null
+c_name = "Pleistocene Vestige"
+_is_known = true
+location_data = ExtResource("8_tosg4")
+
+[node name="Nameless Ruin" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 56.0
+offset_top = 248.0
+offset_right = 96.0
+offset_bottom = 288.0
+texture_hover = null
+c_name = "Nameless Ruin"
+_is_known = true
+location_data = ExtResource("11_04k27")
+
+[node name="Where the Goat Stopped" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 96.0
+offset_top = 136.0
+offset_right = 136.0
+offset_bottom = 176.0
+texture_hover = null
+c_name = "Where the Heifer Stopped"
+_is_known = true
+location_data = ExtResource("12_sprcv")
+
+[node name="Lions\' Den" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 5.0
+anchor_top = -2.2
+anchor_right = 5.0
+anchor_bottom = -2.2
+offset_left = 208.0
+offset_top = 480.0
+offset_right = 248.0
+offset_bottom = 520.0
+texture_hover = null
+c_name = "Lions' Den"
+_is_known = true
+location_data = ExtResource("13_klqj2")
+
+[node name="don\'t click this one" parent="Locations" instance=ExtResource("1_lux2m")]
+visible = false
+layout_mode = 0
+offset_left = 792.0
+offset_top = 0.0
+offset_right = 832.0
+offset_bottom = 40.0
+texture_hover = null
+c_name = "don't click this one"
+_is_known = true
+location_data = ExtResource("14_3dg0m")
+
+[node name="New-made Nest" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 336.0
+offset_top = 432.0
+offset_right = 376.0
+offset_bottom = 472.0
+texture_hover = null
+c_name = "New-made Nest"
+_is_known = true
+location_data = ExtResource("15_dcty5")
+
+[node name="HiddenVillage" parent="Locations" instance=ExtResource("1_lux2m")]
+visible = false
+layout_mode = 0
+offset_left = 712.0
+offset_top = 456.0
+offset_right = 752.0
+offset_bottom = 496.0
+texture_normal = ExtResource("6_io5g0")
+texture_pressed = ExtResource("7_1euyi")
+texture_hover = null
+texture_disabled = ExtResource("6_io5g0")
+texture_focused = ExtResource("7_1euyi")
+c_name = "Hidden Village"
+location_data = ExtResource("18_r7iqn")
+
+[node name="ThePinnacle" parent="Locations" instance=ExtResource("1_lux2m")]
+visible = false
+layout_mode = 0
+offset_left = 736.0
+offset_top = 368.0
+offset_right = 776.0
+offset_bottom = 408.0
+texture_hover = null
+c_name = "The Pinnacle"
+location_data = ExtResource("16_eb1xa")
+
+[node name="GiantsGarden" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 272.0
+offset_top = 448.0
+offset_right = 312.0
+offset_bottom = 488.0
+texture_hover = null
+c_name = "Giant's Garden"
+location_data = ExtResource("18_4ah5t")
+
+[node name="Royal Capital" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 512.0
+offset_top = 376.0
+offset_right = 552.0
+offset_bottom = 416.0
+texture_normal = ExtResource("6_io5g0")
+texture_pressed = ExtResource("7_1euyi")
+texture_hover = null
+texture_disabled = ExtResource("6_io5g0")
+texture_focused = ExtResource("7_1euyi")
+c_name = "Royal City"
+location_data = ExtResource("19_pbas1")
+
+[node name="Ravaged Hall" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 528.0
+offset_top = 296.0
+offset_right = 568.0
+offset_bottom = 336.0
+texture_hover = null
+c_name = "Ravaged Hall"
+location_data = ExtResource("20_4pnwk")
+
+[node name="Dreadful Crevice" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 600.0
+offset_top = 312.0
+offset_right = 640.0
+offset_bottom = 352.0
+texture_hover = null
+c_name = "Dreadful Crevice"
+location_data = ExtResource("21_2yifd")
+
+[node name="Abandoned Court" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 448.0
+offset_top = 328.0
+offset_right = 488.0
+offset_bottom = 368.0
+texture_hover = null
+c_name = "Abandoned Court"
+location_data = ExtResource("22_yfmtd")
+
+[node name="Mt Woe" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 584.0
+offset_top = 384.0
+offset_right = 624.0
+offset_bottom = 424.0
+texture_hover = null
+c_name = "Mt. Woe"
+location_data = ExtResource("23_0uqpi")
+
+[node name="SacredGlade" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 584.0
+offset_top = 440.0
+offset_right = 624.0
+offset_bottom = 480.0
+texture_hover = null
+c_name = "Sacred Glade"
+location_data = ExtResource("23_3hft0")
+
+[node name="Bridge" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 328.0
+offset_top = 304.0
+offset_right = 368.0
+offset_bottom = 344.0
+texture_hover = null
+c_name = "Bridge"
+location_data = ExtResource("25_4h846")
+
+[node name="Town4" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 688.0
+offset_top = 256.0
+offset_right = 728.0
+offset_bottom = 296.0
+texture_normal = ExtResource("6_io5g0")
+texture_pressed = ExtResource("7_1euyi")
+texture_hover = null
+texture_disabled = ExtResource("6_io5g0")
+texture_focused = ExtResource("7_1euyi")
+c_name = "Town 4"
+location_data = ExtResource("29_l60ny")
+
+[node name="BacchusGrove" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 616.0
+offset_top = 216.0
+offset_right = 656.0
+offset_bottom = 256.0
+texture_hover = null
+c_name = "Bacchus's Grove"
+location_data = ExtResource("26_tx8yd")
+
+[node name="Wyrdwood" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 680.0
+offset_top = 184.0
+offset_right = 720.0
+offset_bottom = 224.0
+texture_hover = null
+c_name = "Wyrdwood"
+location_data = ExtResource("27_6178c")
+
+[node name="Scrapyard" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 680.0
+offset_top = 336.0
+offset_right = 720.0
+offset_bottom = 376.0
+texture_hover = null
+c_name = "Scrapyard"
+location_data = ExtResource("28_5o8mp")
+
+[node name="Oasis" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 504.0
+offset_top = 192.0
+offset_right = 544.0
+offset_bottom = 232.0
+texture_normal = ExtResource("6_io5g0")
+texture_pressed = ExtResource("7_1euyi")
+texture_hover = null
+texture_disabled = ExtResource("6_io5g0")
+texture_focused = ExtResource("7_1euyi")
+c_name = "Town 2"
+location_data = ExtResource("33_0vmdf")
+
+[node name="Swiss Earth" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 432.0
+offset_top = 176.0
+offset_right = 472.0
+offset_bottom = 216.0
+texture_hover = null
+c_name = "Swiss Earth"
+location_data = ExtResource("32_2nea0")
+
+[node name="Riverbed" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 512.0
+offset_top = 136.0
+offset_right = 552.0
+offset_bottom = 176.0
+texture_pressed = ExtResource("4_w0sas")
+texture_hover = null
+c_name = "Riverbed"
+location_data = ExtResource("34_dslns")
+
+[node name="Plateau" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 560.0
+offset_top = 240.0
+offset_right = 600.0
+offset_bottom = 280.0
+texture_pressed = ExtResource("4_w0sas")
+texture_hover = null
+c_name = "Plateau"
+location_data = ExtResource("35_ukjas")
+
+[node name="Buried Chamber" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 472.0
+offset_top = 240.0
+offset_right = 512.0
+offset_bottom = 280.0
+texture_pressed = ExtResource("4_w0sas")
+texture_hover = null
+c_name = "Buried Chamber"
+location_data = ExtResource("36_ali6s")
+
+[node name="Chapel" parent="Locations" instance=ExtResource("1_lux2m")]
+layout_mode = 0
+offset_left = 256.0
+offset_top = 152.0
+offset_right = 296.0
+offset_bottom = 192.0
+texture_pressed = ExtResource("4_w0sas")
+texture_hover = null
+c_name = "Chapel"
+location_data = ExtResource("37_cc4wy")
+
+[node name="Player" parent="." instance=ExtResource("19_0tgtm")]
+unique_name_in_owner = true
+
+[node name="CurrentLocationPanel" type="Panel" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -150.0
+offset_top = 8.0
+offset_right = 150.0
+offset_bottom = 40.0
+grow_horizontal = 2
+
+[node name="CurrentLocationName" type="Label" parent="CurrentLocationPanel"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = -266.0
+offset_right = 566.0
+offset_bottom = 32.0
+text = "<Location Name>"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MainMenu" type="ItemList" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 128.0
+offset_bottom = 168.0
+item_count = 5
+item_0/text = "Equipment"
+item_1/text = "Skills"
+item_2/text = "Save"
+item_3/text = "Quit"
+item_4/text = "Debug"
+script = ExtResource("21_gv1g3")
+
+[node name="StatusWindow" parent="." instance=ExtResource("9_2xi30")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+window_to_open = 0
+
+[node name="TimePanel" type="Panel" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 24.0
+offset_top = 592.0
+offset_right = 320.0
+offset_bottom = 616.0
+
+[node name="TimeLabel" type="Label" parent="TimePanel"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 8.0
+offset_right = 288.0
+offset_bottom = 26.0
+text = "Year %s, Day %s"
+
+[node name="ConfirmationMenu" type="ItemList" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 128.0
+offset_bottom = 144.0
+item_count = 2
+item_0/text = "Yes"
+item_1/text = "No"
+script = ExtResource("21_gv1g3")
+
+[node name="FileMenu" type="ItemList" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 128.0
+offset_bottom = 144.0
+script = ExtResource("21_gv1g3")
+
+[node name="GoldDisplay" type="Panel" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 608.0
+offset_top = 24.0
+offset_right = 807.0
+offset_bottom = 89.0
+
+[node name="Gold" type="Label" parent="GoldDisplay"]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 4.0
+offset_right = 88.0
+offset_bottom = 30.0
+text = "Gold"
+
+[node name="Amount" type="Label" parent="GoldDisplay"]
+layout_mode = 0
+offset_left = 112.0
+offset_top = 6.0
+offset_right = 192.0
+offset_bottom = 32.0
+text = "99999999"
+horizontal_alignment = 2
+
+[node name="HSeparator" type="HSeparator" parent="GoldDisplay"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 30.0
+offset_right = 192.0
+offset_bottom = 34.0
+
+[node name="Gold2" type="Label" parent="GoldDisplay"]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 35.0
+offset_right = 88.0
+offset_bottom = 61.0
+text = "Fame"
+
+[node name="FameAmount" type="Label" parent="GoldDisplay"]
+layout_mode = 0
+offset_left = 112.0
+offset_top = 37.0
+offset_right = 192.0
+offset_bottom = 63.0
+text = "0000000"
+horizontal_alignment = 2
+
+[node name="DebugMenu" parent="." instance=ExtResource("35_npjk2")]
+visible = false
+layout_mode = 1
+
+[connection signal="gui_input" from="MainMenu" to="." method="_on_main_menu_gui_input"]
+[connection signal="item_activated" from="MainMenu" to="." method="_on_main_menu_item_activated"]
+[connection signal="closed" from="StatusWindow" to="." method="_on_submenu_closed"]
+[connection signal="cancelled" from="ConfirmationMenu" to="." method="_on_confirmation_menu_cancelled"]
+[connection signal="item_activated" from="ConfirmationMenu" to="." method="_on_confirmation_menu_item_activated"]
+[connection signal="closed" from="FileMenu" to="." method="_on_file_menu_closed"]
+[connection signal="item_activated" from="FileMenu" to="." method="_on_file_menu_item_activated"]
+[connection signal="hidden" from="DebugMenu" to="." method="_on_submenu_closed"]

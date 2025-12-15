@@ -1,0 +1,101 @@
+[gd_resource type="Resource" script_class="HeroData" load_steps=17 format=3 uid="uid://r7yuj6in7ic5"]
+
+[ext_resource type="Resource" uid="uid://c3w7xo8hl4l3n" path="res://data/skills/attack.tres" id="1_mnvvh"]
+[ext_resource type="Script" uid="uid://dkjeje4pblgiq" path="res://data/resource_bases/hero_data.gd" id="1_wyxp2"]
+[ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="2_3knc6"]
+[ext_resource type="Resource" uid="uid://bhknkombpvwee" path="res://data/items/equipment/empty.tres" id="2_j8mvl"]
+[ext_resource type="Resource" uid="uid://dx27pi6dp6rwp" path="res://data/items/equipment/staff.tres" id="2_ytslt"]
+[ext_resource type="Texture2D" uid="uid://crf3c6lpd0xbg" path="res://img/portraits/werdna.png" id="4_d525j"]
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="4_spqdq"]
+[ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="5_hv1f5"]
+[ext_resource type="Resource" uid="uid://c4pldv8n8m7kr" path="res://data/skills/tiltowait.tres" id="6_v6045"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="9_u5ljt"]
+[ext_resource type="Resource" uid="uid://bnrp5fvlvadth" path="res://data/skills/painful_end.tres" id="11_std7k"]
+[ext_resource type="Resource" uid="uid://cjj8b2up8mamh" path="res://data/skills/remove_ailments.tres" id="12_uodtn"]
+[ext_resource type="Resource" uid="uid://dcjnomumvhxww" path="res://data/skills/remove_buffs.tres" id="13_ak0on"]
+[ext_resource type="Resource" uid="uid://c3s5tcuc0fs48" path="res://data/skills/remove_debuffs.tres" id="14_sni4c"]
+
+[sub_resource type="Resource" id="Resource_sd75d"]
+script = ExtResource("4_spqdq")
+none = 1.0
+bleed = 1.0
+poison = 1.0
+stun = 1.0
+sleep = 1.0
+paralysis = 1.0
+blind = 1.0
+fear = 1.0
+rage = 1.0
+death = 1.0
+wound = 1.0
+curse = 1.0
+petrify = 1.0
+
+[sub_resource type="Resource" id="Resource_fonsj"]
+script = ExtResource("5_hv1f5")
+none = 1.0
+force = 1.0
+fire = 1.0
+ice = 1.0
+lightning = 1.0
+dark = 1.0
+holy = 1.0
+
+[resource]
+script = ExtResource("1_wyxp2")
+c_name = "Werdna"
+id = "werdna"
+level = 99
+initial_level = 99
+exp_requirements = Array[int]([0, 41, 100, 171, 248, 332, 421, 514, 612, 713, 818, 925, 1036, 1150, 1266, 1385, 1507, 1630, 1756, 1884, 2014, 2146, 2279, 2415, 2553, 2692, 2833, 2975, 3119, 3265, 3412, 3560, 3710, 3862, 4015, 4169, 4324, 4481, 4639, 4799, 4959, 5121, 5284, 5448, 5613, 5780, 5947, 6116, 6286, 6457, 6628, 6801, 6975, 7150, 7326, 7503, 7681, 7859, 8039, 8220, 8401, 8584, 8767, 8952, 9137, 9323, 9510, 9697, 9886, 10075, 10266, 10457, 10649, 10841, 11035, 11229, 11424, 11620, 11816, 12014, 12212, 12411, 12610, 12811, 13012, 13213, 13416, 13619, 13823, 14027, 14233, 14439, 14645, 14852, 15060, 15269, 15478, 15688, 15899, 16110])
+xp = 0
+skill_learn_list = {}
+portrait = ExtResource("4_d525j")
+share = 1.0
+loot_quotes = Array[String](["DUMMY_1"])
+leave_quote = ""
+basic_attack = ExtResource("1_mnvvh")
+skills = Array[ExtResource("9_u5ljt")]([ExtResource("6_v6045"), ExtResource("11_std7k"), ExtResource("12_uodtn"), ExtResource("13_ak0on"), ExtResource("14_sni4c")])
+weapon_proficiencies = Array[bool]([false, false, false, false, false, false, true, false])
+armor_proficiencies = Array[bool]([false, true, false, false])
+weapon_proficiencies_as_string = "Staves"
+armor_proficiency_as_string = "Light"
+has_monster_abilities = false
+gender = 0
+high_damage_variance = false
+hikes_share_after_2_battles = false
+blocks_unicorn = false
+equipped_items = Array[ExtResource("2_3knc6")]([ExtResource("2_ytslt"), ExtResource("2_j8mvl"), ExtResource("2_j8mvl"), ExtResource("2_j8mvl")])
+locked_equipment_slots = Array[bool]([false, false, false, false])
+max_hp_i = 90.0
+max_mp_i = 100.0
+patk_i = 1.0
+pdef_i = 15.0
+matk_i = 32.0
+mdef_i = 29.0
+aatk_i = 0.0
+adef_i = 0.0
+eva_i = 0.0
+spd_i = 1.0
+max_hp_g = 10.0
+max_mp_g = 10.0
+patk_g = 3.0
+pdef_g = 3.0
+matk_g = 8.0
+mdef_g = 6.0
+aatk_g = 7.0
+adef_g = 8.0
+eva_g = 0.5
+spd_g = 5.0
+max_hp_m = 0.0
+max_mp_m = 0.0
+patk_m = 0.0
+pdef_m = 0.0
+matk_m = 0.0
+mdef_m = 0.0
+aatk_m = 0.0
+adef_m = 0.0
+eva_m = 0.0
+spd_m = 0.0
+innate_element_resistances = SubResource("Resource_fonsj")
+innate_ailment_resistances = SubResource("Resource_sd75d")

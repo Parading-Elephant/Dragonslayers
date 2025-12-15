@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://baajuky85r6ok"]
+
+[ext_resource type="Resource" uid="uid://bsx84vfgiu8v2" path="res://data/effects/venom_rain0.tres" id="1_k2pu3"]
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_ri70b"]
+[ext_resource type="Texture2D" uid="uid://cuvfvwckc0gib" path="res://img/icons/skills/force_attack_ailment.png" id="2_7q1xv"]
+[ext_resource type="Resource" uid="uid://dwt2nt671kjvk" path="res://data/effects/venom_rain1.tres" id="2_o46pc"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_ugyxp"]
+
+[resource]
+script = ExtResource("2_ugyxp")
+c_name = "Venom Rain"
+id = ""
+description = "[Foe/All] Damage + Poison (strong)
+[HIT: 110%/80%]"
+is_basic_attack = false
+icon = ExtResource("2_7q1xv")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 14
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 1
+effects = Array[ExtResource("1_ri70b")]([ExtResource("1_k2pu3"), ExtResource("2_o46pc")])
+can_target_dead = false
+skips_effects_on_miss = true
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 0
+damage_type = 0
+notes = ""
+music_override = ""

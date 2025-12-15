@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="HealingEffect" load_steps=2 format=3 uid="uid://dbcxcomsm4cki"]
+
+[ext_resource type="Script" uid="uid://bj3fu8ypomxpg" path="res://data/resource_bases/skill_effects/healing_effect.gd" id="1_x236a"]
+
+[resource]
+script = ExtResource("1_x236a")
+formula_type = 1
+revives_dead = true
+flat_healing = 0
+percentile_healing = 0.0
+patk_weight = 0.0
+matk_weight = 4.0
+current_hp_weight = 0.0
+c_name = "Degrave"
+notes = ""
+has_animation = true
+animation = "heal"
+targeting_type = 3
+can_target_dead = true
+cant_target_id = Array[String]([])
+required_target_state = ""

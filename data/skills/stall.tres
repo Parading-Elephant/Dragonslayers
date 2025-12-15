@@ -1,0 +1,52 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=7 format=3 uid="uid://bicniiyjdixv2"]
+
+[ext_resource type="Texture2D" uid="uid://b5qtwmln27m5b" path="res://img/icons/skills/ailment.png" id="1_1h2bd"]
+[ext_resource type="Script" uid="uid://1kijnnragb0e" path="res://data/resource_bases/skill_effects/state_effect.gd" id="1_qnohl"]
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_t5shi"]
+[ext_resource type="Resource" uid="uid://grx7dhwht84h" path="res://data/states/stun.tres" id="2_5jacf"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_njrqd"]
+
+[sub_resource type="Resource" id="Resource_sq7t1"]
+script = ExtResource("1_qnohl")
+type = 3
+can_miss = false
+is_indefinite = false
+base_turns = 1
+state = ExtResource("2_5jacf")
+base_accuracy = 100
+ailment_resistance_type = 0
+magnitude_formula = 0
+flat_magnitude = 0
+matk_weight = 0.0
+c_name = ""
+notes = ""
+has_animation = true
+animation = "ailment"
+targeting_type = 6
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""
+
+[resource]
+script = ExtResource("2_njrqd")
+c_name = "Stall"
+id = "stall"
+description = "Self: Stun (1 turn)"
+is_basic_attack = false
+icon = ExtResource("1_1h2bd")
+ignores_cant_act = false
+cost_type = 2
+cost_value = 0
+required_state = ""
+speed_multiplier = 1.0
+priority = 1
+targeting_type = 6
+effects = Array[ExtResource("1_t5shi")]([SubResource("Resource_sq7t1")])
+can_target_dead = false
+skips_effects_on_miss = false
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 0
+damage_type = 0
+notes = ""
+music_override = ""

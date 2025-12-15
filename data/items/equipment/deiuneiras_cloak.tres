@@ -1,0 +1,70 @@
+[gd_resource type="Resource" script_class="EquipmentData" load_steps=10 format=3 uid="uid://85te2ixwrnxy"]
+
+[ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="1_dxmt4"]
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_w6pbx"]
+[ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="2_0dgiy"]
+[ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="2_18p20"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="3_ysxvk"]
+[ext_resource type="Resource" uid="uid://ui3viwgyhuwp" path="res://data/states/poison.tres" id="4_7asvm"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="5_viigr"]
+
+[sub_resource type="Resource" id="Resource_45gof"]
+script = ExtResource("1_w6pbx")
+none = 1.0
+bleed = 1.0
+poison = 1.0
+stun = 1.0
+sleep = 0.0
+paralysis = 1.0
+blind = 1.0
+fear = 0.0
+rage = 0.0
+death = 1.0
+wound = 1.0
+curse = 1.0
+petrify = 1.0
+
+[sub_resource type="Resource" id="Resource_em1c2"]
+script = ExtResource("2_0dgiy")
+none = 1.0
+force = 1.0
+fire = 1.0
+ice = 1.0
+lightning = 1.0
+dark = 1.0
+holy = 1.0
+
+[resource]
+script = ExtResource("2_18p20")
+type = 2
+w_class = 0
+a_class = 1
+a_subtype = 1
+character_locked = false
+characters = Array[String]([])
+replaces_basic_attack = false
+granted_skills = Array[ExtResource("3_ysxvk")]([])
+innate_states = Array[ExtResource("5_viigr")]([ExtResource("4_7asvm")])
+max_hp_e = 0
+max_mp_e = 0
+patk_e = 0
+pdef_e = 15
+matk_e = 0
+mdef_e = 0
+aatk_e = 0
+adef_e = 0
+eva_e = 0
+spd_e = 0
+element_resistances = SubResource("Resource_em1c2")
+ailment_resistances = SubResource("Resource_45gof")
+c_name = "Deiuneira's Cloak"
+id = ""
+description = "P.DEF +15
+Ward: Sleep, Fear, Rage
+Innate: Poison"
+usable_in_battle = false
+usable_in_dungeon = false
+consumed_on_use = true
+is_material = false
+value = 0
+icon = ExtResource("1_dxmt4")

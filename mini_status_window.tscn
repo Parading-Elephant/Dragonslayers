@@ -1,0 +1,113 @@
+[gd_scene load_steps=2 format=3 uid="uid://bjakk3ylwob1k"]
+
+[ext_resource type="Script" uid="uid://dxvon5fqhqust" path="res://MiniStatusWindow.gd" id="1_vkee5"]
+
+[node name="MiniStatusWindow" type="Panel"]
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 320.0
+offset_bottom = 168.0
+script = ExtResource("1_vkee5")
+
+[node name="MarginContainer2" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer2"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer2/VBoxContainer"]
+layout_mode = 2
+
+[node name="Name" type="Label" parent="MarginContainer2/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Name"
+
+[node name="Level" type="Label" parent="MarginContainer2/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Lv. ##"
+horizontal_alignment = 2
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer2/VBoxContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer2/VBoxContainer"]
+layout_mode = 2
+
+[node name="MHP" type="Label" parent="MarginContainer2/VBoxContainer/HBoxContainer2"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "HP: ##"
+
+[node name="VSeparator" type="VSeparator" parent="MarginContainer2/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+
+[node name="MMP" type="Label" parent="MarginContainer2/VBoxContainer/HBoxContainer2"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "MP: ##"
+
+[node name="VSeparator2" type="VSeparator" parent="MarginContainer2/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+
+[node name="SPD" type="Label" parent="MarginContainer2/VBoxContainer/HBoxContainer2"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "SPD: ##"
+
+[node name="VSeparator3" type="VSeparator" parent="MarginContainer2/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+
+[node name="EVA" type="Label" parent="MarginContainer2/VBoxContainer/HBoxContainer2"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "EVA: ##"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="MarginContainer2/VBoxContainer"]
+layout_mode = 2
+
+[node name="PATK" type="Label" parent="MarginContainer2/VBoxContainer/HBoxContainer3"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "P.ATK: ##"
+
+[node name="VSeparator" type="VSeparator" parent="MarginContainer2/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+
+[node name="PDEF" type="Label" parent="MarginContainer2/VBoxContainer/HBoxContainer3"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "P.DEF: ##"
+
+[node name="VSeparator2" type="VSeparator" parent="MarginContainer2/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="MarginContainer2/VBoxContainer"]
+layout_mode = 2
+
+[node name="MATK" type="Label" parent="MarginContainer2/VBoxContainer/HBoxContainer4"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "M.ATK: ##"
+
+[node name="VSeparator" type="VSeparator" parent="MarginContainer2/VBoxContainer/HBoxContainer4"]
+layout_mode = 2
+
+[node name="MDEF" type="Label" parent="MarginContainer2/VBoxContainer/HBoxContainer4"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "M.DEF: ##"
+
+[node name="VSeparator2" type="VSeparator" parent="MarginContainer2/VBoxContainer/HBoxContainer4"]
+layout_mode = 2

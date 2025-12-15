@@ -1,0 +1,24 @@
+[gd_scene load_steps=5 format=3 uid="uid://bt8qeg7ll02r7"]
+
+[ext_resource type="Texture2D" uid="uid://2irfktpy2tio" path="res://img/backgrounds/cave_cauldron.png" id="1_3lhy7"]
+[ext_resource type="Texture2D" uid="uid://dpeql2x1vxkan" path="res://img/Enemies/witch_mother.png" id="2_3a5dg"]
+[ext_resource type="Texture2D" uid="uid://54kijyg8vubd" path="res://img/Enemies/witch_crone.png" id="3_eawia"]
+[ext_resource type="Texture2D" uid="uid://b4u42a0p88jfj" path="res://img/Enemies/witch_maiden.png" id="4_teaq3"]
+
+[node name="battle_arrangement_test" type="Node2D"]
+
+[node name="Background" type="Sprite2D" parent="."]
+texture = ExtResource("1_3lhy7")
+centered = false
+
+[node name="WitchMother" type="Sprite2D" parent="."]
+position = Vector2(419, 257)
+texture = ExtResource("2_3a5dg")
+
+[node name="WitchCrone" type="Sprite2D" parent="."]
+position = Vector2(520, 344)
+texture = ExtResource("3_eawia")
+
+[node name="WitchMaiden" type="Sprite2D" parent="."]
+position = Vector2(320, 328)
+texture = ExtResource("4_teaq3")

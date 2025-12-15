@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="HealingEffect" load_steps=2 format=3 uid="uid://brvrgex3xxss4"]
+
+[ext_resource type="Script" uid="uid://bj3fu8ypomxpg" path="res://data/resource_bases/skill_effects/healing_effect.gd" id="1_7n0gg"]
+
+[resource]
+script = ExtResource("1_7n0gg")
+formula_type = 2
+revives_dead = false
+flat_healing = 0
+percentile_healing = 1.0
+patk_weight = 0.0
+matk_weight = 0.0
+current_hp_weight = 0.0
+c_name = ""
+notes = ""
+has_animation = true
+animation = "heal"
+targeting_type = 3
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""

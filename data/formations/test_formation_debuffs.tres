@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="FormationData" load_steps=4 format=3 uid="uid://43rst3bmo31o"]
+
+[ext_resource type="Resource" uid="uid://c8byldamwa63u" path="res://data/monsters/death_test_enemy.tres" id="1_l2xnm"]
+[ext_resource type="Script" uid="uid://d0hjnuy24j60q" path="res://data/resource_bases/formation_data.gd" id="1_vcwp5"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_w23to"]
+
+[resource]
+script = ExtResource("1_vcwp5")
+enemies = Array[ExtResource("1_w23to")]([ExtResource("1_l2xnm")])
+can_flee = false
+enemy_sprite_positions = Array[Vector2]([Vector2(410, 288)])
+summon_blacklisted = Array[bool]([])
+type = 0
+music_override = ""

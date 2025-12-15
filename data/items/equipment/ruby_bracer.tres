@@ -1,0 +1,67 @@
+[gd_resource type="Resource" script_class="EquipmentData" load_steps=9 format=3 uid="uid://b104jqah7vr3i"]
+
+[ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="1_fffkn"]
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_ux8a2"]
+[ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="2_2ahdg"]
+[ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="2_if0re"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="3_jo8cq"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="5_rmxsw"]
+
+[sub_resource type="Resource" id="Resource_skuej"]
+script = ExtResource("1_ux8a2")
+none = 1.0
+bleed = 1.0
+poison = 1.0
+stun = 1.0
+sleep = 1.0
+paralysis = 1.0
+blind = 1.0
+fear = 1.0
+rage = 1.0
+death = 1.0
+wound = 1.0
+curse = 1.0
+petrify = 1.0
+
+[sub_resource type="Resource" id="Resource_sl1uu"]
+script = ExtResource("2_2ahdg")
+none = 1.0
+force = 1.0
+fire = 0.5
+ice = 1.0
+lightning = 1.0
+dark = 1.0
+holy = 1.0
+
+[resource]
+script = ExtResource("2_if0re")
+type = 3
+w_class = 0
+a_class = 0
+a_subtype = 0
+character_locked = false
+characters = Array[String]([])
+replaces_basic_attack = false
+granted_skills = Array[ExtResource("3_jo8cq")]([])
+innate_states = Array[ExtResource("5_rmxsw")]([])
+max_hp_e = 0
+max_mp_e = 0
+patk_e = 0
+pdef_e = 0
+matk_e = 0
+mdef_e = 0
+aatk_e = 0
+adef_e = 0
+eva_e = 0
+spd_e = 0
+element_resistances = SubResource("Resource_sl1uu")
+ailment_resistances = SubResource("Resource_skuej")
+c_name = "Ruby Bracer"
+id = "ruby_bracer"
+description = "Resist: Fire"
+usable_in_battle = false
+usable_in_dungeon = false
+consumed_on_use = true
+is_material = false
+value = 0
+icon = ExtResource("1_fffkn")

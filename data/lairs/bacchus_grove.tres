@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="LairData" load_steps=12 format=3 uid="uid://c6n6eflet6aoi"]
+
+[ext_resource type="Texture2D" uid="uid://1eb1xgau36pu" path="res://img/backgrounds/battle.png" id="1_eycwv"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="2_3wbfc"]
+[ext_resource type="Script" uid="uid://cupllfpeo2yg4" path="res://data/resource_bases/lair_data.gd" id="2_njo1q"]
+[ext_resource type="Resource" uid="uid://sv0j6iendl8o" path="res://data/monsters/pan.tres" id="2_p75k5"]
+[ext_resource type="Script" uid="uid://d0hjnuy24j60q" path="res://data/resource_bases/formation_data.gd" id="3_bmxve"]
+[ext_resource type="Resource" uid="uid://cslgd44b50jg7" path="res://data/items/consumables/panacea.tres" id="4_054ym"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="5_7jywx"]
+[ext_resource type="Resource" uid="uid://5fxlply20450" path="res://data/towns/oasis.tres" id="5_pbbcs"]
+[ext_resource type="Resource" uid="uid://docmkttx6chy3" path="res://data/skills/stout_song.tres" id="5_txbuq"]
+[ext_resource type="Script" uid="uid://c24s4mekeqrmo" path="res://data/resource_bases/location_data.gd" id="7_ytqlb"]
+
+[sub_resource type="Resource" id="Resource_s2tjc"]
+script = ExtResource("3_bmxve")
+enemies = Array[ExtResource("2_3wbfc")]([ExtResource("2_p75k5")])
+can_flee = false
+enemy_sprite_positions = Array[Vector2]([Vector2(410, 288), Vector2(210, 288), Vector2(610, 288)])
+summon_blacklisted = Array[bool]([])
+type = 0
+music_override = "event_weird"
+
+[resource]
+script = ExtResource("2_njo1q")
+is_cleared = null
+background = ExtResource("1_eycwv")
+formation = SubResource("Resource_s2tjc")
+gold = 2000
+fame = 500
+xp = 1500
+items = Array[ExtResource("5_7jywx")]([ExtResource("4_054ym"), ExtResource("4_054ym"), ExtResource("4_054ym")])
+has_skill = null
+skill_absorbed = ExtResource("5_txbuq")
+absorb_penalty_stat = 6
+absorb_penalty_value = 5
+locations_unlocked = Array[ExtResource("7_ytqlb")]([ExtResource("5_pbbcs")])
+c_name = "Bacchus's Grove"
+id = "bacchus_grove"
+initially_known = null
+coordinates = null

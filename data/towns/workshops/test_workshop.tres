@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="WorkshopData" load_steps=14 format=3 uid="uid://c2mc7eke4dbe3"]
+
+[ext_resource type="Script" uid="uid://dmwpwnq0c1njp" path="res://data/resource_bases/facilities/workshop_data.gd" id="1_0o1gu"]
+[ext_resource type="Resource" uid="uid://hwpspuxnwuau" path="res://data/items/consumables/silk.tres" id="1_jxuys"]
+[ext_resource type="Resource" uid="uid://b4a5lpd1t6ndk" path="res://data/items/equipment/silk_slippers.tres" id="3_0u5qt"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="3_bhcu5"]
+[ext_resource type="Resource" uid="uid://yep05s1h8l53" path="res://data/items/equipment/silk_vest.tres" id="4_6lshf"]
+[ext_resource type="Resource" uid="uid://ccc0whq0o7pyi" path="res://data/items/equipment/silk_scarf.tres" id="4_fffis"]
+[ext_resource type="Script" uid="uid://ba158lysu8kmp" path="res://data/resource_bases/workshop_listing.gd" id="5_jgwd5"]
+[ext_resource type="Resource" uid="uid://c6a2bjeuvcfqa" path="res://data/items/consumables/iron.tres" id="6_i0f2b"]
+[ext_resource type="Resource" uid="uid://bd7h8nhev14pn" path="res://data/items/equipment/holy_sword.tres" id="7_pup2c"]
+[ext_resource type="Resource" uid="uid://x25oqwixqy3t" path="res://data/items/equipment/longsword.tres" id="8_3w653"]
+[ext_resource type="Resource" uid="uid://bcmm1kjp6pwm2" path="res://data/items/equipment/sword.tres" id="9_cr774"]
+
+[sub_resource type="Resource" id="Resource_figgi"]
+script = ExtResource("5_jgwd5")
+material = ExtResource("1_jxuys")
+products = Array[ExtResource("3_bhcu5")]([ExtResource("3_0u5qt"), ExtResource("4_fffis"), ExtResource("4_6lshf")])
+
+[sub_resource type="Resource" id="Resource_n5nej"]
+script = ExtResource("5_jgwd5")
+material = ExtResource("6_i0f2b")
+products = Array[ExtResource("3_bhcu5")]([ExtResource("7_pup2c"), ExtResource("8_3w653"), ExtResource("9_cr774")])
+
+[resource]
+script = ExtResource("1_0o1gu")
+listings = Array[ExtResource("5_jgwd5")]([SubResource("Resource_figgi"), SubResource("Resource_n5nej")])
+c_name = "Workshop"
+id = "test_workshop"

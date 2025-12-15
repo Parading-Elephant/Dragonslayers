@@ -1,0 +1,121 @@
+[gd_scene load_steps=6 format=3 uid="uid://b4j4iqcui6433"]
+
+[ext_resource type="Texture2D" uid="uid://ch1w1hdl2vv8" path="res://img/portraits/portrait_player.png" id="1_1diw7"]
+[ext_resource type="Script" uid="uid://cg42wi0hfxsln" path="res://event.gd" id="1_ifoy3"]
+[ext_resource type="PackedScene" uid="uid://728cqba7125i" path="res://skill_deletion_menu.tscn" id="3_tpown"]
+
+[sub_resource type="Animation" id="Animation_rpc6e"]
+resource_name = "fade_text_in"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("UnboxedText:self_modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2yg64"]
+_data = {
+&"fade_text_in": SubResource("Animation_rpc6e")
+}
+
+[node name="event" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 2
+script = ExtResource("1_ifoy3")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 832.0
+offset_bottom = 640.0
+color = Color(0, 0, 0, 1)
+
+[node name="Sprites" type="Node2D" parent="."]
+
+[node name="DialogueBoxPanel" type="Panel" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 88.0
+offset_top = 464.0
+offset_right = 744.0
+offset_bottom = 616.0
+
+[node name="SpeakerPortrait" type="TextureRect" parent="DialogueBoxPanel"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 118.0
+offset_bottom = 118.0
+texture = ExtResource("1_1diw7")
+
+[node name="SpeakerName" type="Label" parent="DialogueBoxPanel"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 16.0
+offset_top = 120.0
+offset_right = 120.0
+offset_bottom = 143.0
+theme_override_font_sizes/font_size = 15
+text = "Speaker"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Line2D" type="Line2D" parent="DialogueBoxPanel"]
+unique_name_in_owner = true
+position = Vector2(128, 8)
+points = PackedVector2Array(0, 0, 0, 136)
+width = 2.0
+
+[node name="CurrentLine" type="Label" parent="DialogueBoxPanel"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 136.0
+offset_top = 16.0
+offset_right = 648.0
+offset_bottom = 136.0
+theme_override_font_sizes/font_size = 20
+text = "Testing"
+autowrap_mode = 3
+
+[node name="ChoiceList" type="ItemList" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 679.0
+offset_top = 128.0
+offset_right = 807.0
+offset_bottom = 320.0
+
+[node name="UnboxedText" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_top = 520.0
+offset_right = 832.0
+offset_bottom = 565.0
+theme_override_font_sizes/font_size = 30
+text = "It was an age of giants and ogres,"
+horizontal_alignment = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+unique_name_in_owner = true
+libraries = {
+"": SubResource("AnimationLibrary_2yg64")
+}
+
+[node name="SkillDeletionMenu" parent="." instance=ExtResource("3_tpown")]
+visible = false
+layout_mode = 1
+
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]
+[connection signal="item_activated" from="ChoiceList" to="." method="_on_choice_list_item_activated"]

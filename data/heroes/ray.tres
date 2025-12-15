@@ -1,0 +1,83 @@
+[gd_resource type="Resource" script_class="HeroData" load_steps=18 format=3 uid="uid://bin7ddyfyf4cu"]
+
+[ext_resource type="Resource" uid="uid://da4olofjxb81m" path="res://data/items/equipment/pine_staff.tres" id="1_1qv2c"]
+[ext_resource type="Resource" uid="uid://bhknkombpvwee" path="res://data/items/equipment/empty.tres" id="1_35g65"]
+[ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="1_qs0oo"]
+[ext_resource type="Script" uid="uid://dkjeje4pblgiq" path="res://data/resource_bases/hero_data.gd" id="2_26kgt"]
+[ext_resource type="Texture2D" uid="uid://co7u7ij8k5ku5" path="res://img/portraits/ray.png" id="2_kd6kj"]
+[ext_resource type="Resource" uid="uid://c8jyy6qimf873" path="res://data/skills/brave_force.tres" id="5_66ny6"]
+[ext_resource type="Resource" uid="uid://o2207kjo37uc" path="res://data/skills/brave_pulse.tres" id="5_asdm5"]
+[ext_resource type="Resource" uid="uid://dl7rw7qnf3cu0" path="res://data/skills/dewound.tres" id="5_r0env"]
+[ext_resource type="Resource" uid="uid://dce6xtpwb6o5i" path="res://data/skills/degrave.tres" id="6_3im2y"]
+[ext_resource type="Resource" uid="uid://bifbx64acq43d" path="res://data/skills/dewoundall.tres" id="6_5t7je"]
+[ext_resource type="Resource" uid="uid://cuvv744n8ad6a" path="res://data/skills/vital_force.tres" id="7_x4ur3"]
+[ext_resource type="Resource" uid="uid://c4ajkkcv68qm8" path="res://data/skills/stout_force.tres" id="8_rt0sp"]
+[ext_resource type="Resource" uid="uid://l74u72pnf6pe" path="res://data/skills/deblight.tres" id="8_s4dn3"]
+[ext_resource type="Resource" uid="uid://cvvswjaagx3vq" path="res://data/skills/resolute_force.tres" id="9_6w5xe"]
+[ext_resource type="Resource" uid="uid://cfvvddt7dstoe" path="res://data/skills/effulgent_pulse.tres" id="10_4sptr"]
+[ext_resource type="Resource" uid="uid://3xvqqwggqy3q" path="res://data/skills/phoenix.tres" id="11_1gd6q"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="13_rx1g4"]
+
+[resource]
+script = ExtResource("2_26kgt")
+c_name = "Ray"
+id = "ray"
+level = 15
+initial_level = 15
+exp_requirements = Array[int]([0, 41, 100, 171, 248, 332, 421, 514, 612, 713, 818, 925, 1036, 1150, 1266, 1385, 1507, 1630, 1756, 1884, 2014, 2146, 2279, 2415, 2553, 2692, 2833, 2975, 3119, 3265, 3412, 3560, 3710, 3862, 4015, 4169, 4324, 4481, 4639, 4799, 4959, 5121, 5284, 5448, 5613, 5780, 5947, 6116, 6286, 6457, 6628, 6801, 6975, 7150, 7326, 7503, 7681, 7859, 8039, 8220, 8401, 8584, 8767, 8952, 9137, 9323, 9510, 9697, 9886, 10075, 10266, 10457, 10649, 10841, 11035, 11229, 11424, 11620, 11816, 12014, 12212, 12411, 12610, 12811, 13012, 13213, 13416, 13619, 13823, 14027, 14233, 14439, 14645, 14852, 15060, 15269, 15478, 15688, 15899, 16110])
+xp = 0
+skill_learn_list = {
+18: ExtResource("5_66ny6"),
+22: ExtResource("6_3im2y"),
+23: ExtResource("6_5t7je"),
+25: ExtResource("8_rt0sp"),
+28: ExtResource("9_6w5xe"),
+38: ExtResource("10_4sptr"),
+43: ExtResource("11_1gd6q")
+}
+portrait = ExtResource("2_kd6kj")
+share = 0.2
+loot_quotes = Array[String](["DUMMY_1", "DUMMY_2", "DUMMY_3"])
+leave_quote = ""
+skills = Array[ExtResource("13_rx1g4")]([ExtResource("5_asdm5"), ExtResource("5_r0env"), ExtResource("8_s4dn3"), ExtResource("7_x4ur3")])
+weapon_proficiencies = Array[bool]([false, false, false, false, false, false, true, false])
+armor_proficiencies = Array[bool]([false, true, false, false])
+weapon_proficiencies_as_string = ""
+armor_proficiency_as_string = ""
+has_monster_abilities = false
+gender = 1
+high_damage_variance = false
+hikes_share_after_2_battles = false
+blocks_unicorn = false
+equipped_items = Array[ExtResource("1_qs0oo")]([ExtResource("1_1qv2c"), ExtResource("1_35g65"), ExtResource("1_35g65"), ExtResource("1_35g65")])
+locked_equipment_slots = Array[bool]([false, false, false, false])
+max_hp_i = 80.0
+max_mp_i = 36.0
+patk_i = 15.0
+pdef_i = 15.0
+matk_i = 30.0
+mdef_i = 26.0
+aatk_i = 0.0
+adef_i = 0.0
+eva_i = 0.0
+spd_i = 25.0
+max_hp_g = 4.25
+max_mp_g = 1.3
+patk_g = 0.75
+pdef_g = 0.75
+matk_g = 1.5
+mdef_g = 1.3
+aatk_g = 0.0
+adef_g = 0.0
+eva_g = 0.0
+spd_g = 1.25
+max_hp_m = 0.0
+max_mp_m = 0.0
+patk_m = 0.0
+pdef_m = 0.0
+matk_m = 0.0
+mdef_m = 0.0
+aatk_m = 0.0
+adef_m = 0.0
+eva_m = 0.0
+spd_m = 0.0

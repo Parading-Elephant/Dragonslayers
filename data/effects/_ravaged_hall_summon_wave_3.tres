@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="SummonEffect" load_steps=2 format=3 uid="uid://b7x60mqjl82om"]
+
+[ext_resource type="Script" uid="uid://db0ltt8juw4rm" path="res://data/resource_bases/skill_effects/summon_effect.gd" id="1_77nxw"]
+
+[resource]
+script = ExtResource("1_77nxw")
+summons = Array[String](["centaur", "nessus", "centaur"])
+summon_positions = Array[int]([3, 0, 4])
+req_empty_field = true
+c_name = ""
+notes = ""
+has_animation = true
+animation = ""
+targeting_type = 0
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""

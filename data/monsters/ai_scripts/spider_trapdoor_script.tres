@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="AIScript" load_steps=4 format=3 uid="uid://p6peqrov5kk5"]
+
+[ext_resource type="Script" uid="uid://c7pn0ftabih21" path="res://data/resource_bases/ai_script.gd" id="1_0jf4b"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_vfpkt"]
+[ext_resource type="Script" uid="uid://busvd8u01g3dx" path="res://data/resource_bases/ai_step.gd" id="3_u4vnh"]
+
+[resource]
+script = ExtResource("1_0jf4b")
+action_count = 1
+skills = Array[ExtResource("2_vfpkt")]([])
+skills_alt = Array[ExtResource("2_vfpkt")]([])
+skills_2D = Array[ExtResource("3_u4vnh")]([])
+skills_2D_alt = Array[ExtResource("3_u4vnh")]([])
+random_reroll_rate = 1.0
+post_loop_index = 0
+func_name = "z_spider_trapdoor"
+func2_name = "random"
+extra_action_at_round_end = false
+round_end_func_name = ""
+death_action_func = ""
+targeting_algorithm = "none"

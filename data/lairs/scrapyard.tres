@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="LairData" load_steps=9 format=3 uid="uid://dl14fkbc6ll3d"]
+
+[ext_resource type="Texture2D" uid="uid://1eb1xgau36pu" path="res://img/backgrounds/battle.png" id="1_tl6ad"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="2_31ojn"]
+[ext_resource type="Script" uid="uid://cupllfpeo2yg4" path="res://data/resource_bases/lair_data.gd" id="2_hdyta"]
+[ext_resource type="Resource" uid="uid://y5pdncqisuao" path="res://data/monsters/steel_nightmare.tres" id="2_md6ru"]
+[ext_resource type="Script" uid="uid://d0hjnuy24j60q" path="res://data/resource_bases/formation_data.gd" id="3_5mbil"]
+[ext_resource type="Resource" uid="uid://c7wfhpn1lxdgt" path="res://data/items/equipment/rubber_shield.tres" id="4_vnbbo"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="5_ogbgu"]
+
+[sub_resource type="Resource" id="Resource_ugtni"]
+script = ExtResource("3_5mbil")
+enemies = Array[ExtResource("2_31ojn")]([ExtResource("2_md6ru")])
+can_flee = false
+enemy_sprite_positions = Array[Vector2]([Vector2(410, 288)])
+summon_blacklisted = Array[bool]([])
+type = 0
+music_override = ""
+
+[resource]
+script = ExtResource("2_hdyta")
+is_cleared = null
+background = ExtResource("1_tl6ad")
+formation = SubResource("Resource_ugtni")
+gold = 4000
+fame = 250
+xp = 4000
+items = Array[ExtResource("5_ogbgu")]([ExtResource("4_vnbbo")])
+has_skill = false
+absorb_penalty_stat = null
+absorb_penalty_value = null
+locations_unlocked = null
+c_name = "Scrapyard"
+id = null
+initially_known = null
+coordinates = null

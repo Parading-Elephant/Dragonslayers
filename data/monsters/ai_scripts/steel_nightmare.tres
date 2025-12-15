@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="AIScript" load_steps=6 format=3 uid="uid://bjieeia4pe5tx"]
+
+[ext_resource type="Script" uid="uid://c7pn0ftabih21" path="res://data/resource_bases/ai_script.gd" id="1_5lms3"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_02256"]
+[ext_resource type="Resource" uid="uid://bg4d7u3rme234" path="res://data/skills/smog.tres" id="2_t6oid"]
+[ext_resource type="Resource" uid="uid://ch37v0h2y0gea" path="res://data/skills/ram.tres" id="3_gwtrx"]
+[ext_resource type="Script" uid="uid://busvd8u01g3dx" path="res://data/resource_bases/ai_step.gd" id="5_wb23n"]
+
+[resource]
+script = ExtResource("1_5lms3")
+action_count = 1
+skills = Array[ExtResource("2_02256")]([ExtResource("2_t6oid"), ExtResource("3_gwtrx"), ExtResource("3_gwtrx")])
+skills_alt = Array[ExtResource("2_02256")]([])
+skills_2D = Array[ExtResource("5_wb23n")]([])
+skills_2D_alt = Array[ExtResource("5_wb23n")]([])
+random_reroll_rate = 1.0
+post_loop_index = 0
+func_name = "z_steel_nightmare"
+func2_name = "random"
+extra_action_at_round_end = true
+round_end_func_name = "z_steel_nightmare_end"
+death_action_func = ""
+targeting_algorithm = "none"

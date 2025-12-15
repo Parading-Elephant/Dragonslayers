@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=4 format=3 uid="uid://cslgd44b50jg7"]
+
+[ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="1_kdbw8"]
+[ext_resource type="Resource" uid="uid://bwfqmw64p4rnv" path="res://data/skills/panacea.tres" id="1_ntmsy"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="2_m7y45"]
+
+[resource]
+script = ExtResource("2_m7y45")
+c_name = "Panacea"
+id = ""
+description = "Use: Cure all ailments"
+usable_in_battle = false
+usable_in_dungeon = false
+consumed_on_use = true
+is_material = false
+battle_skill = ExtResource("1_ntmsy")
+value = 400
+icon = ExtResource("1_kdbw8")

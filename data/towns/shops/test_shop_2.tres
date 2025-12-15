@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="ShopData" load_steps=15 format=3 uid="uid://c5cs8bxdbb1b1"]
+
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="1_h2d7b"]
+[ext_resource type="Resource" uid="uid://bglptwi10q6w" path="res://data/items/consumables/hi-potion.tres" id="1_lubdx"]
+[ext_resource type="Resource" uid="uid://b14bugtu41o2v" path="res://data/items/consumables/antivenom.tres" id="2_h0nmb"]
+[ext_resource type="Resource" uid="uid://b3ctv8mfwepyh" path="res://data/items/consumables/sacred_ember.tres" id="3_i1aut"]
+[ext_resource type="Resource" uid="uid://x25oqwixqy3t" path="res://data/items/equipment/longsword.tres" id="4_2520k"]
+[ext_resource type="Script" uid="uid://c0rjfqu0rip4" path="res://data/resource_bases/facilities/shop_data.gd" id="4_4887d"]
+[ext_resource type="Resource" uid="uid://df2meuw0hajyj" path="res://data/items/consumables/black_broth.tres" id="4_kg284"]
+[ext_resource type="Resource" uid="uid://dihvjh6ai7mq7" path="res://data/items/equipment/lance.tres" id="5_ilwu2"]
+[ext_resource type="Resource" uid="uid://da4olofjxb81m" path="res://data/items/equipment/pine_staff.tres" id="7_ooqph"]
+[ext_resource type="Resource" uid="uid://cu4231ke7ig3q" path="res://data/items/equipment/pouch_of_basil.tres" id="8_yv7uv"]
+[ext_resource type="Resource" uid="uid://dw5y7oh42cyly" path="res://data/items/equipment/half_helm.tres" id="9_1c11x"]
+[ext_resource type="Resource" uid="uid://do07tvkait070" path="res://data/items/equipment/full_helm.tres" id="10_c64f5"]
+[ext_resource type="Resource" uid="uid://qb0ox8m4v80x" path="res://data/items/equipment/silver_shield.tres" id="11_0gtkk"]
+[ext_resource type="Resource" uid="uid://c4tfvheo3sbp3" path="res://data/items/equipment/studded_leather.tres" id="12_ehufe"]
+
+[resource]
+resource_name = "Test Shop"
+script = ExtResource("4_4887d")
+items = Array[ExtResource("1_h2d7b")]([ExtResource("1_lubdx"), ExtResource("2_h0nmb"), ExtResource("3_i1aut"), ExtResource("4_kg284"), ExtResource("4_2520k"), ExtResource("5_ilwu2"), ExtResource("7_ooqph"), ExtResource("8_yv7uv"), ExtResource("9_1c11x"), ExtResource("10_c64f5"), ExtResource("11_0gtkk"), ExtResource("12_ehufe")])
+prices = Array[int]([200, 75, 350, 100, 300, 400, 500, 700, 300, 600, 2000, 700])
+stock_counts = Array[int]([-1, -1, 3, -1, 3, 3, 3, 1, 2, 1, 1, -1])
+c_name = "Shop"
+id = ""

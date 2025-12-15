@@ -1,0 +1,65 @@
+[gd_scene load_steps=6 format=3 uid="uid://q5rx0iltbjxk"]
+
+[ext_resource type="Texture2D" uid="uid://dkolffvd2hx55" path="res://img/icons/states/poison.png" id="1_q5lws"]
+[ext_resource type="Script" uid="uid://c4wxsjw6guerx" path="res://status_icon_template.gd" id="2_ppj3p"]
+
+[sub_resource type="Animation" id="Animation_r727g"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_pse4y"]
+resource_name = "fade"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(1, 6.27666),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_7r8c0"]
+_data = {
+&"RESET": SubResource("Animation_r727g"),
+&"fade": SubResource("Animation_pse4y")
+}
+
+[node name="StatusIconTemplate" type="TextureRect"]
+visible = false
+texture = ExtResource("1_q5lws")
+stretch_mode = 2
+script = ExtResource("2_ppj3p")
+
+[node name="Counter" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 13.0
+offset_top = 7.0
+offset_right = 53.0
+offset_bottom = 33.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 10
+text = "3"
+
+[node name="Animator" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_7r8c0")
+}

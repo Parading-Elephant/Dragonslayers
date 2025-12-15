@@ -1,0 +1,81 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=13 format=3 uid="uid://b3kq7jpnj18bo"]
+
+[ext_resource type="Script" uid="uid://c7pn0ftabih21" path="res://data/resource_bases/ai_script.gd" id="1_5pf2c"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_snqbn"]
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_wkqg1"]
+[ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="2_31ht8"]
+[ext_resource type="Resource" uid="uid://b1kfxd0vsfy4e" path="res://data/skills/paralyze.tres" id="2_a8j7e"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_wx06y"]
+[ext_resource type="Script" uid="uid://busvd8u01g3dx" path="res://data/resource_bases/ai_step.gd" id="4_nn83m"]
+[ext_resource type="Texture2D" uid="uid://cfevpsgofesx3" path="res://img/Enemies/spider_water.png" id="6_vw868"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="7_auqn6"]
+
+[sub_resource type="Resource" id="Resource_fohyf"]
+script = ExtResource("1_5pf2c")
+action_count = 1
+skills = Array[ExtResource("2_wx06y")]([ExtResource("2_a8j7e")])
+skills_alt = Array[ExtResource("2_wx06y")]([])
+skills_2D = Array[ExtResource("4_nn83m")]([])
+skills_2D_alt = Array[ExtResource("4_nn83m")]([])
+random_reroll_rate = 1.0
+post_loop_index = 0
+func_name = "random"
+func2_name = "random"
+extra_action_at_round_end = false
+round_end_func_name = ""
+death_action_func = ""
+targeting_algorithm = "none"
+
+[sub_resource type="Resource" id="Resource_jj7li"]
+script = ExtResource("1_wkqg1")
+none = 1.0
+bleed = 1.0
+poison = 1.0
+stun = 1.0
+sleep = 1.0
+paralysis = 1.0
+blind = 1.0
+fear = 1.0
+rage = 1.0
+death = 1.0
+wound = 1.0
+curse = 1.0
+petrify = 1.0
+
+[sub_resource type="Resource" id="Resource_r4ekq"]
+script = ExtResource("2_31ht8")
+none = 1.0
+force = 1.0
+fire = 0.0
+ice = 2.0
+lightning = 2.0
+dark = 1.0
+holy = 1.0
+
+[resource]
+script = ExtResource("1_snqbn")
+c_name = "Water Spider"
+id = ""
+ai_script = SubResource("Resource_fohyf")
+innate_states = Array[ExtResource("7_auqn6")]([])
+phylum = 2
+element_resistances = SubResource("Resource_r4ekq")
+ailment_resistances = SubResource("Resource_jj7li")
+level = 10
+max_hp = 50
+max_mp = 0
+patk = 30
+pdef = 35
+matk = 30
+mdef = 35
+aatk = 0
+adef = 0
+eva = 0
+spd = 25
+xp = 0
+gold = 0
+number_of_drops = 0
+item_drops = Array[String]([])
+drop_rates = Array[int]([])
+sprite = ExtResource("6_vw868")
+exclude_from_spreadsheet_view = false

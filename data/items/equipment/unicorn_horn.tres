@@ -1,0 +1,70 @@
+[gd_resource type="Resource" script_class="EquipmentData" load_steps=10 format=3 uid="uid://cx610nbxq7mn2"]
+
+[ext_resource type="Resource" uid="uid://c7wogvwmyfpxg" path="res://data/skills/revivify.tres" id="1_2ooxq"]
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_gcvh4"]
+[ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="1_rcc1b"]
+[ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="2_hk6do"]
+[ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="3_md07x"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="4_es1p0"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="6_aw16m"]
+
+[sub_resource type="Resource" id="Resource_sb3w4"]
+script = ExtResource("1_gcvh4")
+none = 1.0
+bleed = 1.0
+poison = 1.0
+stun = 1.0
+sleep = 1.0
+paralysis = 1.0
+blind = 1.0
+fear = 1.0
+rage = 1.0
+death = 1.0
+wound = 1.0
+curse = 1.0
+petrify = 1.0
+
+[sub_resource type="Resource" id="Resource_g4b26"]
+script = ExtResource("3_md07x")
+none = 1.0
+force = 1.0
+fire = 1.0
+ice = 1.0
+lightning = 1.0
+dark = 1.0
+holy = 1.0
+
+[resource]
+script = ExtResource("2_hk6do")
+type = 1
+w_class = 5
+a_class = 0
+a_subtype = 0
+character_locked = false
+characters = Array[String]([])
+replaces_basic_attack = false
+granted_skills = Array[ExtResource("4_es1p0")]([null])
+innate_states = Array[ExtResource("6_aw16m")]([])
+max_hp_e = 0
+max_mp_e = 0
+patk_e = 10
+pdef_e = 0
+matk_e = 5
+mdef_e = 5
+aatk_e = 0
+adef_e = 0
+eva_e = 0
+spd_e = 0
+element_resistances = SubResource("Resource_g4b26")
+ailment_resistances = SubResource("Resource_sb3w4")
+c_name = "Unicorn Horn"
+id = ""
+description = "P.ATK +10, M.ATK +5, M.DEF +5
+Impart: Revivify"
+usable_in_battle = false
+usable_in_dungeon = false
+consumed_on_use = true
+is_material = false
+battle_skill = ExtResource("1_2ooxq")
+value = 0
+icon = ExtResource("1_rcc1b")

@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://dyu6lprgdf5sw"]
+
+[ext_resource type="Resource" uid="uid://b67emainodudb" path="res://data/effects/injection0.tres" id="1_amsss"]
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_jyklx"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_rd5fx"]
+[ext_resource type="Resource" uid="uid://cwasgksq75hl0" path="res://data/effects/injection1.tres" id="2_v7ony"]
+[ext_resource type="Texture2D" uid="uid://cuvfvwckc0gib" path="res://img/icons/skills/force_attack_ailment.png" id="3_gr4y7"]
+
+[resource]
+script = ExtResource("1_rd5fx")
+c_name = "Snakebite"
+id = ""
+description = "(Enemy) Damage + Poison
+[HIT: 95%/100%]"
+is_basic_attack = false
+icon = ExtResource("3_gr4y7")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 8
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 0
+effects = Array[ExtResource("1_jyklx")]([ExtResource("1_amsss"), ExtResource("2_v7ony")])
+can_target_dead = false
+skips_effects_on_miss = true
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 1
+damage_type = 1
+notes = ""
+music_override = ""

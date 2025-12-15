@@ -1,0 +1,57 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://dnn1e7n8b1xm6"]
+
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_3tba5"]
+[ext_resource type="Script" uid="uid://bprqqan3gwgq1" path="res://data/resource_bases/skill_effects/damage_effect.gd" id="1_fyls4"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_txlh6"]
+[ext_resource type="Texture2D" uid="uid://b8dldswfkl8ql" path="res://img/icons/items/empty.png" id="3_otywi"]
+
+[sub_resource type="Resource" id="Resource_vckjo"]
+script = ExtResource("1_fyls4")
+damage_formula = 0
+user_patk_weight = 2.0
+user_matk_weight = 0.0
+target_pdef_weight = 1.0
+target_mdef_weight = 0.0
+flat_damage = 0
+percentile_damage = 0.0
+can_miss = false
+base_accuracy = 0
+element = 1
+damage_type = 1
+eff_phylum = 2
+damage_capped_to_hp = false
+double_damage_vs_inactionable = false
+double_damage_vs_hasnt_acted = false
+lost_hp_mult = 0.0
+c_name = ""
+notes = ""
+has_animation = true
+animation = ""
+targeting_type = 0
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""
+
+[resource]
+script = ExtResource("1_txlh6")
+c_name = "Beast Buster"
+id = ""
+description = "Effectiovv"
+is_basic_attack = false
+icon = ExtResource("3_otywi")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 0
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 0
+effects = Array[ExtResource("1_3tba5")]([SubResource("Resource_vckjo")])
+can_target_dead = false
+skips_effects_on_miss = false
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true])
+selects_random_effect = false
+element = 1
+damage_type = 1
+notes = ""
+music_override = ""

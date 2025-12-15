@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="StateEffect" load_steps=3 format=3 uid="uid://p22pr3upjfry"]
+
+[ext_resource type="Script" uid="uid://1kijnnragb0e" path="res://data/resource_bases/skill_effects/state_effect.gd" id="1_1kt5q"]
+[ext_resource type="Resource" uid="uid://ctxslm78cn1kq" path="res://data/states/curse.tres" id="2_an8v1"]
+
+[resource]
+script = ExtResource("1_1kt5q")
+type = 2
+can_miss = true
+is_indefinite = false
+base_turns = 5
+state = ExtResource("2_an8v1")
+base_accuracy = 100
+ailment_resistance_type = 11
+magnitude_formula = 0
+flat_magnitude = 0
+matk_weight = 0.0
+c_name = ""
+notes = ""
+has_animation = true
+animation = "ailment"
+targeting_type = 0
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""

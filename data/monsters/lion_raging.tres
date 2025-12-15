@@ -1,0 +1,62 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=9 format=3 uid="uid://jw7qhf4ttsxe"]
+
+[ext_resource type="Resource" uid="uid://durpsdtvh0qdl" path="res://data/monsters/ai_scripts/lion_raging_script.tres" id="1_efl1i"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_ohvoh"]
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_si7vl"]
+[ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="3_p0d5t"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="4_awtgy"]
+[ext_resource type="Texture2D" uid="uid://7xps2lo2np08" path="res://img/Enemies/lion_raging.png" id="6_qhnf1"]
+
+[sub_resource type="Resource" id="Resource_ermvm"]
+script = ExtResource("1_si7vl")
+none = 1.0
+bleed = 1.0
+poison = 1.0
+stun = 1.0
+sleep = 1.0
+paralysis = 1.0
+blind = 1.0
+fear = 0.0
+rage = 1.0
+death = 1.0
+wound = 1.0
+curse = 1.0
+petrify = 1.0
+
+[sub_resource type="Resource" id="Resource_p6tgh"]
+script = ExtResource("3_p0d5t")
+none = 1.0
+force = 1.0
+fire = 0.5
+ice = 1.5
+lightning = 1.0
+dark = 0.5
+holy = 1.5
+
+[resource]
+script = ExtResource("1_ohvoh")
+c_name = "Raging Lion"
+id = ""
+ai_script = ExtResource("1_efl1i")
+innate_states = Array[ExtResource("4_awtgy")]([])
+phylum = 2
+element_resistances = SubResource("Resource_p6tgh")
+ailment_resistances = SubResource("Resource_ermvm")
+level = 10
+max_hp = 1200
+max_mp = 0
+patk = 45
+pdef = 35
+matk = 40
+mdef = 20
+aatk = 0
+adef = 0
+eva = 0
+spd = 20
+xp = 0
+gold = 0
+number_of_drops = 0
+item_drops = Array[String]([])
+drop_rates = Array[int]([])
+sprite = ExtResource("6_qhnf1")
+exclude_from_spreadsheet_view = false

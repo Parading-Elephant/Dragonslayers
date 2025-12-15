@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="TavernData" load_steps=5 format=3 uid="uid://bvnd4uyj4pdej"]
+
+[ext_resource type="Script" uid="uid://b4pb7sg5nne1f" path="res://data/resource_bases/facilities/rumor_data.gd" id="1_ewe4s"]
+[ext_resource type="Script" uid="uid://c5qsoeiqce1gs" path="res://data/resource_bases/facilities/tavern_data.gd" id="1_mps0p"]
+[ext_resource type="Script" uid="uid://ceu1re5ietaw4" path="res://data/resource_bases/facilities/patron_data.gd" id="2_4hmd5"]
+
+[sub_resource type="Resource" id="Resource_6bosc"]
+script = ExtResource("1_ewe4s")
+c_name = "Troll"
+type = 0
+cost = 100
+purchased = false
+teaser = "A troll has taken up residence under the only bridge north. It'd be great if someone could get rid of it, but..."
+info = "...its wounds close as soon as they open. You might not be able to bring it down at all."
+
+[resource]
+script = ExtResource("1_mps0p")
+patrons = Array[ExtResource("2_4hmd5")]([])
+lair_rumors = Array[ExtResource("1_ewe4s")]([SubResource("Resource_6bosc")])
+monster_rumors = Array[ExtResource("1_ewe4s")]([])
+treasure_rumors = Array[ExtResource("1_ewe4s")]([])
+c_name = "Tavern"
+id = "town_2_tavern"

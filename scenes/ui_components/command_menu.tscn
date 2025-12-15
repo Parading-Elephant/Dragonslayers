@@ -1,0 +1,52 @@
+[gd_scene load_steps=7 format=3 uid="uid://vptnuqrn3l64"]
+
+[ext_resource type="PackedScene" uid="uid://cnt2t4rkgx841" path="res://custom_list_menu.tscn" id="1_wq1bp"]
+[ext_resource type="PackedScene" uid="uid://cxkjxpkwapm0r" path="res://scenes/ui_components/custom_list_menu_button.tscn" id="2_8m3aw"]
+[ext_resource type="Texture2D" uid="uid://c3vb60e16ewfg" path="res://img/icons/command_menu/attack.png" id="3_v3uk0"]
+[ext_resource type="Texture2D" uid="uid://dsjareqh430en" path="res://img/icons/command_menu/defend.png" id="4_e4jw5"]
+[ext_resource type="Texture2D" uid="uid://biorsjh4eipej" path="res://img/icons/command_menu/skills.png" id="5_5wl3s"]
+[ext_resource type="Texture2D" uid="uid://bwunwbcta65oa" path="res://img/icons/command_menu/item.png" id="6_wps0l"]
+
+[node name="CustomListMenu" instance=ExtResource("1_wq1bp")]
+offset_right = 200.0
+offset_bottom = 114.0
+
+[node name="AttackButton" parent="MarginContainer/ScrollContainer/MarginContainer/Options" index="0" instance=ExtResource("2_8m3aw")]
+layout_mode = 2
+focus_neighbor_top = NodePath("../ItemButton")
+focus_neighbor_bottom = NodePath("../DefendButton")
+icon = ExtResource("3_v3uk0")
+
+[node name="Label" parent="MarginContainer/ScrollContainer/MarginContainer/Options/AttackButton/MC" index="0"]
+visible = false
+
+[node name="DefendButton" parent="MarginContainer/ScrollContainer/MarginContainer/Options" index="1" instance=ExtResource("2_8m3aw")]
+layout_mode = 2
+focus_neighbor_top = NodePath("../AttackButton")
+focus_neighbor_bottom = NodePath("../SkillButton")
+text = "Defend"
+icon = ExtResource("4_e4jw5")
+
+[node name="Label" parent="MarginContainer/ScrollContainer/MarginContainer/Options/DefendButton/MC" index="0"]
+visible = false
+
+[node name="SkillButton" parent="MarginContainer/ScrollContainer/MarginContainer/Options" index="2" instance=ExtResource("2_8m3aw")]
+layout_mode = 2
+text = "Skill"
+icon = ExtResource("5_5wl3s")
+
+[node name="Label" parent="MarginContainer/ScrollContainer/MarginContainer/Options/SkillButton/MC" index="0"]
+visible = false
+
+[node name="ItemButton" parent="MarginContainer/ScrollContainer/MarginContainer/Options" index="3" instance=ExtResource("2_8m3aw")]
+layout_mode = 2
+text = "Item"
+icon = ExtResource("6_wps0l")
+
+[node name="Label" parent="MarginContainer/ScrollContainer/MarginContainer/Options/ItemButton/MC" index="0"]
+visible = false
+
+[editable path="MarginContainer/ScrollContainer/MarginContainer/Options/AttackButton"]
+[editable path="MarginContainer/ScrollContainer/MarginContainer/Options/DefendButton"]
+[editable path="MarginContainer/ScrollContainer/MarginContainer/Options/SkillButton"]
+[editable path="MarginContainer/ScrollContainer/MarginContainer/Options/ItemButton"]

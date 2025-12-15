@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://ddn2hdeehcd21"]
+
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_6jeup"]
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_p61xh"]
+[ext_resource type="Resource" uid="uid://dlndeuvtif1j8" path="res://data/effects/hatchet_job0.tres" id="1_w46do"]
+[ext_resource type="Resource" uid="uid://ccug6sngcg1hk" path="res://data/effects/hatchet_job1.tres" id="2_jtdhs"]
+[ext_resource type="Texture2D" uid="uid://b8dldswfkl8ql" path="res://img/icons/items/empty.png" id="4_6xi47"]
+
+[resource]
+script = ExtResource("1_6jeup")
+c_name = "Hatchet Job"
+id = null
+description = "(One) Damage + Blind"
+is_basic_attack = false
+icon = ExtResource("4_6xi47")
+ignores_cant_act = false
+cost_type = 2
+cost_value = null
+required_state = ""
+speed_multiplier = 1.0
+priority = null
+targeting_type = 0
+effects = Array[ExtResource("1_p61xh")]([ExtResource("1_w46do"), ExtResource("2_jtdhs")])
+can_target_dead = false
+skips_effects_on_miss = true
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 1
+damage_type = 1
+notes = "-ATK, -DEF, -SPD"
+music_override = ""

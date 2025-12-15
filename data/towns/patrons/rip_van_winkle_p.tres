@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PatronData" load_steps=3 format=3 uid="uid://djpx6d5xk8ybc"]
+
+[ext_resource type="Script" uid="uid://ceu1re5ietaw4" path="res://data/resource_bases/facilities/patron_data.gd" id="1_4nuok"]
+[ext_resource type="Texture2D" uid="uid://c4ioa2cgidcey" path="res://img/portraits/rip_van_winkle.png" id="2_lqjym"]
+
+[resource]
+script = ExtResource("1_4nuok")
+c_name = "Rip van Winkle"
+id = "rip_van_winkle"
+initial_location_id = ""
+prejoin_quote = "The quest... for rest... is not cheap..."
+join_quote = "(eyelids drooping)"
+pre_recruit_name = ""
+min_fame = 1000
+has_attribute = false
+attribute = ""
+small_portrait = ExtResource("2_lqjym")

@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://bttyk2ylxx615"]
+
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_1fewy"]
+[ext_resource type="Resource" uid="uid://bueh7kw1w82ds" path="res://data/effects/blaze0.tres" id="1_5v8n8"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_6h5ea"]
+[ext_resource type="Texture2D" uid="uid://5j3utkq3cj7s" path="res://img/icons/skills/fire_attack.png" id="2_ecq4r"]
+
+[resource]
+script = ExtResource("2_6h5ea")
+c_name = "Blaze"
+id = ""
+description = "[Enemy/All] Fire damage
+[HIT: 100%]"
+is_basic_attack = false
+icon = ExtResource("2_ecq4r")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 10
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 1
+effects = Array[ExtResource("1_1fewy")]([ExtResource("1_5v8n8")])
+can_target_dead = false
+skips_effects_on_miss = false
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 2
+damage_type = 2
+notes = ""
+music_override = ""

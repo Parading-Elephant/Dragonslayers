@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="AIScript" load_steps=6 format=3 uid="uid://bwj05epyxxii0"]
+
+[ext_resource type="Script" uid="uid://c7pn0ftabih21" path="res://data/resource_bases/ai_script.gd" id="1_18uia"]
+[ext_resource type="Resource" uid="uid://fvfma1i0ly2t" path="res://data/skills/frost.tres" id="2_d2ysp"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_orka5"]
+[ext_resource type="Resource" uid="uid://drhwarnwagjh3" path="res://data/skills/tox.tres" id="3_goslt"]
+[ext_resource type="Script" uid="uid://busvd8u01g3dx" path="res://data/resource_bases/ai_step.gd" id="5_sh7sp"]
+
+[resource]
+script = ExtResource("1_18uia")
+action_count = 1
+skills = Array[ExtResource("2_orka5")]([ExtResource("2_d2ysp"), ExtResource("3_goslt")])
+skills_alt = Array[ExtResource("2_orka5")]([])
+skills_2D = Array[ExtResource("5_sh7sp")]([])
+skills_2D_alt = Array[ExtResource("5_sh7sp")]([])
+random_reroll_rate = 1.0
+post_loop_index = 0
+func_name = "z_witch_crone"
+func2_name = "random"
+extra_action_at_round_end = true
+round_end_func_name = "z_witch_crone_end"
+death_action_func = ""
+targeting_algorithm = "none"

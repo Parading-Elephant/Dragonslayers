@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="PartyData" load_steps=6 format=3 uid="uid://di8c2t5j7mkxt"]
+
+[ext_resource type="Script" uid="uid://dkjeje4pblgiq" path="res://data/resource_bases/hero_data.gd" id="1_7sm73"]
+[ext_resource type="Resource" uid="uid://bbympyyrse5g8" path="res://data/heroes/player.tres" id="1_jli27"]
+[ext_resource type="Script" uid="uid://bfhebmrq8rwtd" path="res://data/resource_bases/party_data.gd" id="1_s7vy5"]
+[ext_resource type="Resource" uid="uid://d1byqi3aqm1t3" path="res://data/heroes/joe.tres" id="2_0tv01"]
+[ext_resource type="Resource" uid="uid://c6e53dq211w2l" path="res://data/heroes/lad.tres" id="3_1gmlg"]
+
+[resource]
+script = ExtResource("1_s7vy5")
+heroes = Array[ExtResource("1_7sm73")]([ExtResource("1_jli27"), ExtResource("2_0tv01"), ExtResource("3_1gmlg")])
+gold = 500

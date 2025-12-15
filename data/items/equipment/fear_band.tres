@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="EquipmentData" load_steps=6 format=3 uid="uid://dpqdq01voaqxo"]
+
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_20cxo"]
+[ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="1_bj5fq"]
+[ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="2_f6e0i"]
+[ext_resource type="Resource" uid="uid://tsemmm6aikye" path="res://data/states/fear.tres" id="2_o2n8e"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="3_8hxpn"]
+
+[resource]
+script = ExtResource("2_f6e0i")
+type = 3
+w_class = 0
+a_class = 0
+a_subtype = 0
+character_locked = false
+characters = Array[String]([])
+replaces_basic_attack = false
+granted_skills = Array[ExtResource("1_20cxo")]([])
+innate_states = Array[ExtResource("3_8hxpn")]([ExtResource("2_o2n8e")])
+max_hp_e = 0
+max_mp_e = 0
+patk_e = 0
+pdef_e = 0
+matk_e = 0
+mdef_e = 0
+aatk_e = 0
+adef_e = 0
+eva_e = 0
+spd_e = 0
+c_name = "Rage Band"
+id = ""
+description = "[DEBUG] Rage"
+usable_in_battle = false
+usable_in_dungeon = false
+consumed_on_use = true
+is_material = false
+value = 0
+icon = ExtResource("1_bj5fq")

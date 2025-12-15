@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="DamageEffect" load_steps=2 format=3 uid="uid://b1x7mkkxon4kd"]
+
+[ext_resource type="Script" uid="uid://bprqqan3gwgq1" path="res://data/resource_bases/skill_effects/damage_effect.gd" id="1_gxru4"]
+
+[resource]
+script = ExtResource("1_gxru4")
+damage_formula = 0
+user_patk_weight = 0.0
+user_matk_weight = 4.0
+target_pdef_weight = 0.0
+target_mdef_weight = 2.0
+flat_damage = 0
+percentile_damage = 0.0
+can_miss = false
+base_accuracy = 150
+element = 0
+damage_type = 2
+eff_phylum = 0
+damage_capped_to_hp = false
+double_damage_vs_inactionable = false
+double_damage_vs_hasnt_acted = false
+lost_hp_mult = 0.0
+c_name = ""
+notes = ""
+has_animation = true
+animation = "atk_fire"
+targeting_type = 1
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""

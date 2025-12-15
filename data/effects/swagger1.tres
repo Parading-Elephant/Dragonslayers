@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="StateEffect" load_steps=3 format=3 uid="uid://chgjdub15uhr7"]
+
+[ext_resource type="Script" uid="uid://1kijnnragb0e" path="res://data/resource_bases/skill_effects/state_effect.gd" id="1_dtw28"]
+[ext_resource type="Resource" uid="uid://d3qx3qr3uy0s1" path="res://data/states/eva_down_50.tres" id="2_lm8h5"]
+
+[resource]
+script = ExtResource("1_dtw28")
+type = 2
+can_miss = false
+is_indefinite = false
+base_turns = 4
+state = ExtResource("2_lm8h5")
+base_accuracy = 100
+ailment_resistance_type = 6
+magnitude_formula = 0
+flat_magnitude = 0
+matk_weight = 0.0
+c_name = ""
+notes = ""
+has_animation = true
+animation = "debuff"
+targeting_type = 6
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""

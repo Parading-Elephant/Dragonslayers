@@ -1,0 +1,444 @@
+[gd_scene load_steps=11 format=3 uid="uid://ce1im1wxwr4f8"]
+
+[ext_resource type="Script" uid="uid://bmdcuxs7elppi" path="res://tavern.gd" id="1_0kk1m"]
+[ext_resource type="Resource" uid="uid://t354vymq2i36" path="res://data/towns/taverns/test_tavern_1.tres" id="2_e64hk"]
+[ext_resource type="Script" uid="uid://dqixyvskrr7bb" path="res://PatronScreen.gd" id="3_5jw47"]
+[ext_resource type="Script" uid="uid://b2bg3gwrbw4i3" path="res://item_list_custom.gd" id="3_mb5li"]
+[ext_resource type="Script" uid="uid://d13amha4nivmp" path="res://patron_list.gd" id="3_vihjc"]
+[ext_resource type="PackedScene" uid="uid://dhk7pjljcccs4" path="res://status_panel.tscn" id="4_lhb0g"]
+[ext_resource type="Texture2D" uid="uid://ch1w1hdl2vv8" path="res://img/portraits/portrait_player.png" id="5_lk6tm"]
+[ext_resource type="FontFile" uid="uid://bo1tdkw50jbs5" path="res://CENTURY.TTF" id="6_cga80"]
+[ext_resource type="Texture2D" uid="uid://cxsfxon31t8ql" path="res://img/looting_screen/speech_bubble_background.png" id="6_spu1y"]
+[ext_resource type="FontFile" uid="uid://dx233ldeukqfu" path="res://PRISTINA.TTF" id="7_7hsa2"]
+
+[node name="Tavern" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0kk1m")
+d = ExtResource("2_e64hk")
+
+[node name="MainOptionList" type="ItemList" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 192.0
+offset_bottom = 144.0
+item_count = 4
+item_0/text = "Bartender"
+item_1/text = "Patrons"
+item_2/text = "Party"
+item_3/text = "Exit"
+script = ExtResource("3_mb5li")
+
+[node name="BartenderOptionList" type="ItemList" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 192.0
+offset_bottom = 144.0
+item_count = 1
+item_0/text = "Rumors"
+script = ExtResource("3_mb5li")
+
+[node name="RumorList" type="ItemList" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 384.0
+offset_bottom = 144.0
+item_count = 4
+item_0/text = "Lairs"
+item_1/text = "Monsters"
+item_2/text = "Treasures"
+item_3/text = "Cancel"
+script = ExtResource("3_mb5li")
+
+[node name="RumorPrices" type="VBoxContainer" parent="RumorList"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 263.0
+offset_top = 5.0
+offset_right = 351.0
+offset_bottom = 125.0
+theme_override_constants/separation = 1
+
+[node name="RumorPrice1" type="Label" parent="RumorList/RumorPrices"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+text = "500"
+horizontal_alignment = 2
+
+[node name="RumorPrice2" type="Label" parent="RumorList/RumorPrices"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+text = "500"
+horizontal_alignment = 2
+
+[node name="RumorPrice3" type="Label" parent="RumorList/RumorPrices"]
+visible = false
+layout_mode = 2
+text = "500"
+horizontal_alignment = 2
+
+[node name="RumorPrice4" type="Label" parent="RumorList/RumorPrices"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+text = "500"
+horizontal_alignment = 2
+
+[node name="MonsterList" type="ItemList" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 192.0
+offset_bottom = 144.0
+item_count = 4
+item_0/text = "Lairs"
+item_1/text = "Monsters"
+item_2/text = "Treasures"
+item_3/text = "Cancel"
+
+[node name="TreasureList" type="ItemList" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 192.0
+offset_bottom = 144.0
+item_count = 4
+item_0/text = "Lairs"
+item_1/text = "Monsters"
+item_2/text = "Treasures"
+item_3/text = "Cancel"
+
+[node name="PartyMemberList" type="ItemList" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 192.0
+offset_bottom = 144.0
+script = ExtResource("3_mb5li")
+
+[node name="PartyMemberOptions" type="ItemList" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 192.0
+offset_bottom = 120.0
+item_count = 2
+item_0/text = "Equipment"
+item_1/text = "Part Ways"
+script = ExtResource("3_mb5li")
+
+[node name="PatronList" type="ItemList" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 192.0
+offset_bottom = 144.0
+script = ExtResource("3_vihjc")
+
+[node name="PatronScreen" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 0
+offset_left = -8.0
+offset_right = 824.0
+offset_bottom = 640.0
+script = ExtResource("3_5jw47")
+
+[node name="Attribute" type="Label" parent="PatronScreen"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+offset_left = 72.0
+offset_top = 142.0
+offset_right = 328.0
+offset_bottom = 168.0
+theme_override_fonts/font = ExtResource("6_cga80")
+theme_override_font_sizes/font_size = 24
+text = "Attribute: Saintheart"
+
+[node name="Name" type="Label" parent="PatronScreen"]
+unique_name_in_owner = true
+layout_mode = 2
+offset_left = 16.0
+offset_right = 316.0
+offset_bottom = 95.0
+theme_override_fonts/font = ExtResource("7_7hsa2")
+theme_override_font_sizes/font_size = 100
+text = "Helen GB"
+
+[node name="Panel" type="Panel" parent="PatronScreen"]
+layout_mode = 0
+offset_left = 52.0
+offset_top = 117.0
+offset_right = 333.0
+offset_bottom = 213.0
+
+[node name="MinFame" type="Label" parent="PatronScreen/Panel"]
+unique_name_in_owner = true
+layout_mode = 2
+offset_left = 8.0
+offset_right = 130.0
+offset_bottom = 33.0
+theme_override_fonts/font = ExtResource("6_cga80")
+theme_override_font_sizes/font_size = 24
+text = "Min. Fame"
+
+[node name="MinFame2" type="Label" parent="PatronScreen/Panel"]
+unique_name_in_owner = true
+layout_mode = 2
+offset_left = 215.0
+offset_right = 275.0
+offset_bottom = 33.0
+size_flags_horizontal = 10
+theme_override_fonts/font = ExtResource("6_cga80")
+theme_override_font_sizes/font_size = 24
+text = "300"
+horizontal_alignment = 2
+
+[node name="Share" type="Label" parent="PatronScreen/Panel"]
+unique_name_in_owner = true
+layout_mode = 2
+offset_left = 8.0
+offset_top = 30.0
+offset_right = 74.0
+offset_bottom = 63.0
+theme_override_fonts/font = ExtResource("6_cga80")
+theme_override_font_sizes/font_size = 24
+text = "Share"
+
+[node name="Share2" type="Label" parent="PatronScreen/Panel"]
+unique_name_in_owner = true
+layout_mode = 2
+offset_left = 192.0
+offset_top = 30.0
+offset_right = 276.0
+offset_bottom = 63.0
+size_flags_horizontal = 10
+theme_override_fonts/font = ExtResource("6_cga80")
+theme_override_font_sizes/font_size = 24
+text = "25%"
+horizontal_alignment = 2
+
+[node name="Proficiencies" type="Label" parent="PatronScreen/Panel"]
+layout_mode = 2
+offset_left = 8.0
+offset_top = 60.0
+offset_right = 151.0
+offset_bottom = 93.0
+size_flags_horizontal = 2
+theme_override_fonts/font = ExtResource("6_cga80")
+theme_override_font_sizes/font_size = 24
+text = "Equip"
+
+[node name="ProficiencyIcons" type="HBoxContainer" parent="PatronScreen/Panel"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 81.0
+offset_top = 60.0
+offset_right = 275.0
+offset_bottom = 85.0
+theme_override_constants/separation = 4
+alignment = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PatronScreen/Panel"]
+visible = false
+layout_mode = 0
+offset_left = 8.0
+offset_right = 256.0
+offset_bottom = 123.0
+theme_override_constants/separation = -3
+
+[node name="FameReqContainer" type="HBoxContainer" parent="PatronScreen/Panel/VBoxContainer"]
+layout_mode = 2
+
+[node name="ShareContainer" type="HBoxContainer" parent="PatronScreen/Panel/VBoxContainer"]
+layout_mode = 2
+
+[node name="ProficiencyContainer" type="HBoxContainer" parent="PatronScreen/Panel/VBoxContainer"]
+layout_mode = 2
+
+[node name="Weapons" type="Label" parent="PatronScreen/Panel/VBoxContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_cga80")
+theme_override_font_sizes/font_size = 24
+text = "Weapons:"
+
+[node name="Armor" type="Label" parent="PatronScreen/Panel/VBoxContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_cga80")
+theme_override_font_sizes/font_size = 24
+text = "Armor:"
+
+[node name="Line2D" type="Line2D" parent="PatronScreen/Panel"]
+visible = false
+position = Vector2(-1, -4)
+points = PackedVector2Array(8, 32, 221, 32)
+width = 1.0
+
+[node name="Line2D" type="Line2D" parent="PatronScreen/Panel/Line2D"]
+position = Vector2(-1, 30)
+points = PackedVector2Array(8, 32, 238, 32)
+width = 1.0
+
+[node name="Line2D" type="Line2D" parent="PatronScreen/Panel/Line2D/Line2D"]
+position = Vector2(-1, 30)
+points = PackedVector2Array(8, 32, 249, 32)
+width = 1.0
+
+[node name="RecruitChoice" type="ItemList" parent="PatronScreen"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 680.0
+offset_top = 448.0
+offset_right = 768.0
+offset_bottom = 512.0
+item_count = 2
+item_0/text = "Recruit"
+item_1/text = "Cancel"
+script = ExtResource("3_mb5li")
+
+[node name="PortraitSmall" type="TextureRect" parent="PatronScreen"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 24.0
+offset_top = 512.0
+offset_right = 126.0
+offset_bottom = 614.0
+texture = ExtResource("5_lk6tm")
+
+[node name="Bubble" type="TextureRect" parent="PatronScreen"]
+layout_mode = 0
+offset_left = 144.0
+offset_top = 520.0
+offset_right = 544.0
+offset_bottom = 624.0
+texture = ExtResource("6_spu1y")
+stretch_mode = 2
+
+[node name="BubbleText" type="Label" parent="PatronScreen"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 192.0
+offset_top = 528.0
+offset_right = 536.0
+offset_bottom = 600.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Testing..."
+autowrap_mode = 3
+metadata/_edit_lock_ = true
+
+[node name="Line2D" type="Line2D" parent="PatronScreen"]
+position = Vector2(0, 77)
+points = PackedVector2Array(0, 0, 736, 0)
+width = 2.0
+
+[node name="LevelLabel" type="Label" parent="PatronScreen"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 630.0
+offset_top = 50.0
+offset_right = 733.0
+offset_bottom = 83.0
+theme_override_fonts/font = ExtResource("6_cga80")
+theme_override_font_sizes/font_size = 24
+text = "Lv. 45"
+horizontal_alignment = 2
+
+[node name="RumorTextDisplay" type="Panel" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 576.0
+offset_top = 320.0
+offset_right = 808.0
+offset_bottom = 616.0
+
+[node name="MarginContainer" type="MarginContainer" parent="RumorTextDisplay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+metadata/_edit_lock_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RumorTextDisplay/MarginContainer"]
+layout_mode = 2
+
+[node name="RumorTeaser" type="Label" parent="RumorTextDisplay/MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Lorem ipsum etc. etc. etc."
+autowrap_mode = 3
+
+[node name="HSeparator" type="HSeparator" parent="RumorTextDisplay/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="RumorInfo" type="Label" parent="RumorTextDisplay/MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "???"
+autowrap_mode = 3
+
+[node name="StatusPanel" parent="." instance=ExtResource("4_lhb0g")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 248.0
+offset_top = 24.0
+offset_right = 808.0
+offset_bottom = 616.0
+
+[connection signal="focus_entered" from="MainOptionList" to="." method="_on_main_option_list_focus_entered"]
+[connection signal="gui_input" from="MainOptionList" to="." method="_on_main_option_list_gui_input"]
+[connection signal="item_activated" from="MainOptionList" to="." method="_on_main_option_list_item_activated"]
+[connection signal="gui_input" from="BartenderOptionList" to="." method="_on_bartender_option_list_gui_input"]
+[connection signal="item_activated" from="BartenderOptionList" to="." method="_on_bartender_option_list_item_activated"]
+[connection signal="gui_input" from="RumorList" to="." method="_on_rumor_list_gui_input"]
+[connection signal="item_activated" from="RumorList" to="." method="_on_rumor_list_item_activated"]
+[connection signal="item_selected" from="RumorList" to="." method="_on_rumor_list_item_selected"]
+[connection signal="gui_input" from="PartyMemberList" to="." method="_on_bartender_option_list_gui_input"]
+[connection signal="item_activated" from="PartyMemberList" to="." method="_on_party_member_list_item_activated"]
+[connection signal="item_selected" from="PartyMemberList" to="." method="_on_party_member_list_item_selected"]
+[connection signal="gui_input" from="PartyMemberOptions" to="." method="_on_party_member_options_gui_input"]
+[connection signal="item_activated" from="PartyMemberOptions" to="." method="_on_party_member_options_item_activated"]
+[connection signal="gui_input" from="PatronList" to="." method="_on_bartender_option_list_gui_input"]
+[connection signal="gui_input" from="PatronList" to="PatronList" method="_on_gui_input"]
+[connection signal="item_activated" from="PatronList" to="." method="_on_patron_list_item_activated"]
+[connection signal="item_selected" from="PatronList" to="PatronList" method="_on_item_selected"]
+[connection signal="accepted" from="PatronScreen" to="." method="_on_patron_screen_accepted"]
+[connection signal="rejected" from="PatronScreen" to="." method="_on_patron_screen_rejected"]
+[connection signal="cancelled" from="PatronScreen/RecruitChoice" to="PatronScreen" method="_on_recruit_choice_cancelled"]
+[connection signal="item_activated" from="PatronScreen/RecruitChoice" to="PatronScreen" method="_on_recruit_choice_item_activated"]

@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="LairData" load_steps=12 format=3 uid="uid://bh164kajactpi"]
+
+[ext_resource type="Texture2D" uid="uid://1eb1xgau36pu" path="res://img/backgrounds/battle.png" id="1_s6m73"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="2_ks7q1"]
+[ext_resource type="Script" uid="uid://cupllfpeo2yg4" path="res://data/resource_bases/lair_data.gd" id="2_u284m"]
+[ext_resource type="Resource" uid="uid://o4xuusfdav5" path="res://data/monsters/spider.tres" id="2_xscho"]
+[ext_resource type="Script" uid="uid://d0hjnuy24j60q" path="res://data/resource_bases/formation_data.gd" id="3_03r47"]
+[ext_resource type="Resource" uid="uid://b6hi66t81ekib" path="res://data/monsters/mantis.tres" id="3_l240c"]
+[ext_resource type="Resource" uid="uid://hwpspuxnwuau" path="res://data/items/consumables/silk.tres" id="5_h002q"]
+[ext_resource type="Resource" uid="uid://b8477l44o0gqt" path="res://data/items/equipment/foreleg_blade.tres" id="6_77wci"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="6_edkju"]
+[ext_resource type="Resource" uid="uid://vwsk3604ak0v" path="res://data/skills/wide_web.tres" id="8_nsopc"]
+
+[sub_resource type="Resource" id="Resource_wvn6g"]
+script = ExtResource("3_03r47")
+enemies = Array[ExtResource("2_ks7q1")]([ExtResource("2_xscho"), ExtResource("3_l240c")])
+can_flee = false
+enemy_sprite_positions = Array[Vector2]([Vector2(210, 288), Vector2(610, 288)])
+summon_blacklisted = Array[bool]([])
+type = 0
+music_override = ""
+
+[resource]
+script = ExtResource("2_u284m")
+is_cleared = null
+background = ExtResource("1_s6m73")
+formation = SubResource("Resource_wvn6g")
+gold = 500
+fame = 150
+xp = 1200
+items = Array[ExtResource("6_edkju")]([ExtResource("5_h002q"), ExtResource("6_77wci")])
+has_skill = null
+skill_absorbed = ExtResource("8_nsopc")
+absorb_penalty_stat = 6
+absorb_penalty_value = 2
+locations_unlocked = null
+c_name = "Giant's Garden"
+id = "giants_garden"
+initially_known = null
+coordinates = null

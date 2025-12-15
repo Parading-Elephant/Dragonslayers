@@ -1,0 +1,10 @@
+PAIN MAGNET ALPHA: Target ally is more likely to be hit by randomly-aimed skills
+PAIN MAGNET BETA: Target enemy is more likely to be hit by randomly-aimed skills
+
+WALL OF FIRE: All allies gain Fire Amp and Ice Seal
+WALL OF ICE: All allies gain Ice Amp and Fire Seal
+
+RED RAIN: (Knife) DMG + Bleed to all
+
+ZODIAC SKILLS: Based on character's birthday
+

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="EventData" load_steps=2 format=3 uid="uid://0xkp411w2ihu"]
+
+[ext_resource type="Script" uid="uid://7p31sugxyrxy" path="res://data/resource_bases/event_data.gd" id="1_5ecdn"]
+
+[resource]
+script = ExtResource("1_5ecdn")
+c_name = "Joe's Demand"
+id = "joe_demand"
+next_screen = 2
+priority = 1
+type = 0
+weight = 1.0
+general_pool = false
+tags = Array[String]([])
+repeatable = false
+minimum_player_level = 1
+minimum_fame = 0
+minimum_gold = 0
+skippable = false
+bgm_id = "event_trick"
+function_name = "z_joe_demand"
+encounter_at_end = false

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="EventData" load_steps=2 format=3 uid="uid://bx1eooehve2fj"]
+
+[ext_resource type="Script" uid="uid://7p31sugxyrxy" path="res://data/resource_bases/event_data.gd" id="1_ctgg7"]
+
+[resource]
+script = ExtResource("1_ctgg7")
+c_name = ""
+id = ""
+next_screen = 2
+priority = 2
+type = 0
+weight = 1.0
+general_pool = false
+tags = Array[String]([])
+repeatable = false
+minimum_player_level = 1
+minimum_fame = 0
+minimum_gold = 0
+skippable = false
+bgm_id = "none"
+function_name = "z_test_event_super_high_priority"
+encounter_at_end = false

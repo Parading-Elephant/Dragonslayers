@@ -1,0 +1,62 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=9 format=3 uid="uid://d2pad4b8j4kiu"]
+
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_gv560"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_h6sbg"]
+[ext_resource type="Resource" uid="uid://dl6yiphxri4wh" path="res://data/monsters/ai_scripts/last_mammoth_script.tres" id="1_t7bld"]
+[ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="2_upoks"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="4_cyqlj"]
+[ext_resource type="Texture2D" uid="uid://dkkaqwuxb3j8j" path="res://img/Enemies/last_mammoth.png" id="6_m4amp"]
+
+[sub_resource type="Resource" id="Resource_qkmj0"]
+script = ExtResource("1_gv560")
+none = 1.0
+bleed = 0.5
+poison = 1.0
+stun = 0.5
+sleep = 1.5
+paralysis = 1.0
+blind = 1.0
+fear = 2.0
+rage = 2.0
+death = 1.0
+wound = 1.0
+curse = 1.0
+petrify = 1.0
+
+[sub_resource type="Resource" id="Resource_di3sk"]
+script = ExtResource("2_upoks")
+none = 1.0
+force = 1.0
+fire = 2.0
+ice = 0.0
+lightning = 1.0
+dark = 1.0
+holy = 1.0
+
+[resource]
+script = ExtResource("1_h6sbg")
+c_name = "Last Mammoth"
+id = ""
+ai_script = ExtResource("1_t7bld")
+innate_states = Array[ExtResource("4_cyqlj")]([])
+phylum = 2
+element_resistances = SubResource("Resource_di3sk")
+ailment_resistances = SubResource("Resource_qkmj0")
+level = 10
+max_hp = 1500
+max_mp = 0
+patk = 37
+pdef = 30
+matk = 36
+mdef = 30
+aatk = 0
+adef = 0
+eva = -20
+spd = 20
+xp = 0
+gold = 0
+number_of_drops = 0
+item_drops = Array[String]([])
+drop_rates = Array[int]([])
+sprite = ExtResource("6_m4amp")
+exclude_from_spreadsheet_view = false

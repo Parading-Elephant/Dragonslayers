@@ -1,0 +1,81 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=9 format=3 uid="uid://bdecvcarmgfpr"]
+
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_dwujc"]
+[ext_resource type="Script" uid="uid://bprqqan3gwgq1" path="res://data/resource_bases/skill_effects/damage_effect.gd" id="1_eg5er"]
+[ext_resource type="Script" uid="uid://1kijnnragb0e" path="res://data/resource_bases/skill_effects/state_effect.gd" id="2_o6utf"]
+[ext_resource type="Resource" uid="uid://cx4r67rs28wek" path="res://data/states/slow.tres" id="3_pweo3"]
+[ext_resource type="Texture2D" uid="uid://cuvfvwckc0gib" path="res://img/icons/skills/force_attack_ailment.png" id="4_hjabl"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="5_07k3k"]
+
+[sub_resource type="Resource" id="Resource_ky455"]
+script = ExtResource("1_eg5er")
+damage_formula = 0
+user_patk_weight = 3.0
+user_matk_weight = 0.0
+target_pdef_weight = 1.5
+target_mdef_weight = 0.0
+flat_damage = 0
+percentile_damage = 0.0
+can_miss = true
+base_accuracy = 100
+element = 1
+damage_type = 1
+eff_phylum = 0
+damage_capped_to_hp = false
+double_damage_vs_inactionable = false
+double_damage_vs_hasnt_acted = false
+lost_hp_mult = 0.0
+c_name = ""
+notes = ""
+has_animation = true
+animation = "atk_force"
+targeting_type = 0
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""
+
+[sub_resource type="Resource" id="Resource_afm0v"]
+script = ExtResource("2_o6utf")
+type = 2
+can_miss = true
+is_indefinite = false
+base_turns = 4
+state = ExtResource("3_pweo3")
+base_accuracy = 100
+ailment_resistance_type = 0
+magnitude_formula = 0
+flat_magnitude = 0
+matk_weight = 0.0
+c_name = ""
+notes = ""
+has_animation = true
+animation = "ailment"
+targeting_type = 0
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""
+
+[resource]
+script = ExtResource("5_07k3k")
+c_name = "Sic: Legs"
+id = ""
+description = "[Falcon] [Foe/One] Moderate physical damage + Slow (4 turns)
+[HIT: 100%/100%]"
+is_basic_attack = false
+icon = ExtResource("4_hjabl")
+ignores_cant_act = false
+cost_type = 2
+cost_value = 0
+required_state = "falcon_perched"
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 0
+effects = Array[ExtResource("1_dwujc")]([SubResource("Resource_ky455"), SubResource("Resource_afm0v")])
+can_target_dead = false
+skips_effects_on_miss = true
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 0
+damage_type = 0
+notes = ""
+music_override = ""

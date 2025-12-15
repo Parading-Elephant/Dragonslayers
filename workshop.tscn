@@ -1,0 +1,87 @@
+[gd_scene load_steps=3 format=3 uid="uid://c51cpa6obs30q"]
+
+[ext_resource type="Script" uid="uid://mdll8hyw8mat" path="res://workshop.gd" id="1_8wb21"]
+[ext_resource type="Script" uid="uid://b2bg3gwrbw4i3" path="res://item_list_custom.gd" id="2_lg5vk"]
+
+[node name="Workshop" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8wb21")
+
+[node name="MainMenu" type="ItemList" parent="."]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 192.0
+offset_bottom = 256.0
+item_count = 3
+item_0/text = "Order"
+item_1/text = "List"
+item_2/text = "Leave"
+script = ExtResource("2_lg5vk")
+
+[node name="MaterialMenu" type="ItemList" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 192.0
+offset_bottom = 256.0
+script = ExtResource("2_lg5vk")
+
+[node name="ItemCountTemplate" type="Label" parent="MaterialMenu"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+offset_left = 104.0
+offset_top = 5.0
+offset_right = 160.0
+offset_bottom = 31.0
+text = "1"
+horizontal_alignment = 2
+
+[node name="ItemCounts" type="VBoxContainer" parent="MaterialMenu"]
+layout_mode = 0
+offset_left = 104.0
+offset_top = 5.0
+offset_right = 160.0
+offset_bottom = 237.0
+theme_override_constants/separation = 1
+
+[node name="ProductMenu" type="ItemList" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 192.0
+offset_bottom = 256.0
+script = ExtResource("2_lg5vk")
+
+[node name="ItemDescriptionPanel" type="Panel" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 640.0
+offset_top = 384.0
+offset_right = 808.0
+offset_bottom = 616.0
+
+[node name="ItemDescriptionText" type="Label" parent="ItemDescriptionPanel"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 160.0
+offset_bottom = 224.0
+
+[connection signal="cancelled" from="MainMenu" to="." method="_on_main_menu_cancelled"]
+[connection signal="item_activated" from="MainMenu" to="." method="_on_main_menu_item_activated"]
+[connection signal="cancelled" from="MaterialMenu" to="." method="_on_material_menu_cancelled"]
+[connection signal="item_activated" from="MaterialMenu" to="." method="_on_material_menu_item_activated"]
+[connection signal="closed" from="ProductMenu" to="." method="_on_product_menu_closed"]
+[connection signal="item_activated" from="ProductMenu" to="." method="_on_product_menu_item_activated"]
+[connection signal="item_selected" from="ProductMenu" to="." method="_on_product_menu_item_selected"]

@@ -1,0 +1,69 @@
+[gd_resource type="Resource" script_class="EquipmentData" load_steps=9 format=3 uid="uid://bmcfpradsuj7"]
+
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_kqui3"]
+[ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="1_spbg1"]
+[ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="2_nyswl"]
+[ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="2_sahjj"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="3_jleyq"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="5_n7laj"]
+
+[sub_resource type="Resource" id="Resource_s3i5x"]
+script = ExtResource("1_kqui3")
+none = 1.0
+bleed = 1.0
+poison = 1.0
+stun = 1.0
+sleep = 1.0
+paralysis = 1.0
+blind = 1.0
+fear = 1.0
+rage = 1.0
+death = 1.0
+wound = 1.0
+curse = 1.0
+petrify = 1.0
+
+[sub_resource type="Resource" id="Resource_td5of"]
+script = ExtResource("2_nyswl")
+none = 1.0
+force = 1.0
+fire = 1.0
+ice = 1.0
+lightning = 1.0
+dark = 1.0
+holy = 1.0
+
+[resource]
+script = ExtResource("2_sahjj")
+type = 1
+w_class = 4
+a_class = 0
+a_subtype = 0
+character_locked = false
+characters = Array[String]([])
+replaces_basic_attack = false
+granted_skills = Array[ExtResource("3_jleyq")]([])
+innate_states = Array[ExtResource("5_n7laj")]([])
+max_hp_e = 0
+max_mp_e = 0
+patk_e = 15
+pdef_e = 0
+matk_e = 0
+mdef_e = 0
+aatk_e = 0
+adef_e = 0
+eva_e = 0
+spd_e = 0
+element_resistances = SubResource("Resource_td5of")
+ailment_resistances = SubResource("Resource_s3i5x")
+c_name = "Longbow"
+id = ""
+description = "P.ATK +15
+
+The weapon that ruled a generation."
+usable_in_battle = false
+usable_in_dungeon = false
+consumed_on_use = true
+is_material = false
+value = 0
+icon = ExtResource("1_spbg1")

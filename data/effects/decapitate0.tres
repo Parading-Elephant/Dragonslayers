@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="InstantDeathEffect" load_steps=2 format=3 uid="uid://c326gppy4ml70"]
+
+[ext_resource type="Script" uid="uid://cb8dmxxbq4rvu" path="res://data/resource_bases/skill_effects/instant_death_effect.gd" id="1_hme48"]
+
+[resource]
+script = ExtResource("1_hme48")
+can_miss = true
+base_accuracy = 100
+c_name = "Decapitate"
+notes = ""
+has_animation = true
+animation = "atk_phys"
+targeting_type = 0
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""

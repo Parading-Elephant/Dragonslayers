@@ -1,0 +1,74 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=9 format=3 uid="uid://brgpbhuidxa8p"]
+
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_4kt24"]
+[ext_resource type="Texture2D" uid="uid://ckpqdmwaplgwb" path="res://img/icons/skills/debuff.png" id="1_8y8wy"]
+[ext_resource type="Script" uid="uid://1kijnnragb0e" path="res://data/resource_bases/skill_effects/state_effect.gd" id="1_bdw5m"]
+[ext_resource type="Resource" uid="uid://cmmik6sk58ubx" path="res://data/states/patk_down_0_5.tres" id="2_35xvf"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_lwyy6"]
+[ext_resource type="Resource" uid="uid://c87jj2jia4v1g" path="res://data/states/pdef_down_2.tres" id="3_afqf6"]
+
+[sub_resource type="Resource" id="Resource_w5sdh"]
+script = ExtResource("1_bdw5m")
+type = 1
+can_miss = false
+is_indefinite = false
+base_turns = 4
+state = ExtResource("2_35xvf")
+base_accuracy = 100
+ailment_resistance_type = 0
+magnitude_formula = 0
+flat_magnitude = 0
+matk_weight = 0.0
+c_name = ""
+notes = ""
+has_animation = true
+animation = "debuff"
+targeting_type = 0
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""
+
+[sub_resource type="Resource" id="Resource_twc8g"]
+script = ExtResource("1_bdw5m")
+type = 0
+can_miss = false
+is_indefinite = false
+base_turns = 4
+state = ExtResource("3_afqf6")
+base_accuracy = 100
+ailment_resistance_type = 0
+magnitude_formula = 0
+flat_magnitude = 0
+matk_weight = 0.0
+c_name = ""
+notes = ""
+has_animation = true
+animation = "debuff"
+targeting_type = 0
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""
+
+[resource]
+script = ExtResource("2_lwyy6")
+c_name = "Wither"
+id = ""
+description = "One foe: P.ATK * 0.5, P.DEF * 0.5 (4 turns)"
+is_basic_attack = false
+icon = ExtResource("1_8y8wy")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 50
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 0
+effects = Array[ExtResource("1_4kt24")]([SubResource("Resource_w5sdh"), SubResource("Resource_twc8g")])
+can_target_dead = false
+skips_effects_on_miss = false
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 0
+damage_type = 0
+notes = ""
+music_override = ""

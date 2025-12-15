@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://8f63jnmhqghn"]
+
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_0igbw"]
+[ext_resource type="Resource" uid="uid://bl2rwxxhdo1h3" path="res://data/effects/dessert0.tres" id="1_ba5mp"]
+[ext_resource type="Texture2D" uid="uid://b8rn1ou13dwr5" path="res://img/icons/skills/heal.png" id="1_ff5ft"]
+[ext_resource type="Resource" uid="uid://4taxyy2co1o1" path="res://data/effects/dessert1.tres" id="2_aep5u"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_tjlyp"]
+
+[resource]
+script = ExtResource("2_tjlyp")
+c_name = "Dessert"
+id = ""
+description = "All allies: Healing (strong) + Slow"
+is_basic_attack = false
+icon = ExtResource("1_ff5ft")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 30
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 4
+effects = Array[ExtResource("1_0igbw")]([ExtResource("1_ba5mp"), ExtResource("2_aep5u")])
+can_target_dead = false
+skips_effects_on_miss = false
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 0
+damage_type = 0
+notes = "TODO: Bonus effect if used after Main Course"
+music_override = ""

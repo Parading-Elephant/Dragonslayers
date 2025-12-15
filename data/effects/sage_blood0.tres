@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MPEffect" load_steps=2 format=3 uid="uid://dc6wfubarduie"]
+
+[ext_resource type="Script" uid="uid://b2qpnlg3h152b" path="res://data/resource_bases/skill_effects/mp_effect.gd" id="1_wos62"]
+
+[resource]
+script = ExtResource("1_wos62")
+type = 1
+flat_restoration = 0
+percentile_restoration = 100
+user_patk_weight = 0.0
+user_matk_weight = 0.0
+user_max_hp_weight = 0.0
+user_current_hp_weight = 0.0
+c_name = ""
+notes = ""
+has_animation = true
+animation = "heal"
+targeting_type = 3
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""

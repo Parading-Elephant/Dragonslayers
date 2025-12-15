@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="SummonEffect" load_steps=2 format=3 uid="uid://cyw2igr8gmewd"]
+
+[ext_resource type="Script" uid="uid://db0ltt8juw4rm" path="res://data/resource_bases/skill_effects/summon_effect.gd" id="1_76n8i"]
+
+[resource]
+script = ExtResource("1_76n8i")
+summons = Array[String](["spider_water"])
+summon_positions = Array[int]([])
+req_empty_field = false
+c_name = ""
+notes = ""
+has_animation = false
+animation = ""
+targeting_type = 0
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""

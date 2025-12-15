@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="AIScript" load_steps=4 format=3 uid="uid://cw61hdo5hqeb2"]
+
+[ext_resource type="Script" uid="uid://c7pn0ftabih21" path="res://data/resource_bases/ai_script.gd" id="1_4sph7"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_cuwca"]
+[ext_resource type="Script" uid="uid://busvd8u01g3dx" path="res://data/resource_bases/ai_step.gd" id="3_hhjvj"]
+
+[resource]
+script = ExtResource("1_4sph7")
+action_count = 1
+skills = Array[ExtResource("2_cuwca")]([])
+skills_alt = Array[ExtResource("2_cuwca")]([])
+skills_2D = Array[ExtResource("3_hhjvj")]([])
+skills_2D_alt = Array[ExtResource("3_hhjvj")]([])
+random_reroll_rate = 1.0
+post_loop_index = 0
+func_name = "random"
+func2_name = "random"
+extra_action_at_round_end = false
+round_end_func_name = ""
+death_action_func = ""
+targeting_algorithm = "none"

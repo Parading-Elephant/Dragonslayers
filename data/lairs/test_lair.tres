@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="LairData" load_steps=6 format=3 uid="uid://undpi2arb86a"]
+
+[ext_resource type="Texture2D" uid="uid://2irfktpy2tio" path="res://img/backgrounds/cave_cauldron.png" id="1_0aji8"]
+[ext_resource type="Script" uid="uid://cupllfpeo2yg4" path="res://data/resource_bases/lair_data.gd" id="2_mol1o"]
+[ext_resource type="Resource" uid="uid://c886w3iev3pxj" path="res://data/formations/three_witches.tres" id="2_vbvrt"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="3_64ihb"]
+[ext_resource type="Script" uid="uid://c24s4mekeqrmo" path="res://data/resource_bases/location_data.gd" id="4_nc22a"]
+
+[resource]
+script = ExtResource("2_mol1o")
+is_cleared = false
+background = ExtResource("1_0aji8")
+formation = ExtResource("2_vbvrt")
+gold = 500
+fame = 0
+xp = 0
+items = Array[ExtResource("3_64ihb")]([])
+has_skill = true
+absorb_penalty_stat = 0
+absorb_penalty_value = 0
+locations_unlocked = Array[ExtResource("4_nc22a")]([])
+c_name = ""
+id = "test_lair"
+initially_known = false
+coordinates = Vector2i(0, 0)

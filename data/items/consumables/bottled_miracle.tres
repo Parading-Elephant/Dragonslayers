@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=4 format=3 uid="uid://nacmvawbj8x"]
+
+[ext_resource type="Resource" uid="uid://dfuoiolyu3so6" path="res://data/skills/bottled_miracle.tres" id="1_alw6e"]
+[ext_resource type="Texture2D" uid="uid://bj8j3ydca7s84" path="res://img/icons/bag_icon.png" id="2_swyox"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="2_ybheo"]
+
+[resource]
+script = ExtResource("2_ybheo")
+c_name = "Bottled Miracle"
+id = ""
+description = "Use: Revive and fully heal all allies"
+usable_in_battle = true
+usable_in_dungeon = false
+consumed_on_use = true
+is_material = false
+battle_skill = ExtResource("1_alw6e")
+value = 9999
+icon = ExtResource("2_swyox")

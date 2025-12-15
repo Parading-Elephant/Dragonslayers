@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3 uid="uid://cpv2g74co6bog"]
+
+[ext_resource type="Script" uid="uid://b3ve8btwfi3hg" path="res://ItemListWithExtraLabel.gd" id="1_qgf07"]
+
+[node name="ItemListWithExtraLabel" type="ItemList"]
+offset_right = 324.0
+offset_bottom = 86.0
+item_count = 3
+item_0/text = "Option 1"
+item_1/text = "Option 2"
+item_2/text = "Option 3"
+script = ExtResource("1_qgf07")

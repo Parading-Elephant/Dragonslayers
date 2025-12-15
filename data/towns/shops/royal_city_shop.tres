@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ShopData" load_steps=12 format=3 uid="uid://bud4d45mi88ix"]
+
+[ext_resource type="Resource" uid="uid://d3vwxx5ikklah" path="res://data/items/equipment/blasted_staff.tres" id="1_8d0sf"]
+[ext_resource type="Script" uid="uid://c0rjfqu0rip4" path="res://data/resource_bases/facilities/shop_data.gd" id="1_ujbnu"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="1_yv673"]
+[ext_resource type="Resource" uid="uid://citl7nmrph5oh" path="res://data/items/equipment/blank_shield.tres" id="2_5qkk8"]
+[ext_resource type="Resource" uid="uid://efnuh8nwofmd" path="res://data/items/equipment/knight_lance.tres" id="3_64sof"]
+[ext_resource type="Resource" uid="uid://bb8ub6cuaecyo" path="res://data/items/equipment/knight_saber.tres" id="4_itsbk"]
+[ext_resource type="Resource" uid="uid://bmcfpradsuj7" path="res://data/items/equipment/longbow.tres" id="5_djvkv"]
+[ext_resource type="Resource" uid="uid://0454xi61bskl" path="res://data/items/equipment/full_plate.tres" id="6_1lb3p"]
+[ext_resource type="Resource" uid="uid://do07tvkait070" path="res://data/items/equipment/full_helm.tres" id="7_4stjn"]
+[ext_resource type="Resource" uid="uid://ct37g81xbfk41" path="res://data/items/equipment/pouch_of_quince.tres" id="7_jgqm4"]
+[ext_resource type="Resource" uid="uid://cygle2uhbjgn" path="res://data/items/consumables/gold_needle.tres" id="8_qxvu8"]
+
+[resource]
+script = ExtResource("1_ujbnu")
+items = Array[ExtResource("1_yv673")]([ExtResource("8_qxvu8"), ExtResource("1_8d0sf"), ExtResource("3_64sof"), ExtResource("4_itsbk"), ExtResource("5_djvkv"), ExtResource("6_1lb3p"), ExtResource("7_4stjn"), ExtResource("2_5qkk8"), ExtResource("7_jgqm4")])
+prices = Array[int]([250, 800, 1000, 850, 800, 1500, 800, 900, 500])
+stock_counts = Array[int]([-1, -1, -1, -1, -1, -1, -1, -1, 1])
+c_name = "Shop"
+id = ""

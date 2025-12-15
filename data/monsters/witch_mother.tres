@@ -1,0 +1,62 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=9 format=3 uid="uid://dbnb4ujqjsdty"]
+
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_cj4a1"]
+[ext_resource type="Resource" uid="uid://bjypaglm4ba7l" path="res://data/monsters/ai_scripts/witch_mother_script.tres" id="1_x5n3u"]
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="2_h70if"]
+[ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="3_hyl88"]
+[ext_resource type="Texture2D" uid="uid://dpeql2x1vxkan" path="res://img/Enemies/witch_mother.png" id="3_y175k"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="4_iluwb"]
+
+[sub_resource type="Resource" id="Resource_8vmai"]
+script = ExtResource("2_h70if")
+none = 0.75
+bleed = 0.75
+poison = 0.75
+stun = 0.75
+sleep = 0.75
+paralysis = 0.5
+blind = 0.75
+fear = 0.75
+rage = 0.75
+death = 0.0
+wound = 0.5
+curse = 0.0
+petrify = 0.0
+
+[sub_resource type="Resource" id="Resource_6bkwi"]
+script = ExtResource("3_hyl88")
+none = 1.0
+force = 1.0
+fire = 0.0
+ice = 2.0
+lightning = 1.0
+dark = 0.5
+holy = 2.0
+
+[resource]
+script = ExtResource("1_cj4a1")
+c_name = "Mother"
+id = ""
+ai_script = ExtResource("1_x5n3u")
+innate_states = Array[ExtResource("4_iluwb")]([])
+phylum = 1
+element_resistances = SubResource("Resource_6bkwi")
+ailment_resistances = SubResource("Resource_8vmai")
+level = 20
+max_hp = 1500
+max_mp = 0
+patk = 0
+pdef = 38
+matk = 50
+mdef = 50
+aatk = 0
+adef = 0
+eva = 0
+spd = 30
+xp = 0
+gold = 0
+number_of_drops = 0
+item_drops = Array[String]([])
+drop_rates = Array[int]([])
+sprite = ExtResource("3_y175k")
+exclude_from_spreadsheet_view = false

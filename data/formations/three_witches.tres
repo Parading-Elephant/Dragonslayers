@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="FormationData" load_steps=6 format=3 uid="uid://c886w3iev3pxj"]
+
+[ext_resource type="Script" uid="uid://d0hjnuy24j60q" path="res://data/resource_bases/formation_data.gd" id="1_h7a7u"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_i2hsb"]
+[ext_resource type="Resource" uid="uid://cmba86ob15tjj" path="res://data/monsters/witch_maiden.tres" id="1_j50q7"]
+[ext_resource type="Resource" uid="uid://dbnb4ujqjsdty" path="res://data/monsters/witch_mother.tres" id="2_1pt8i"]
+[ext_resource type="Resource" uid="uid://cek13sr1xpxtr" path="res://data/monsters/witch_crone.tres" id="3_k0glw"]
+
+[resource]
+script = ExtResource("1_h7a7u")
+enemies = Array[ExtResource("1_i2hsb")]([ExtResource("1_j50q7"), ExtResource("2_1pt8i"), ExtResource("3_k0glw")])
+can_flee = false
+enemy_sprite_positions = Array[Vector2]([Vector2(320, 328), Vector2(419, 257), Vector2(520, 344)])
+summon_blacklisted = Array[bool]([])
+type = 0
+music_override = ""

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="FormationData" load_steps=4 format=3 uid="uid://bvvi56cufy1au"]
+
+[ext_resource type="Script" uid="uid://d0hjnuy24j60q" path="res://data/resource_bases/formation_data.gd" id="1_772vt"]
+[ext_resource type="Resource" uid="uid://hyrjcngentpc" path="res://data/monsters/unicorn_weak.tres" id="1_etae3"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_ialgr"]
+
+[resource]
+script = ExtResource("1_772vt")
+enemies = Array[ExtResource("1_ialgr")]([ExtResource("1_etae3")])
+can_flee = false
+enemy_sprite_positions = Array[Vector2]([Vector2(410, 288)])
+summon_blacklisted = Array[bool]([])
+type = 0
+music_override = ""

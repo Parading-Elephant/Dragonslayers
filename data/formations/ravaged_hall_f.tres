@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="FormationData" load_steps=4 format=3 uid="uid://b8k1y6p2mkwa4"]
+
+[ext_resource type="Resource" uid="uid://dbdueg7e4crbe" path="res://data/monsters/centaur.tres" id="1_lm4yb"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_q62cq"]
+[ext_resource type="Script" uid="uid://d0hjnuy24j60q" path="res://data/resource_bases/formation_data.gd" id="2_pngmx"]
+
+[resource]
+script = ExtResource("2_pngmx")
+enemies = Array[ExtResource("1_q62cq")]([ExtResource("1_lm4yb")])
+can_flee = false
+enemy_sprite_positions = Array[Vector2]([Vector2(410, 288), Vector2(310, 288), Vector2(510, 288), Vector2(210, 288), Vector2(610, 288)])
+summon_blacklisted = Array[bool]([])
+type = 0
+music_override = ""

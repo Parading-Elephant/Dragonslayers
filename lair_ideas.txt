@@ -1,0 +1,3 @@
+-- Clearing: Fight unicorn if no party members have blocks_unicorn; drops Unicorn's Horn, a mediocre
+stabbing weapon with a powerful healing invoke
+-- Nibelung: +100% gold while equipped, but queues a series of increasingly nasty random events, the last of which is an instant Game Over; discard the ring, idiot

@@ -1,0 +1,70 @@
+[gd_resource type="Resource" script_class="EquipmentData" load_steps=10 format=3 uid="uid://bink0wxxq1qp4"]
+
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_ds2vk"]
+[ext_resource type="Texture2D" uid="uid://bykbba36fn636" path="res://img/icons/shield_icon.png" id="1_wpvqi"]
+[ext_resource type="Resource" uid="uid://cx4r67rs28wek" path="res://data/states/slow.tres" id="2_13ajk"]
+[ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="2_57nqc"]
+[ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="2_w3sot"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="3_4qt02"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="5_vvcvx"]
+
+[sub_resource type="Resource" id="Resource_gejpn"]
+script = ExtResource("1_ds2vk")
+none = 1.0
+bleed = 1.0
+poison = 1.0
+stun = 1.0
+sleep = 1.0
+paralysis = 1.0
+blind = 1.0
+fear = 1.0
+rage = 1.0
+death = 1.0
+wound = 1.0
+curse = 1.0
+petrify = 1.0
+
+[sub_resource type="Resource" id="Resource_a3k76"]
+script = ExtResource("2_57nqc")
+none = 1.0
+force = 1.0
+fire = 1.0
+ice = 1.0
+lightning = 1.0
+dark = 1.0
+holy = 1.0
+
+[resource]
+script = ExtResource("2_w3sot")
+type = 2
+w_class = 0
+a_class = 1
+a_subtype = 4
+character_locked = false
+characters = Array[String]([])
+replaces_basic_attack = false
+granted_skills = Array[ExtResource("3_4qt02")]([])
+innate_states = Array[ExtResource("5_vvcvx")]([ExtResource("2_13ajk")])
+max_hp_e = 0
+max_mp_e = 0
+patk_e = 0
+pdef_e = 20
+matk_e = 0
+mdef_e = 0
+aatk_e = 0
+adef_e = 0
+eva_e = 0
+spd_e = 0
+element_resistances = SubResource("Resource_a3k76")
+ailment_resistances = SubResource("Resource_gejpn")
+c_name = "Lead Sandals"
+id = ""
+description = "P.DEF +20
+[Light: Feet]
+Innate: Slow"
+usable_in_battle = false
+usable_in_dungeon = false
+consumed_on_use = true
+is_material = false
+value = 0
+icon = ExtResource("1_wpvqi")

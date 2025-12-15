@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="LairData" load_steps=10 format=3 uid="uid://dm3c5u158n8l6"]
+
+[ext_resource type="Texture2D" uid="uid://1eb1xgau36pu" path="res://img/backgrounds/battle.png" id="1_5gdu2"]
+[ext_resource type="Script" uid="uid://cupllfpeo2yg4" path="res://data/resource_bases/lair_data.gd" id="2_2i032"]
+[ext_resource type="Resource" uid="uid://b8k1y6p2mkwa4" path="res://data/formations/ravaged_hall_f.tres" id="2_6tg50"]
+[ext_resource type="Resource" uid="uid://cmvsi7gbkl6fy" path="res://data/events/_ravaged_hall_prebattle.tres" id="2_lsk47"]
+[ext_resource type="Resource" uid="uid://xdv61sdw7i8g" path="res://data/skills/warhorn.tres" id="3_23eft"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="4_iqett"]
+[ext_resource type="Resource" uid="uid://cuu6qneyupj33" path="res://data/items/equipment/nessus_bow.tres" id="4_tlmjd"]
+[ext_resource type="Resource" uid="uid://85te2ixwrnxy" path="res://data/items/equipment/deiuneiras_cloak.tres" id="5_4mt1y"]
+[ext_resource type="Script" uid="uid://c24s4mekeqrmo" path="res://data/resource_bases/location_data.gd" id="7_d7c2e"]
+
+[resource]
+script = ExtResource("2_2i032")
+is_cleared = false
+background = ExtResource("1_5gdu2")
+formation = ExtResource("2_6tg50")
+entry_event = ExtResource("2_lsk47")
+gold = 1000
+fame = 100
+xp = 500
+items = Array[ExtResource("4_iqett")]([ExtResource("4_tlmjd"), ExtResource("5_4mt1y")])
+has_skill = true
+skill_absorbed = ExtResource("3_23eft")
+absorb_penalty_stat = 5
+absorb_penalty_value = 2
+locations_unlocked = Array[ExtResource("7_d7c2e")]([])
+c_name = "Ravaged Hall"
+id = "ravaged_hall"
+initially_known = false
+coordinates = Vector2i(0, 0)

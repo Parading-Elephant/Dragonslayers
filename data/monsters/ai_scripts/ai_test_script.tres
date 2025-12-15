@@ -1,0 +1,68 @@
+[gd_resource type="Resource" load_steps=14 format=3 uid="uid://cgg7wm3vfr3dj"]
+
+[ext_resource type="Resource" uid="uid://cxj78klkl8eac" path="res://data/skills/hipotion.tres" id="1_h2gge"]
+[ext_resource type="Resource" uid="uid://c114qcr566c1g" path="res://data/skills/potion.tres" id="2_hnfcu"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="3_aimpx"]
+[ext_resource type="Script" uid="uid://dic2dovh2b0fm" path="res://data/resource_bases/ai_substep.gd" id="4_72x5g"]
+[ext_resource type="Resource" uid="uid://7psvl75dwrfo" path="res://data/skills/deboon.tres" id="5_holov"]
+[ext_resource type="Resource" uid="uid://c3w7xo8hl4l3n" path="res://data/skills/attack.tres" id="6_dv2ix"]
+[ext_resource type="Script" uid="uid://busvd8u01g3dx" path="res://data/resource_bases/ai_step.gd" id="6_nvund"]
+[ext_resource type="Resource" uid="uid://r4lhhoib8ixe" path="res://data/skills/defend.tres" id="7_o63rm"]
+
+[sub_resource type="GDScript" id="GDScript_mfrnm"]
+script/source = "extends AIScript
+
+@export var potion : SkillData
+@export var hi_potion : SkillData
+
+func custom(u : Combatant, allies : Array[EnemyCombatant], enemies : Array[HeroCombatant], round : int):
+	if round % 4 == 0:
+		return hi_potion
+	if u.hp >= 900:
+		return hi_potion
+	
+	else:
+		return call(\"in_order_2D\", u, allies, enemies, round)
+"
+
+[sub_resource type="Resource" id="Resource_scarr"]
+script = ExtResource("4_72x5g")
+skill = ExtResource("5_holov")
+weight = 1.0
+targeting_algorithm = ""
+
+[sub_resource type="Resource" id="Resource_27bhf"]
+script = ExtResource("6_nvund")
+options = Array[ExtResource("4_72x5g")]([SubResource("Resource_scarr")])
+skills = Array[ExtResource("3_aimpx")]([ExtResource("6_dv2ix")])
+weights = Array[int]([])
+
+[sub_resource type="Resource" id="Resource_lvyj5"]
+script = ExtResource("4_72x5g")
+skill = ExtResource("7_o63rm")
+weight = 1.0
+targeting_algorithm = ""
+
+[sub_resource type="Resource" id="Resource_urmjd"]
+script = ExtResource("6_nvund")
+options = Array[ExtResource("4_72x5g")]([SubResource("Resource_lvyj5")])
+skills = Array[ExtResource("3_aimpx")]([])
+weights = Array[int]([])
+
+[resource]
+script = SubResource("GDScript_mfrnm")
+potion = ExtResource("2_hnfcu")
+hi_potion = ExtResource("1_h2gge")
+action_count = 1
+skills = Array[ExtResource("3_aimpx")]([])
+skills_alt = Array[ExtResource("3_aimpx")]([])
+skills_2D = Array[ExtResource("6_nvund")]([SubResource("Resource_27bhf"), SubResource("Resource_urmjd")])
+skills_2D_alt = Array[ExtResource("6_nvund")]([])
+random_reroll_rate = 1.0
+post_loop_index = 0
+func_name = "z_ai_test_enemy"
+func2_name = "random"
+extra_action_at_round_end = true
+round_end_func_name = "z_ai_test_enemy_end"
+death_action_func = ""
+targeting_algorithm = "none"

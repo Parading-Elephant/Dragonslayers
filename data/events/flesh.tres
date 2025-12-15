@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="EventData" load_steps=2 format=3 uid="uid://yc752enrxy2a"]
+
+[ext_resource type="Script" uid="uid://7p31sugxyrxy" path="res://data/resource_bases/event_data.gd" id="1_2b8g4"]
+
+[resource]
+script = ExtResource("1_2b8g4")
+c_name = "Flesh"
+id = "flesh"
+next_screen = 2
+priority = 0
+type = 1
+weight = 1.0
+general_pool = false
+tags = Array[String]([])
+repeatable = false
+minimum_player_level = 1
+minimum_fame = 0
+minimum_gold = 0
+skippable = false
+bgm_id = "none"
+function_name = "flesh_query"
+encounter_at_end = false

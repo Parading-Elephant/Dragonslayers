@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3 uid="uid://dl0mfxwbv3u7x"]
+
+[ext_resource type="Script" uid="uid://c48sqeafv44yk" path="res://scrolling_menu.gd" id="1_hnp8j"]
+
+[node name="ScrollingMenu" type="ScrollContainer"]
+script = ExtResource("1_hnp8j")
+
+[node name="VBC" type="VBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="Line" type="HBoxContainer" parent="VBC"]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="VBC/Line"]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="VBC/Line"]
+layout_mode = 2
+
+[node name="LabelRight" type="Label" parent="VBC/Line"]
+layout_mode = 2
+horizontal_alignment = 2
+vertical_alignment = 1

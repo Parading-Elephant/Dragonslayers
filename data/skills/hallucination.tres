@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://d4gbej60kejsq"]
+
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_3mcxo"]
+[ext_resource type="Texture2D" uid="uid://b5qtwmln27m5b" path="res://img/icons/skills/ailment.png" id="1_3qy1x"]
+[ext_resource type="Resource" uid="uid://cal0l2ok6l5vp" path="res://data/effects/generic_blind_st_100.tres" id="1_27jml"]
+[ext_resource type="Resource" uid="uid://cagpesk6skta5" path="res://data/effects/hallucination1.tres" id="2_4t6dd"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_l8fwh"]
+
+[resource]
+script = ExtResource("2_l8fwh")
+c_name = "Hallucination"
+id = ""
+description = "[Foe/One] Blind + EVA Down (3 turns)
+[HIT: 100%/---]"
+is_basic_attack = false
+icon = ExtResource("1_3qy1x")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 10
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 0
+effects = Array[ExtResource("1_3mcxo")]([ExtResource("1_27jml"), ExtResource("2_4t6dd")])
+can_target_dead = false
+skips_effects_on_miss = true
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 0
+damage_type = 0
+notes = ""
+music_override = ""

@@ -1,0 +1,82 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=14 format=3 uid="uid://dbrlttplyx62q"]
+
+[ext_resource type="Script" uid="uid://c7pn0ftabih21" path="res://data/resource_bases/ai_script.gd" id="1_4lsa4"]
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_b5aut"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_foupj"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_6rbpf"]
+[ext_resource type="Resource" uid="uid://b6x2vy2a683tq" path="res://data/skills/misery_breath.tres" id="2_g5jfg"]
+[ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="2_n2y7k"]
+[ext_resource type="Resource" uid="uid://cy6r55qn213bt" path="res://data/skills/agony_breath.tres" id="3_fiudn"]
+[ext_resource type="Resource" uid="uid://cwwk3uc42cr85" path="res://data/skills/catastrophe_breath.tres" id="4_julc0"]
+[ext_resource type="Texture2D" uid="uid://c4ub8byasfl20" path="res://img/Enemies/dark_dragon.png" id="5_wvgmr"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="8_i841w"]
+
+[sub_resource type="Resource" id="Resource_jd8tw"]
+script = ExtResource("1_4lsa4")
+action_count = null
+skills = Array[ExtResource("2_6rbpf")]([ExtResource("3_fiudn"), ExtResource("4_julc0"), ExtResource("2_g5jfg")])
+skills_alt = null
+skills_2D = null
+skills_2D_alt = null
+random_reroll_rate = null
+post_loop_index = null
+func_name = null
+func2_name = null
+extra_action_at_round_end = null
+round_end_func_name = null
+death_action_func = null
+targeting_algorithm = null
+
+[sub_resource type="Resource" id="Resource_ynspa"]
+script = ExtResource("1_b5aut")
+none = 1.0
+bleed = 1.0
+poison = 1.0
+stun = 1.0
+sleep = 1.0
+paralysis = 1.0
+blind = 1.0
+fear = 1.0
+rage = 1.0
+death = 1.0
+wound = 1.0
+curse = 1.0
+petrify = 1.0
+
+[sub_resource type="Resource" id="Resource_xqqk3"]
+script = ExtResource("2_n2y7k")
+none = 1.0
+force = 1.0
+fire = 1.5
+ice = 1.0
+lightning = 1.0
+dark = 0.0
+holy = 2.0
+
+[resource]
+script = ExtResource("1_foupj")
+c_name = "Dark Dragon"
+id = "dark_dragon"
+ai_script = SubResource("Resource_jd8tw")
+innate_states = Array[ExtResource("8_i841w")]([])
+phylum = 7
+element_resistances = SubResource("Resource_xqqk3")
+ailment_resistances = SubResource("Resource_ynspa")
+level = 40
+max_hp = 3000
+max_mp = 0
+patk = 45
+pdef = 45
+matk = 45
+mdef = 45
+aatk = 0
+adef = 0
+eva = 0
+spd = 45
+xp = 0
+gold = 0
+number_of_drops = 0
+item_drops = Array[String]([])
+drop_rates = Array[int]([])
+sprite = ExtResource("5_wvgmr")
+exclude_from_spreadsheet_view = true

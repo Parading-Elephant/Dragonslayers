@@ -1,0 +1,85 @@
+[gd_scene load_steps=4 format=3 uid="uid://jhv446omok8i"]
+
+[ext_resource type="Script" uid="uid://b4idyrwd5363c" path="res://equip_menu.gd" id="1_2ekwf"]
+[ext_resource type="PackedScene" uid="uid://bjakk3ylwob1k" path="res://mini_status_window.tscn" id="2_vvsqg"]
+[ext_resource type="PackedScene" uid="uid://rv738lfhts0k" path="res://audio.tscn" id="3_l1q6r"]
+
+[node name="EquipMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2ekwf")
+metadata/_edit_horizontal_guides_ = []
+
+[node name="MiniStatusWindow" parent="." instance=ExtResource("2_vvsqg")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.029
+anchor_top = 0.037
+anchor_right = 0.029
+anchor_bottom = 0.037
+offset_left = -0.128
+offset_top = 0.32
+offset_right = 295.872
+offset_bottom = 144.32
+
+[node name="DescriptionPanel" type="Panel" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 24.0
+offset_top = 336.0
+offset_right = 320.0
+offset_bottom = 616.0
+
+[node name="MarginContainer" type="MarginContainer" parent="DescriptionPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="ItemDescription" type="Label" parent="DescriptionPanel/MarginContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 1
+autowrap_mode = 3
+metadata/_edit_lock_ = true
+
+[node name="EquippableItemList" type="ItemList" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 344.0
+offset_top = 24.0
+offset_right = 808.0
+offset_bottom = 616.0
+max_columns = 2
+same_column_width = true
+fixed_column_width = 220
+
+[node name="EquippedItemList" type="ItemList" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 24.0
+offset_top = 192.0
+offset_right = 320.0
+offset_bottom = 309.0
+
+[node name="Audio" parent="." instance=ExtResource("3_l1q6r")]
+
+[connection signal="gui_input" from="EquippableItemList" to="." method="_on_equippable_item_list_gui_input"]
+[connection signal="item_activated" from="EquippableItemList" to="." method="_on_equippable_item_list_item_activated"]
+[connection signal="item_selected" from="EquippableItemList" to="." method="_on_equippable_item_list_item_selected"]
+[connection signal="gui_input" from="EquippedItemList" to="." method="_on_equipped_item_list_gui_input"]
+[connection signal="item_activated" from="EquippedItemList" to="." method="_on_equipped_item_list_item_activated"]
+[connection signal="item_selected" from="EquippedItemList" to="." method="_on_equipped_item_list_item_selected"]

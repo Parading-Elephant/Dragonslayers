@@ -1,0 +1,253 @@
+[gd_scene load_steps=3 format=3 uid="uid://djpwmxxthgjd0"]
+
+[ext_resource type="Script" uid="uid://b1jtgm3vxoico" path="res://shop.gd" id="1_2q13m"]
+[ext_resource type="Script" uid="uid://b2bg3gwrbw4i3" path="res://item_list_custom.gd" id="2_vkq10"]
+
+[node name="Shop" type="Panel"]
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 408.0
+offset_bottom = 464.0
+script = ExtResource("1_2q13m")
+
+[node name="Names" type="ItemList" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+offset_right = 384.0
+offset_bottom = 440.0
+script = ExtResource("2_vkq10")
+
+[node name="Stocks" type="VBoxContainer" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+offset_left = 198.0
+offset_top = 4.0
+offset_right = 262.0
+offset_bottom = 444.0
+theme_override_constants/separation = 4
+
+[node name="Offset" type="HSeparator" parent="Stocks"]
+visible = false
+layout_mode = 2
+metadata/_edit_lock_ = true
+
+[node name="Label" type="Label" parent="Stocks"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label2" type="Label" parent="Stocks"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label3" type="Label" parent="Stocks"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label4" type="Label" parent="Stocks"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label5" type="Label" parent="Stocks"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label6" type="Label" parent="Stocks"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label7" type="Label" parent="Stocks"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label8" type="Label" parent="Stocks"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label9" type="Label" parent="Stocks"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label10" type="Label" parent="Stocks"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label11" type="Label" parent="Stocks"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label12" type="Label" parent="Stocks"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label13" type="Label" parent="Stocks"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label14" type="Label" parent="Stocks"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label15" type="Label" parent="Stocks"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label16" type="Label" parent="Stocks"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label17" type="Label" parent="Stocks"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Prices" type="VBoxContainer" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+offset_left = 273.0
+offset_top = 4.0
+offset_right = 373.0
+offset_bottom = 444.0
+theme_override_constants/separation = 4
+
+[node name="Offset" type="HSeparator" parent="Prices"]
+visible = false
+layout_mode = 2
+metadata/_edit_lock_ = true
+
+[node name="Label" type="Label" parent="Prices"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label2" type="Label" parent="Prices"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label3" type="Label" parent="Prices"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label4" type="Label" parent="Prices"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label5" type="Label" parent="Prices"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label6" type="Label" parent="Prices"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label7" type="Label" parent="Prices"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label8" type="Label" parent="Prices"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label9" type="Label" parent="Prices"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label10" type="Label" parent="Prices"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label11" type="Label" parent="Prices"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label12" type="Label" parent="Prices"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label13" type="Label" parent="Prices"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label14" type="Label" parent="Prices"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label15" type="Label" parent="Prices"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label16" type="Label" parent="Prices"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Label17" type="Label" parent="Prices"]
+layout_mode = 2
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="Listings" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 440.0
+offset_top = -144.0
+offset_right = 824.0
+offset_bottom = 296.0
+theme_override_constants/separation = 10
+metadata/_edit_lock_ = true
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 552.0
+offset_top = 296.0
+offset_right = 784.0
+offset_bottom = 592.0
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel"]
+layout_mode = 0
+offset_right = 232.0
+offset_bottom = 296.0
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="ItemDescription" type="Label" parent="Panel/MarginContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 1
+autowrap_mode = 3
+
+[connection signal="gui_input" from="Names" to="." method="_on_names_gui_input"]
+[connection signal="item_activated" from="Names" to="." method="_on_names_item_activated"]

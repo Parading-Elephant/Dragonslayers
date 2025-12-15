@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="LairData" load_steps=11 format=3 uid="uid://c122mqwrhjp34"]
+
+[ext_resource type="Texture2D" uid="uid://1eb1xgau36pu" path="res://img/backgrounds/battle.png" id="1_6h0o1"]
+[ext_resource type="Script" uid="uid://cupllfpeo2yg4" path="res://data/resource_bases/lair_data.gd" id="1_aawun"]
+[ext_resource type="Resource" uid="uid://pbt8xxqn08eo" path="res://data/monsters/wizened_thing.tres" id="1_pqxtc"]
+[ext_resource type="Resource" uid="uid://c5p2ao1qk35i8" path="res://data/events/_nameless_ruin_entry.tres" id="2_jvbd8"]
+[ext_resource type="Script" uid="uid://d0hjnuy24j60q" path="res://data/resource_bases/formation_data.gd" id="2_ngjr1"]
+[ext_resource type="Resource" uid="uid://dl3xp4xf7e1gm" path="res://data/items/equipment/tarnished_crown.tres" id="3_clm1l"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="3_udinx"]
+[ext_resource type="Resource" uid="uid://cw5ajnq5283lf" path="res://data/skills/drain.tres" id="4_gk0ot"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="6_ictbs"]
+
+[sub_resource type="Resource" id="Resource_eob2q"]
+script = ExtResource("2_ngjr1")
+enemies = Array[ExtResource("3_udinx")]([ExtResource("1_pqxtc")])
+can_flee = false
+enemy_sprite_positions = Array[Vector2]([Vector2(410, 288)])
+summon_blacklisted = Array[bool]([])
+type = 0
+music_override = ""
+
+[resource]
+script = ExtResource("1_aawun")
+is_cleared = null
+background = ExtResource("1_6h0o1")
+formation = SubResource("Resource_eob2q")
+entry_event = ExtResource("2_jvbd8")
+gold = 1500
+fame = 15
+xp = 300
+items = Array[ExtResource("6_ictbs")]([ExtResource("3_clm1l")])
+has_skill = null
+skill_absorbed = ExtResource("4_gk0ot")
+absorb_penalty_stat = 4
+absorb_penalty_value = 1
+locations_unlocked = null
+c_name = "Nameless Ruin"
+id = "nameless_ruin"
+initially_known = true
+coordinates = null

@@ -1,0 +1,60 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=8 format=3 uid="uid://c8byldamwa63u"]
+
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_o7ebp"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="2_a6xq1"]
+[ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="3_348cm"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="3_t2vk0"]
+[ext_resource type="Texture2D" uid="uid://cc4ep4c4sip0o" path="res://img/Enemies/slime.tres" id="4_pxpw4"]
+
+[sub_resource type="Resource" id="Resource_k0yuo"]
+script = ExtResource("1_o7ebp")
+none = 1.0
+bleed = 1.0
+poison = 1.0
+stun = 1.0
+sleep = 1.0
+paralysis = 1.0
+blind = 1.0
+fear = 1.0
+rage = 1.0
+death = 1.0
+wound = 1.0
+curse = 1.0
+petrify = 1.0
+
+[sub_resource type="Resource" id="Resource_ncdh7"]
+script = ExtResource("3_348cm")
+none = 1.0
+force = 1.0
+fire = 1.0
+ice = 1.0
+lightning = 1.0
+dark = 1.0
+holy = 1.0
+
+[resource]
+script = ExtResource("2_a6xq1")
+c_name = "Ailment Test"
+id = ""
+innate_states = Array[ExtResource("3_t2vk0")]([])
+phylum = 2
+element_resistances = SubResource("Resource_ncdh7")
+ailment_resistances = SubResource("Resource_k0yuo")
+level = 3
+max_hp = 999999
+max_mp = 0
+patk = 23
+pdef = 11
+matk = 21
+mdef = 35
+aatk = 12
+adef = 13
+eva = 0
+spd = 30
+xp = 400
+gold = 100
+number_of_drops = 0
+item_drops = Array[String]([])
+drop_rates = Array[int]([])
+sprite = ExtResource("4_pxpw4")
+exclude_from_spreadsheet_view = true

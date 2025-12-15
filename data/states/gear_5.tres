@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="StateData" load_steps=3 format=3 uid="uid://dia0y3tdxji18"]
+
+[ext_resource type="Texture2D" uid="uid://c10hvhwrl26jd" path="res://img/icons/states/gear_5.png" id="1_2esqf"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="2_s2u3j"]
+
+[resource]
+script = ExtResource("2_s2u3j")
+c_name = "Fifth  Gear"
+id = "gear_5"
+is_indefinite = true
+base_turns = 0
+type = 0
+ailment_subtype = 0
+icon = ExtResource("1_2esqf")
+is_hidden = false
+hide_duration = false
+ends_on_death = false
+ends_on_damage_taken = false
+ends_on_action_taken = false
+stackable = false
+irremovable = false
+modifies_stats = true
+prevents_action = false
+prevents_targeting_enemies = false
+prevents_targeting_allies = false
+blocks_buffs = false
+flat_damage_at_end_of_turn = false
+percentile_damage_at_end_of_turn = false
+flat_healing_at_end_of_turn = false
+percentile_healing_at_end_of_turn = false
+prevents_healing = false
+reduces_priority = false
+prevents_skill_use = false
+prevents_item_use = false
+triggers_effect = false
+is_defeated = false
+required_allies_with_same_state = 0
+magnitude = 0
+outgoing_pdmg_mod = 2.0
+incoming_pdmg_mod = 1.0
+outgoing_mdmg_mod = 1.0
+incoming_mdmg_mod = 1.0
+spd_mod = 2.0
+hit_mod = -35
+eva_mod = 35
+a_eva_mod = 0
+outgoing_healing_mod = 1.0
+incoming_healing_mod = 1.0
+effect_trigger = 0

@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://tcpl0m3b7r6h"]
+
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_0wgif"]
+[ext_resource type="Resource" uid="uid://blkwowshnthic" path="res://data/effects/pdef_down_all.tres" id="1_cea5j"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_ymraw"]
+[ext_resource type="Texture2D" uid="uid://b8dldswfkl8ql" path="res://img/icons/items/empty.png" id="2_67l6r"]
+
+[resource]
+script = ExtResource("1_ymraw")
+c_name = "Pdef Down All"
+id = ""
+description = "."
+is_basic_attack = false
+icon = ExtResource("2_67l6r")
+ignores_cant_act = false
+cost_type = 2
+cost_value = 0
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 1
+effects = Array[ExtResource("1_0wgif")]([ExtResource("1_cea5j")])
+can_target_dead = false
+skips_effects_on_miss = false
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 0
+damage_type = 0
+notes = ""
+music_override = ""

@@ -1,0 +1,62 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=9 format=3 uid="uid://cj1ljqauvaan"]
+
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_7xgbq"]
+[ext_resource type="Resource" uid="uid://g2qnxeofxxlb" path="res://data/monsters/ai_scripts/unicorn_script.tres" id="1_iibfw"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="4_3rg2k"]
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="6_6o8qi"]
+[ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="7_vco3d"]
+[ext_resource type="Texture2D" uid="uid://dj3c7lqp1s83v" path="res://img/Enemies/unicorn.png" id="9_a4txl"]
+
+[sub_resource type="Resource" id="Resource_5pdyq"]
+script = ExtResource("6_6o8qi")
+none = 1.0
+bleed = 2.0
+poison = 1.0
+stun = 0.75
+sleep = 0.5
+paralysis = 0.25
+blind = 0.5
+fear = 0.0
+rage = 0.0
+death = 0.0
+wound = 2.0
+curse = 0.0
+petrify = 0.0
+
+[sub_resource type="Resource" id="Resource_82dwf"]
+script = ExtResource("7_vco3d")
+none = 1.0
+force = 1.0
+fire = 1.0
+ice = 1.0
+lightning = 1.0
+dark = 2.0
+holy = 0.0
+
+[resource]
+script = ExtResource("1_7xgbq")
+c_name = "Unicorn"
+id = ""
+ai_script = ExtResource("1_iibfw")
+innate_states = Array[ExtResource("4_3rg2k")]([])
+phylum = 2
+element_resistances = SubResource("Resource_82dwf")
+ailment_resistances = SubResource("Resource_5pdyq")
+level = 0
+max_hp = 3000
+max_mp = 0
+patk = 55
+pdef = 40
+matk = 60
+mdef = 60
+aatk = 0
+adef = 0
+eva = 0
+spd = 40
+xp = 0
+gold = 0
+number_of_drops = 0
+item_drops = Array[String]([])
+drop_rates = Array[int]([])
+sprite = ExtResource("9_a4txl")
+exclude_from_spreadsheet_view = false

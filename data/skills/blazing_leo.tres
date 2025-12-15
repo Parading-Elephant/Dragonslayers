@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://lhks7tmusgk8"]
+
+[ext_resource type="Resource" uid="uid://tld3dmd30spe" path="res://data/effects/blazing_leo0.tres" id="1_6pfsa"]
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_nqawp"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_y5lp7"]
+[ext_resource type="Texture2D" uid="uid://5j3utkq3cj7s" path="res://img/icons/skills/fire_attack.png" id="2_wd2j5"]
+
+[resource]
+script = ExtResource("1_y5lp7")
+c_name = "Blazing Leo"
+id = ""
+description = "(Enemy) Heavy fire damage (fast)
+[HIT: 100%]"
+is_basic_attack = false
+icon = ExtResource("2_wd2j5")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 25
+required_state = ""
+speed_multiplier = 2.0
+priority = 0
+targeting_type = 0
+effects = Array[ExtResource("1_nqawp")]([ExtResource("1_6pfsa")])
+can_target_dead = false
+skips_effects_on_miss = false
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 2
+damage_type = 1
+notes = ""
+music_override = ""

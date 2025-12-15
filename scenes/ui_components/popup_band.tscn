@@ -1,0 +1,30 @@
+[gd_scene load_steps=3 format=3 uid="uid://dlbtwvdkyetaq"]
+
+[ext_resource type="Script" uid="uid://bqqwgh3dgqgth" path="res://scenes/ui_components/popup_band.gd" id="1_p5kf6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fqo7k"]
+bg_color = Color(1, 1, 1, 1)
+border_width_top = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+
+[node name="PopupBand" type="Panel"]
+offset_top = 304.0
+offset_right = 832.0
+offset_bottom = 336.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_fqo7k")
+script = ExtResource("1_p5kf6")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_right = 832.0
+offset_bottom = 32.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Joe left the party!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="KillTimer" type="Timer" parent="."]
+one_shot = true
+
+[connection signal="timeout" from="KillTimer" to="." method="_on_kill_timer_timeout"]

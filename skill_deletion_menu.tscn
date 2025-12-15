@@ -1,0 +1,93 @@
+[gd_scene load_steps=3 format=3 uid="uid://728cqba7125i"]
+
+[ext_resource type="Script" uid="uid://bwifjasod6f8n" path="res://skill_deletion_menu.gd" id="1_58oi4"]
+[ext_resource type="Script" uid="uid://b2bg3gwrbw4i3" path="res://item_list_custom.gd" id="2_kiy4c"]
+
+[node name="SkillDeletionMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_58oi4")
+
+[node name="SkillInfoPanel" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 576.0
+offset_top = 256.0
+offset_right = 808.0
+offset_bottom = 616.0
+
+[node name="SkillInfoText" type="Label" parent="SkillInfoPanel"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 224.0
+offset_bottom = 352.0
+autowrap_mode = 3
+
+[node name="SkillMenu" type="ItemList" parent="."]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 240.0
+offset_bottom = 280.0
+script = ExtResource("2_kiy4c")
+
+[node name="SkillPenaltyLabels" type="VBoxContainer" parent="SkillMenu"]
+layout_mode = 0
+offset_left = 146.0
+offset_right = 208.0
+offset_bottom = 212.0
+
+[node name="0" type="Label" parent="SkillMenu/SkillPenaltyLabels"]
+layout_mode = 2
+metadata/_edit_lock_ = true
+
+[node name="1" type="Label" parent="SkillMenu/SkillPenaltyLabels"]
+layout_mode = 2
+metadata/_edit_lock_ = true
+
+[node name="2" type="Label" parent="SkillMenu/SkillPenaltyLabels"]
+layout_mode = 2
+metadata/_edit_lock_ = true
+
+[node name="3" type="Label" parent="SkillMenu/SkillPenaltyLabels"]
+layout_mode = 2
+metadata/_edit_lock_ = true
+
+[node name="4" type="Label" parent="SkillMenu/SkillPenaltyLabels"]
+layout_mode = 2
+metadata/_edit_lock_ = true
+
+[node name="5" type="Label" parent="SkillMenu/SkillPenaltyLabels"]
+layout_mode = 2
+metadata/_edit_lock_ = true
+
+[node name="6" type="Label" parent="SkillMenu/SkillPenaltyLabels"]
+layout_mode = 2
+metadata/_edit_lock_ = true
+
+[node name="7" type="Label" parent="SkillMenu/SkillPenaltyLabels"]
+layout_mode = 2
+metadata/_edit_lock_ = true
+
+[node name="8" type="Label" parent="SkillMenu/SkillPenaltyLabels"]
+layout_mode = 2
+metadata/_edit_lock_ = true
+
+[node name="InstructionalText" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -86.0
+offset_top = 12.0
+offset_right = 86.0
+offset_bottom = 38.0
+grow_horizontal = 2
+text = "Select a skill to delete."
+
+[connection signal="item_activated" from="SkillMenu" to="." method="_on_skill_menu_item_activated"]
+[connection signal="item_selected" from="SkillMenu" to="." method="_on_skill_menu_item_selected"]

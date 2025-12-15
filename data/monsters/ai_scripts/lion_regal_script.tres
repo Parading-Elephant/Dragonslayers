@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="AIScript" load_steps=5 format=3 uid="uid://d3tenq0bynce2"]
+
+[ext_resource type="Script" uid="uid://c7pn0ftabih21" path="res://data/resource_bases/ai_script.gd" id="1_qr1xx"]
+[ext_resource type="Resource" uid="uid://c3f7r72vj8sxb" path="res://data/skills/bask.tres" id="2_lm2is"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_vcd25"]
+[ext_resource type="Resource" uid="uid://b0gttyppkpbu3" path="res://data/skills/majesty.tres" id="4_iflkh"]
+
+[resource]
+script = ExtResource("1_qr1xx")
+action_count = null
+skills = Array[ExtResource("2_vcd25")]([ExtResource("2_lm2is"), ExtResource("4_iflkh")])
+skills_alt = null
+skills_2D = null
+skills_2D_alt = null
+random_reroll_rate = null
+post_loop_index = null
+func_name = "z_lion_regal"
+func2_name = null
+extra_action_at_round_end = null
+round_end_func_name = null
+death_action_func = null
+targeting_algorithm = null

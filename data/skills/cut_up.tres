@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://cyw3dvoi82coy"]
+
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_5bho0"]
+[ext_resource type="Resource" uid="uid://d20kmrsfqj5dy" path="res://data/effects/cut_up0.tres" id="1_kcdq5"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_tplvw"]
+[ext_resource type="Resource" uid="uid://4lh2rxkscvkr" path="res://data/effects/cut_up1.tres" id="2_0xaht"]
+[ext_resource type="Texture2D" uid="uid://cuvfvwckc0gib" path="res://img/icons/skills/force_attack_ailment.png" id="3_6ue8s"]
+
+[resource]
+script = ExtResource("1_tplvw")
+c_name = "Cut Up"
+id = "cut_up"
+description = "(Enemy) Damage + Bleed (5 turns)
+[HIT: 95%/100%]"
+is_basic_attack = false
+icon = ExtResource("3_6ue8s")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 4
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 0
+effects = Array[ExtResource("1_5bho0")]([ExtResource("1_kcdq5"), ExtResource("2_0xaht")])
+can_target_dead = false
+skips_effects_on_miss = true
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 1
+damage_type = 1
+notes = ""
+music_override = ""

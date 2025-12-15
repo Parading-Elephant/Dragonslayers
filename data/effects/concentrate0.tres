@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="StateEffect" load_steps=3 format=3 uid="uid://ogqhnot3q5hf"]
+
+[ext_resource type="Script" uid="uid://1kijnnragb0e" path="res://data/resource_bases/skill_effects/state_effect.gd" id="1_ax1w4"]
+[ext_resource type="Resource" uid="uid://bbeajag5rhc7o" path="res://data/states/concentrating.tres" id="2_r8ht2"]
+
+[resource]
+script = ExtResource("1_ax1w4")
+type = 3
+can_miss = false
+is_indefinite = false
+base_turns = 1
+state = ExtResource("2_r8ht2")
+base_accuracy = 100
+ailment_resistance_type = 0
+magnitude_formula = 0
+flat_magnitude = 0
+matk_weight = 0.0
+c_name = ""
+notes = ""
+has_animation = true
+animation = "buff"
+targeting_type = 0
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""

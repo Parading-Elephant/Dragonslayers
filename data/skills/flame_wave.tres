@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://bbeuhqqcycx6r"]
+
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_dkyn7"]
+[ext_resource type="Resource" uid="uid://bilx3352lgudc" path="res://data/effects/flame_wave0.tres" id="1_hikf5"]
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_mf6is"]
+[ext_resource type="Texture2D" uid="uid://5j3utkq3cj7s" path="res://img/icons/skills/fire_attack.png" id="2_qknyq"]
+
+[resource]
+script = ExtResource("1_dkyn7")
+c_name = "Heat Dome"
+id = ""
+description = "[Foe/All] Light fire damage
+[HIT:"
+is_basic_attack = false
+icon = ExtResource("2_qknyq")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 30
+required_state = ""
+speed_multiplier = 0.5
+priority = 0
+targeting_type = 1
+effects = Array[ExtResource("1_mf6is")]([ExtResource("1_hikf5")])
+can_target_dead = false
+skips_effects_on_miss = false
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true])
+selects_random_effect = false
+element = 2
+damage_type = 2
+notes = ""
+music_override = ""

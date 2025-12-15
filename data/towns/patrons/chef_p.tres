@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PatronData" load_steps=3 format=3 uid="uid://cg37txcgrykmd"]
+
+[ext_resource type="Script" uid="uid://ceu1re5ietaw4" path="res://data/resource_bases/facilities/patron_data.gd" id="1_n5v4v"]
+[ext_resource type="Texture2D" uid="uid://ccednbfgd1l7t" path="res://img/portraits/chef.png" id="2_h8na7"]
+
+[resource]
+script = ExtResource("1_n5v4v")
+c_name = "Antonio"
+id = "chef"
+initial_location_id = "town_2_tavern"
+prejoin_quote = "I'm opening a restaurant. I don't need-a money, I need meat!"
+join_quote = "Here's-a my shopping list:"
+pre_recruit_name = ""
+min_fame = 50
+has_attribute = false
+attribute = ""
+small_portrait = ExtResource("2_h8na7")

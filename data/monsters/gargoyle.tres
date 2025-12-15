@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=3 format=3 uid="uid://ct7pplkfllbr4"]
+
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="1_4gpta"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_68047"]
+
+[resource]
+script = ExtResource("1_68047")
+c_name = ""
+id = ""
+innate_states = Array[ExtResource("1_4gpta")]([])
+phylum = 6
+level = 0
+max_hp = 0
+max_mp = 0
+patk = 0
+pdef = 0
+matk = 0
+mdef = 0
+aatk = 0
+adef = 0
+eva = 0
+spd = 0
+xp = 0
+gold = 0
+number_of_drops = 0
+item_drops = Array[String]([])
+drop_rates = Array[int]([])
+exclude_from_spreadsheet_view = false

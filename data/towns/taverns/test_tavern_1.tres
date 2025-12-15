@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="TavernData" load_steps=9 format=3 uid="uid://t354vymq2i36"]
+
+[ext_resource type="Script" uid="uid://b4pb7sg5nne1f" path="res://data/resource_bases/facilities/rumor_data.gd" id="1_7cadk"]
+[ext_resource type="Script" uid="uid://c5qsoeiqce1gs" path="res://data/resource_bases/facilities/tavern_data.gd" id="1_erlq0"]
+[ext_resource type="Script" uid="uid://ceu1re5ietaw4" path="res://data/resource_bases/facilities/patron_data.gd" id="2_bm650"]
+[ext_resource type="Resource" uid="uid://da1370jg7taa8" path="res://data/towns/patrons/werdna_p.tres" id="2_k4sly"]
+[ext_resource type="Resource" uid="uid://dywnfj2wyhvps" path="res://data/towns/patrons/lad_p.tres" id="3_g1jbn"]
+[ext_resource type="Resource" uid="uid://dl23hjwvycdu2" path="res://data/towns/patrons/joe_p.tres" id="4_3mobs"]
+[ext_resource type="Resource" uid="uid://dlg5n5wmxfo7c" path="res://data/towns/patrons/nestor_p.tres" id="5_m2ijb"]
+
+[sub_resource type="Resource" id="Resource_bluj3"]
+script = ExtResource("1_7cadk")
+c_name = "Where the Heifer Stopped"
+type = 0
+cost = 200
+purchased = false
+teaser = "I can't explain the name, but if you want to know what's lurking there..."
+info = "A monstrous serpent has been gobbling up man and beast alike. Beware its toxic fangs and paralyzing coils!"
+
+[resource]
+script = ExtResource("1_erlq0")
+patrons = Array[ExtResource("2_bm650")]([ExtResource("2_k4sly"), ExtResource("3_g1jbn"), ExtResource("4_3mobs"), ExtResource("5_m2ijb")])
+lair_rumors = Array[ExtResource("1_7cadk")]([SubResource("Resource_bluj3")])
+monster_rumors = Array[ExtResource("1_7cadk")]([])
+treasure_rumors = Array[ExtResource("1_7cadk")]([])
+c_name = "The Sheep's Head"
+id = "test_tavern_1"

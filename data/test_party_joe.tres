@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="PartyData" load_steps=4 format=3 uid="uid://s6wfj1p0l7rp"]
+
+[ext_resource type="Resource" uid="uid://d1byqi3aqm1t3" path="res://data/heroes/joe.tres" id="1_copum"]
+[ext_resource type="Script" uid="uid://dkjeje4pblgiq" path="res://data/resource_bases/hero_data.gd" id="1_rq46p"]
+[ext_resource type="Script" uid="uid://bfhebmrq8rwtd" path="res://data/resource_bases/party_data.gd" id="2_13ic2"]
+
+[resource]
+script = ExtResource("2_13ic2")
+heroes = Array[ExtResource("1_rq46p")]([ExtResource("1_copum")])
+gold = 500

@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://duwarmpsgcptw"]
+
+[ext_resource type="Texture2D" uid="uid://b5qtwmln27m5b" path="res://img/icons/skills/ailment.png" id="1_hk7p2"]
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_khmm2"]
+[ext_resource type="Resource" uid="uid://cg7fhmugb11wc" path="res://data/effects/tempt0.tres" id="1_yqi06"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_kil56"]
+
+[resource]
+script = ExtResource("2_kil56")
+c_name = "Tempt"
+id = ""
+description = "One foe: Amnesia (4 turns)
+[HIT: 80%]"
+is_basic_attack = false
+icon = ExtResource("1_hk7p2")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 7
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 0
+effects = Array[ExtResource("1_khmm2")]([ExtResource("1_yqi06")])
+can_target_dead = false
+skips_effects_on_miss = false
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 0
+damage_type = 0
+notes = ""
+music_override = ""

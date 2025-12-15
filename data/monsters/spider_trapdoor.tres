@@ -1,0 +1,62 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=9 format=3 uid="uid://quetau08ithv"]
+
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_6ol3n"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_d2qcy"]
+[ext_resource type="Resource" uid="uid://p6peqrov5kk5" path="res://data/monsters/ai_scripts/spider_trapdoor_script.tres" id="1_ige5u"]
+[ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="2_6pgtm"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="4_3c2ge"]
+[ext_resource type="Texture2D" uid="uid://bw75l4skps7kv" path="res://img/Enemies/spider_trapdoor.png" id="5_io6wr"]
+
+[sub_resource type="Resource" id="Resource_sbxn6"]
+script = ExtResource("1_6ol3n")
+none = 1.0
+bleed = 1.0
+poison = 1.0
+stun = 1.0
+sleep = 1.0
+paralysis = 1.0
+blind = 1.0
+fear = 1.0
+rage = 1.0
+death = 1.0
+wound = 1.0
+curse = 1.0
+petrify = 1.0
+
+[sub_resource type="Resource" id="Resource_wao23"]
+script = ExtResource("2_6pgtm")
+none = 1.0
+force = 1.0
+fire = 0.5
+ice = 1.0
+lightning = 1.0
+dark = 1.0
+holy = 1.0
+
+[resource]
+script = ExtResource("1_d2qcy")
+c_name = "Trapdoor Spider"
+id = ""
+ai_script = ExtResource("1_ige5u")
+innate_states = Array[ExtResource("4_3c2ge")]([])
+phylum = 2
+element_resistances = SubResource("Resource_wao23")
+ailment_resistances = SubResource("Resource_sbxn6")
+level = 0
+max_hp = 175
+max_mp = 0
+patk = 55
+pdef = 35
+matk = 30
+mdef = 25
+aatk = 0
+adef = 0
+eva = 0
+spd = 10
+xp = 0
+gold = 0
+number_of_drops = 0
+item_drops = Array[String]([])
+drop_rates = Array[int]([])
+sprite = ExtResource("5_io6wr")
+exclude_from_spreadsheet_view = false

@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="LairData" load_steps=12 format=3 uid="uid://d1cls8et7jb8y"]
+
+[ext_resource type="Resource" uid="uid://dgp2msblrmg71" path="res://data/monsters/boeotian_serpent.tres" id="1_ig53v"]
+[ext_resource type="Texture2D" uid="uid://1eb1xgau36pu" path="res://img/backgrounds/battle.png" id="1_kuegy"]
+[ext_resource type="Script" uid="uid://cupllfpeo2yg4" path="res://data/resource_bases/lair_data.gd" id="1_v0ys5"]
+[ext_resource type="Resource" uid="uid://ciodwi3ge43ao" path="res://data/events/_where_the_goat_prebattle.tres" id="2_2sqnq"]
+[ext_resource type="Script" uid="uid://d0hjnuy24j60q" path="res://data/resource_bases/formation_data.gd" id="2_36etw"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="3_8500u"]
+[ext_resource type="Resource" uid="uid://cwlre43p6l1qw" path="res://data/items/equipment/serpent_tooth.tres" id="3_qawt4"]
+[ext_resource type="Resource" uid="uid://dyu6lprgdf5sw" path="res://data/skills/injection.tres" id="4_17si1"]
+[ext_resource type="Resource" uid="uid://dpsbmv45vuhhi" path="res://data/items/equipment/snakeskin_boots.tres" id="4_bxi1f"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="6_njt1y"]
+
+[sub_resource type="Resource" id="Resource_qieol"]
+script = ExtResource("2_36etw")
+enemies = Array[ExtResource("3_8500u")]([ExtResource("1_ig53v")])
+can_flee = false
+enemy_sprite_positions = Array[Vector2]([Vector2(410, 288)])
+summon_blacklisted = Array[bool]([])
+type = 0
+music_override = ""
+
+[resource]
+script = ExtResource("1_v0ys5")
+is_cleared = null
+background = ExtResource("1_kuegy")
+formation = SubResource("Resource_qieol")
+entry_event = ExtResource("2_2sqnq")
+gold = 2000
+fame = 50
+xp = 300
+items = Array[ExtResource("6_njt1y")]([ExtResource("3_qawt4"), ExtResource("3_qawt4"), ExtResource("4_bxi1f")])
+has_skill = null
+skill_absorbed = ExtResource("4_17si1")
+absorb_penalty_stat = 4
+absorb_penalty_value = 1
+locations_unlocked = null
+c_name = "Where the Heifer Stopped"
+id = "where_the_goat_stopped"
+initially_known = true
+coordinates = null

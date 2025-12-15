@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://bf3gu5rtst5mi"]
+
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_gk70i"]
+[ext_resource type="Resource" uid="uid://tkvoi0f5yse1" path="res://data/effects/main_course0.tres" id="1_yrtvi"]
+[ext_resource type="Texture2D" uid="uid://b8rn1ou13dwr5" path="res://img/icons/skills/heal.png" id="2_q24nd"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="3_7ntof"]
+
+[resource]
+script = ExtResource("3_7ntof")
+c_name = "Main Course"
+id = ""
+description = "All allies: Healing (moderate)"
+is_basic_attack = false
+icon = ExtResource("2_q24nd")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 20
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 4
+effects = Array[ExtResource("1_gk70i")]([ExtResource("1_yrtvi")])
+can_target_dead = false
+skips_effects_on_miss = false
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 0
+damage_type = 0
+notes = "TODO: Bonus effect if used after Appetizer"
+music_override = ""

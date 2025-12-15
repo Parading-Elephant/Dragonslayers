@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="LairData" load_steps=10 format=3 uid="uid://caf4vgl54jyst"]
+
+[ext_resource type="Texture2D" uid="uid://1eb1xgau36pu" path="res://img/backgrounds/battle.png" id="1_wno31"]
+[ext_resource type="Resource" uid="uid://k7m0ws5wp7vb" path="res://data/monsters/troll.tres" id="2_e643o"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="2_nnx5s"]
+[ext_resource type="Script" uid="uid://cupllfpeo2yg4" path="res://data/resource_bases/lair_data.gd" id="2_tf0ij"]
+[ext_resource type="Script" uid="uid://d0hjnuy24j60q" path="res://data/resource_bases/formation_data.gd" id="3_iewxm"]
+[ext_resource type="Resource" uid="uid://dweqnr2tnmnw6" path="res://data/items/equipment/ring_of_regeneration.tres" id="4_3ktvs"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="5_wmrwc"]
+[ext_resource type="Resource" uid="uid://w4tjl0xkdcil" path="res://data/skills/rampage.tres" id="6_aa8sf"]
+
+[sub_resource type="Resource" id="Resource_qcoqm"]
+script = ExtResource("3_iewxm")
+enemies = Array[ExtResource("2_nnx5s")]([ExtResource("2_e643o")])
+can_flee = false
+enemy_sprite_positions = Array[Vector2]([Vector2(410, 288)])
+summon_blacklisted = Array[bool]([])
+type = 0
+music_override = ""
+
+[resource]
+script = ExtResource("2_tf0ij")
+is_cleared = null
+background = ExtResource("1_wno31")
+formation = SubResource("Resource_qcoqm")
+gold = 3000
+fame = 200
+xp = 3000
+items = Array[ExtResource("5_wmrwc")]([ExtResource("4_3ktvs")])
+has_skill = null
+skill_absorbed = ExtResource("6_aa8sf")
+absorb_penalty_stat = 2
+absorb_penalty_value = 4
+locations_unlocked = null
+c_name = null
+id = null
+initially_known = null
+coordinates = null

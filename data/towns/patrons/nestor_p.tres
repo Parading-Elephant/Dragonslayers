@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PatronData" load_steps=3 format=3 uid="uid://dlg5n5wmxfo7c"]
+
+[ext_resource type="Script" uid="uid://ceu1re5ietaw4" path="res://data/resource_bases/facilities/patron_data.gd" id="1_2iifq"]
+[ext_resource type="Texture2D" uid="uid://b5x8ndy5td035" path="res://img/portraits/nestor.png" id="2_67no4"]
+
+[resource]
+script = ExtResource("1_2iifq")
+c_name = "Nestor"
+id = "nestor"
+initial_location_id = "test_tavern_1"
+prejoin_quote = "Too old? Pah! I've seen a hundred battlefields in my time! I'd hoped to retire, it's true, but my savings turned out to be woefully inelastic. Care to take this old bag of bones along?"
+join_quote = "(coughing)"
+pre_recruit_name = "Nestor"
+min_fame = 0
+has_attribute = false
+attribute = ""
+small_portrait = ExtResource("2_67no4")

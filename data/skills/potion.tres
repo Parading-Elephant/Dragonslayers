@@ -1,0 +1,48 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://c114qcr566c1g"]
+
+[ext_resource type="Script" uid="uid://bj3fu8ypomxpg" path="res://data/resource_bases/skill_effects/healing_effect.gd" id="1_6skk8"]
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_k21t3"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_kolc6"]
+[ext_resource type="Texture2D" uid="uid://b8dldswfkl8ql" path="res://img/icons/items/empty.png" id="2_1wmkq"]
+
+[sub_resource type="Resource" id="Resource_f1vyt"]
+script = ExtResource("1_6skk8")
+formula_type = 0
+revives_dead = false
+flat_healing = 100
+percentile_healing = 0.0
+patk_weight = 0.0
+matk_weight = 0.0
+current_hp_weight = 0.0
+c_name = ""
+notes = ""
+has_animation = true
+animation = "heal"
+targeting_type = 3
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""
+
+[resource]
+script = ExtResource("1_kolc6")
+c_name = "Potion"
+id = "potion"
+description = ""
+is_basic_attack = false
+icon = ExtResource("2_1wmkq")
+ignores_cant_act = false
+cost_type = 2
+cost_value = 0
+required_state = ""
+speed_multiplier = 0.0
+priority = 0
+targeting_type = 3
+effects = Array[ExtResource("1_k21t3")]([SubResource("Resource_f1vyt")])
+can_target_dead = false
+skips_effects_on_miss = false
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true])
+selects_random_effect = false
+element = 0
+damage_type = 0
+notes = ""
+music_override = ""

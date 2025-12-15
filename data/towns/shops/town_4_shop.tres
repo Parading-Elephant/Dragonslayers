@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ShopData" load_steps=4 format=3 uid="uid://bv8xel8k08e1b"]
+
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="1_6wjgj"]
+[ext_resource type="Script" uid="uid://c0rjfqu0rip4" path="res://data/resource_bases/facilities/shop_data.gd" id="1_gu236"]
+[ext_resource type="Resource" uid="uid://ra3cflmv7urj" path="res://data/items/equipment/gambeson.tres" id="1_kc2la"]
+
+[resource]
+script = ExtResource("1_gu236")
+items = Array[ExtResource("1_6wjgj")]([ExtResource("1_kc2la")])
+prices = Array[int]([750])
+stock_counts = Array[int]([-1])
+c_name = "Shop"
+id = ""

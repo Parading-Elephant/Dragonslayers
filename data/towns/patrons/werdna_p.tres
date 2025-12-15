@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PatronData" load_steps=3 format=3 uid="uid://da1370jg7taa8"]
+
+[ext_resource type="Script" uid="uid://ceu1re5ietaw4" path="res://data/resource_bases/facilities/patron_data.gd" id="1_n5rm1"]
+[ext_resource type="Texture2D" uid="uid://crf3c6lpd0xbg" path="res://img/portraits/werdna.png" id="2_h3op2"]
+
+[resource]
+script = ExtResource("1_n5rm1")
+c_name = "Werdna"
+id = "werdna"
+initial_location_id = ""
+prejoin_quote = "..."
+join_quote = ""
+pre_recruit_name = ""
+min_fame = 9999
+has_attribute = false
+attribute = ""
+small_portrait = ExtResource("2_h3op2")

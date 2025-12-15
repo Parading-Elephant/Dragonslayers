@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://ckto1iyoeh6mx"]
+
+[ext_resource type="Script" uid="uid://cqnxvkvvxpw6b" path="res://FadeRect.gd" id="1_fyrrt"]
+
+[node name="FadeRect" type="ColorRect"]
+offset_right = 832.0
+offset_bottom = 640.0
+script = ExtResource("1_fyrrt")

@@ -1,0 +1,54 @@
+[gd_scene load_steps=6 format=3 uid="uid://cnt2t4rkgx841"]
+
+[ext_resource type="Script" uid="uid://dlpui5t2qqif2" path="res://custom_list_menu.gd" id="1_0bras"]
+[ext_resource type="StyleBox" uid="uid://by5q1u56qr7oy" path="res://customlistmenu_stylebox.tres" id="1_4fqwf"]
+[ext_resource type="PackedScene" uid="uid://cxkjxpkwapm0r" path="res://scenes/ui_components/custom_list_menu_button.tscn" id="2_8sql8"]
+[ext_resource type="AudioStream" uid="uid://cvicrcb4b7dar" path="res://sfx/shift.wav" id="3_bc8qj"]
+[ext_resource type="AudioStream" uid="uid://d3anlxovxt2qx" path="res://sfx/cancel.mp3" id="4_5ai3r"]
+
+[node name="CustomListMenu" type="PanelContainer"]
+custom_minimum_size = Vector2(200, 0)
+offset_right = 58.0
+offset_bottom = 31.0
+theme_override_styles/panel = ExtResource("1_4fqwf")
+script = ExtResource("1_0bras")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 2
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 0
+theme_override_constants/margin_bottom = 0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+follow_focus = true
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 0
+theme_override_constants/margin_bottom = 0
+
+[node name="Options" type="GridContainer" parent="MarginContainer/ScrollContainer/MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/v_separation = 2
+
+[node name="ScrollSFX" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_bc8qj")
+
+[node name="CancelSFX" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_5ai3r")
+
+[node name="InvalidSFX" type="AudioStreamPlayer" parent="."]
+
+[node name="Attack" parent="." instance=ExtResource("2_8sql8")]
+visible = false
+layout_mode = 2
+
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]

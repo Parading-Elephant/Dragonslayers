@@ -1,0 +1,47 @@
+[gd_resource type="Resource" script_class="LairData" load_steps=19 format=3 uid="uid://dl6ijwlsic8n6"]
+
+[ext_resource type="Texture2D" uid="uid://1eb1xgau36pu" path="res://img/backgrounds/battle.png" id="1_h8r6f"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="2_0wvdn"]
+[ext_resource type="Script" uid="uid://d0hjnuy24j60q" path="res://data/resource_bases/formation_data.gd" id="2_klw77"]
+[ext_resource type="Resource" uid="uid://be3tvxnuf75fi" path="res://data/monsters/spider_nest.tres" id="2_o56jk"]
+[ext_resource type="Script" uid="uid://cupllfpeo2yg4" path="res://data/resource_bases/lair_data.gd" id="2_rsify"]
+[ext_resource type="Resource" uid="uid://dl14fkbc6ll3d" path="res://data/lairs/scrapyard.tres" id="4_jx17d"]
+[ext_resource type="Resource" uid="uid://b14bugtu41o2v" path="res://data/items/consumables/antivenom.tres" id="4_l2lvx"]
+[ext_resource type="Resource" uid="uid://bglptwi10q6w" path="res://data/items/consumables/hi-potion.tres" id="5_bb1dc"]
+[ext_resource type="Resource" uid="uid://ctm1gvh5ehuhj" path="res://data/skills/necrosis.tres" id="5_cn1se"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="5_ivkjh"]
+[ext_resource type="Resource" uid="uid://bt8lghesvgiue" path="res://data/towns/town_4.tres" id="5_x045b"]
+[ext_resource type="Resource" uid="uid://5oxt2p208myb" path="res://data/lairs/wyrdwood.tres" id="6_0431k"]
+[ext_resource type="Resource" uid="uid://cslgd44b50jg7" path="res://data/items/consumables/panacea.tres" id="6_k6ub0"]
+[ext_resource type="Resource" uid="uid://c6n6eflet6aoi" path="res://data/lairs/bacchus_grove.tres" id="7_k1mdb"]
+[ext_resource type="Resource" uid="uid://b3ctv8mfwepyh" path="res://data/items/consumables/sacred_ember.tres" id="7_ry7sw"]
+[ext_resource type="Script" uid="uid://c24s4mekeqrmo" path="res://data/resource_bases/location_data.gd" id="10_e86m4"]
+[ext_resource type="Resource" uid="uid://bp13hlh2lagju" path="res://data/lairs/sleepy_hollow.tres" id="12_hoxes"]
+
+[sub_resource type="Resource" id="Resource_8ww7x"]
+script = ExtResource("2_klw77")
+enemies = Array[ExtResource("2_0wvdn")]([ExtResource("2_o56jk")])
+can_flee = false
+enemy_sprite_positions = Array[Vector2]([Vector2(445, 162), Vector2(375, 391), Vector2(528, 391), Vector2(246, 329), Vector2(654, 329)])
+summon_blacklisted = Array[bool]([true, false, false, false, false])
+type = 0
+music_override = ""
+
+[resource]
+script = ExtResource("2_rsify")
+is_cleared = null
+background = ExtResource("1_h8r6f")
+formation = SubResource("Resource_8ww7x")
+gold = 1000
+fame = 200
+xp = 2000
+items = Array[ExtResource("5_ivkjh")]([ExtResource("4_l2lvx"), ExtResource("5_bb1dc"), ExtResource("6_k6ub0"), ExtResource("7_ry7sw")])
+has_skill = null
+skill_absorbed = ExtResource("5_cn1se")
+absorb_penalty_stat = 1
+absorb_penalty_value = 3
+locations_unlocked = Array[ExtResource("10_e86m4")]([ExtResource("4_jx17d"), ExtResource("5_x045b"), ExtResource("6_0431k"), ExtResource("7_k1mdb"), ExtResource("12_hoxes")])
+c_name = null
+id = null
+initially_known = null
+coordinates = null

@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3 uid="uid://ckgbpq3x7gyox"]
+
+[ext_resource type="Texture2D" uid="uid://d18bei07u3lqg" path="res://img/icons/items/sword.png" id="1_581hw"]
+
+[node name="ProficiencyIconTemplate" type="TextureRect"]
+offset_left = 247.0
+offset_top = 65.0
+offset_right = 267.0
+offset_bottom = 85.0
+size_flags_vertical = 8
+texture = ExtResource("1_581hw")
+stretch_mode = 2

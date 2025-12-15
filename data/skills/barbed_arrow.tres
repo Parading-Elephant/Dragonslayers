@@ -1,0 +1,81 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=9 format=3 uid="uid://ni0dy4kqyc5g"]
+
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_8xkwq"]
+[ext_resource type="Script" uid="uid://bprqqan3gwgq1" path="res://data/resource_bases/skill_effects/damage_effect.gd" id="1_fi5ac"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_0gi08"]
+[ext_resource type="Script" uid="uid://1kijnnragb0e" path="res://data/resource_bases/skill_effects/state_effect.gd" id="2_a6aow"]
+[ext_resource type="Texture2D" uid="uid://cuvfvwckc0gib" path="res://img/icons/skills/force_attack_ailment.png" id="3_1rwhf"]
+[ext_resource type="Resource" uid="uid://df6scwgks1qm8" path="res://data/states/bleed.tres" id="3_hjvq3"]
+
+[sub_resource type="Resource" id="Resource_t3pb4"]
+script = ExtResource("1_fi5ac")
+damage_formula = 0
+user_patk_weight = 2.0
+user_matk_weight = 0.0
+target_pdef_weight = 1.0
+target_mdef_weight = 0.0
+flat_damage = 0
+percentile_damage = 0.0
+can_miss = true
+base_accuracy = 100
+element = 1
+damage_type = 1
+eff_phylum = 0
+damage_capped_to_hp = false
+double_damage_vs_inactionable = false
+double_damage_vs_hasnt_acted = false
+lost_hp_mult = 0.0
+c_name = ""
+notes = ""
+has_animation = true
+animation = "atk_force"
+targeting_type = 0
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""
+
+[sub_resource type="Resource" id="Resource_cor84"]
+script = ExtResource("2_a6aow")
+type = 2
+can_miss = true
+is_indefinite = false
+base_turns = 4
+state = ExtResource("3_hjvq3")
+base_accuracy = 80
+ailment_resistance_type = 1
+magnitude_formula = 0
+flat_magnitude = 0
+matk_weight = 0.0
+c_name = ""
+notes = ""
+has_animation = true
+animation = "ailment"
+targeting_type = 0
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""
+
+[resource]
+script = ExtResource("2_0gi08")
+c_name = "Barbed Arrow"
+id = ""
+description = "(Enemy) Physical damage + Bleed (4 turns)
+[HIT: 100%/80%]"
+is_basic_attack = false
+icon = ExtResource("3_1rwhf")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 6
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 0
+effects = Array[ExtResource("1_8xkwq")]([SubResource("Resource_t3pb4"), SubResource("Resource_cor84")])
+can_target_dead = false
+skips_effects_on_miss = true
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 1
+damage_type = 1
+notes = ""
+music_override = ""

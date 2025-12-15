@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="LairData" load_steps=10 format=3 uid="uid://c5ifp4uok886v"]
+
+[ext_resource type="Resource" uid="uid://c8vuvmrdqwe34" path="res://data/items/equipment/mammoth_pelt.tres" id="1_0we3m"]
+[ext_resource type="Script" uid="uid://cupllfpeo2yg4" path="res://data/resource_bases/lair_data.gd" id="1_i5cvh"]
+[ext_resource type="Resource" uid="uid://b47lfayu4yi6v" path="res://data/formations/pleistocene_vestige_f.tres" id="1_k4h4l"]
+[ext_resource type="Texture2D" uid="uid://1eb1xgau36pu" path="res://img/backgrounds/battle.png" id="1_li1fi"]
+[ext_resource type="Resource" uid="uid://c5y2xh2jwkev8" path="res://data/items/equipment/grand_tusk.tres" id="2_o8ggd"]
+[ext_resource type="Resource" uid="uid://drkcu7aru67ig" path="res://data/items/equipment/little_winter.tres" id="3_ilv0h"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="3_mjb0s"]
+[ext_resource type="Resource" uid="uid://bqb8iv4pcyxc4" path="res://data/skills/grand_trumpet.tres" id="7_7v42s"]
+[ext_resource type="Script" uid="uid://c24s4mekeqrmo" path="res://data/resource_bases/location_data.gd" id="7_choyd"]
+
+[resource]
+script = ExtResource("1_i5cvh")
+is_cleared = false
+background = ExtResource("1_li1fi")
+formation = ExtResource("1_k4h4l")
+gold = 1000
+fame = 100
+xp = 800
+items = Array[ExtResource("3_mjb0s")]([ExtResource("1_0we3m"), ExtResource("2_o8ggd"), ExtResource("3_ilv0h")])
+has_skill = true
+skill_absorbed = ExtResource("7_7v42s")
+absorb_penalty_stat = 0
+absorb_penalty_value = 10
+locations_unlocked = Array[ExtResource("7_choyd")]([])
+c_name = "Pleistocine Vestige"
+id = "pleistocene_vestige"
+initially_known = false
+coordinates = Vector2i(0, 0)

@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://boo0mx4baevrm"]
+
+[ext_resource type="Resource" uid="uid://beh2fiam1cxeb" path="res://data/effects/nightmare0.tres" id="1_d4u8j"]
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_g2m03"]
+[ext_resource type="Texture2D" uid="uid://dtba8xihnfpcl" path="res://img/icons/skills/dark_attack.png" id="2_hi8vi"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_t1k3o"]
+
+[resource]
+script = ExtResource("2_t1k3o")
+c_name = "Nightmare"
+id = ""
+description = "All sleeping foes: Heavy defense-piercing dark damage"
+is_basic_attack = false
+icon = ExtResource("2_hi8vi")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 25
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 1
+effects = Array[ExtResource("1_g2m03")]([ExtResource("1_d4u8j")])
+can_target_dead = false
+skips_effects_on_miss = false
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 0
+damage_type = 0
+notes = ""
+music_override = ""

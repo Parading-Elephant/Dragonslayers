@@ -1,0 +1,663 @@
+[gd_scene load_steps=5 format=3 uid="uid://bv470bsusf1q3"]
+
+[ext_resource type="Script" uid="uid://ca1w8ujrh4sav" path="res://looting.gd" id="1_pjnpo"]
+[ext_resource type="Texture2D" uid="uid://rrd34ko3kbpx" path="res://img/portraits/portrait_test.png" id="2_xi0al"]
+[ext_resource type="Texture2D" uid="uid://cxsfxon31t8ql" path="res://img/looting_screen/speech_bubble_background.png" id="3_87871"]
+[ext_resource type="Script" uid="uid://cbbgn5bxo370c" path="res://level_up_panel.gd" id="4_ygphi"]
+
+[node name="Looting" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pjnpo")
+
+[node name="PortraitVB" type="VBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+offset_left = 24.0
+offset_top = 112.0
+offset_right = 192.0
+offset_bottom = 640.0
+theme_override_constants/separation = 10
+
+[node name="Portrait0" type="TextureRect" parent="PortraitVB"]
+layout_mode = 2
+texture = ExtResource("2_xi0al")
+stretch_mode = 2
+
+[node name="ShareLabel" type="Label" parent="PortraitVB/Portrait0"]
+visible = false
+layout_mode = 0
+offset_left = 61.0
+offset_top = 79.0
+offset_right = 100.0
+offset_bottom = 101.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 13
+text = "25%"
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="Portrait1" type="TextureRect" parent="PortraitVB"]
+visible = false
+layout_mode = 2
+texture = ExtResource("2_xi0al")
+stretch_mode = 2
+
+[node name="ShareLabel" type="Label" parent="PortraitVB/Portrait1"]
+layout_mode = 0
+offset_left = 61.0
+offset_top = 79.0
+offset_right = 100.0
+offset_bottom = 101.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 13
+text = "25%"
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="Portrait2" type="TextureRect" parent="PortraitVB"]
+visible = false
+layout_mode = 2
+texture = ExtResource("2_xi0al")
+stretch_mode = 2
+
+[node name="ShareLabel" type="Label" parent="PortraitVB/Portrait2"]
+layout_mode = 0
+offset_left = 61.0
+offset_top = 79.0
+offset_right = 100.0
+offset_bottom = 101.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 13
+text = "25%"
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="Portrait3" type="TextureRect" parent="PortraitVB"]
+visible = false
+layout_mode = 2
+texture = ExtResource("2_xi0al")
+stretch_mode = 2
+
+[node name="ShareLabel" type="Label" parent="PortraitVB/Portrait3"]
+layout_mode = 0
+offset_left = 61.0
+offset_top = 79.0
+offset_right = 100.0
+offset_bottom = 101.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 13
+text = "25%"
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="SpeechBubbles" type="Control" parent="."]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_left = 136.0
+offset_top = 112.0
+offset_right = 616.0
+offset_bottom = 248.0
+
+[node name="Bubble0" type="TextureRect" parent="SpeechBubbles"]
+visible = false
+layout_mode = 0
+offset_left = 30.0
+offset_top = 40.0
+offset_right = 430.0
+offset_bottom = 144.0
+texture = ExtResource("3_87871")
+stretch_mode = 2
+
+[node name="BubbleText0" type="Label" parent="SpeechBubbles/Bubble0"]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 8.0
+offset_right = 392.0
+offset_bottom = 80.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Testing..."
+
+[node name="Bubble1" type="TextureRect" parent="SpeechBubbles"]
+visible = false
+layout_mode = 0
+offset_left = 30.0
+offset_top = 152.0
+offset_right = 430.0
+offset_bottom = 248.0
+texture = ExtResource("3_87871")
+stretch_mode = 2
+
+[node name="BubbleText1" type="Label" parent="SpeechBubbles/Bubble1"]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 8.0
+offset_right = 392.0
+offset_bottom = 80.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Not much of a haul, is it?"
+autowrap_mode = 3
+
+[node name="Bubble2" type="TextureRect" parent="SpeechBubbles"]
+visible = false
+layout_mode = 0
+offset_left = 30.0
+offset_top = 264.0
+offset_right = 430.0
+offset_bottom = 360.0
+texture = ExtResource("3_87871")
+stretch_mode = 2
+
+[node name="BubbleText2" type="Label" parent="SpeechBubbles/Bubble2"]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 8.0
+offset_right = 392.0
+offset_bottom = 80.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "I'll be taking my share now."
+autowrap_mode = 3
+
+[node name="Bubble3" type="TextureRect" parent="SpeechBubbles"]
+visible = false
+layout_mode = 0
+offset_left = 30.0
+offset_top = 376.0
+offset_right = 429.0
+offset_bottom = 472.0
+texture = ExtResource("3_87871")
+stretch_mode = 2
+
+[node name="BubbleText3" type="Label" parent="SpeechBubbles/Bubble3"]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 8.0
+offset_right = 392.0
+offset_bottom = 80.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+autowrap_mode = 3
+
+[node name="GoldPanel" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 224.0
+offset_bottom = 88.0
+
+[node name="MC" type="MarginContainer" parent="GoldPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 4
+metadata/_edit_lock_ = true
+
+[node name="VB" type="VBoxContainer" parent="GoldPanel/MC"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="HB" type="HBoxContainer" parent="GoldPanel/MC/VB"]
+layout_mode = 2
+
+[node name="_Found" type="Label" parent="GoldPanel/MC/VB/HB"]
+custom_minimum_size = Vector2(85, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_colors/font_color = Color(1, 0.478431, 0, 1)
+text = "Found"
+horizontal_alignment = 2
+
+[node name="GoldFoundLabel" type="Label" parent="GoldPanel/MC/VB/HB"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 10
+text = "2500 G"
+horizontal_alignment = 2
+
+[node name="HSeparator" type="HSeparator" parent="GoldPanel/MC/VB"]
+layout_mode = 2
+
+[node name="HB2" type="HBoxContainer" parent="GoldPanel/MC/VB"]
+layout_mode = 2
+
+[node name="_Remaining" type="Label" parent="GoldPanel/MC/VB/HB2"]
+custom_minimum_size = Vector2(85, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_colors/font_color = Color(1, 0.478431, 0, 1)
+text = "Remaining"
+horizontal_alignment = 2
+
+[node name="GoldRemainingLabel" type="Label" parent="GoldPanel/MC/VB/HB2"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 10
+text = "2500 G"
+horizontal_alignment = 2
+
+[node name="ItemRewardPanel" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 616.0
+offset_top = 200.0
+offset_right = 808.0
+offset_bottom = 496.0
+
+[node name="MarginContainer" type="MarginContainer" parent="ItemRewardPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 4
+metadata/_edit_lock_ = true
+
+[node name="ItemLabelContainer" type="VBoxContainer" parent="ItemRewardPanel/MarginContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = -1
+
+[node name="_Items" type="Label" parent="ItemRewardPanel/MarginContainer/ItemLabelContainer"]
+layout_mode = 2
+text = "Items"
+horizontal_alignment = 1
+
+[node name="HS" type="HSeparator" parent="ItemRewardPanel/MarginContainer/ItemLabelContainer"]
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 616.0
+offset_top = 24.0
+offset_right = 808.0
+offset_bottom = 176.0
+
+[node name="MC" type="MarginContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 4
+metadata/_edit_lock_ = true
+
+[node name="VB" type="VBoxContainer" parent="Panel/MC"]
+layout_mode = 2
+theme_override_constants/separation = -1
+
+[node name="_You" type="Label" parent="Panel/MC/VB"]
+layout_mode = 2
+text = "You"
+horizontal_alignment = 1
+
+[node name="HS" type="HSeparator" parent="Panel/MC/VB"]
+layout_mode = 2
+
+[node name="HS3" type="HSeparator" parent="Panel/MC/VB"]
+layout_mode = 2
+
+[node name="HS7" type="HSeparator" parent="Panel/MC/VB"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel/MC/VB"]
+layout_mode = 2
+
+[node name="_Gold" type="Label" parent="Panel/MC/VB/HBoxContainer"]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.956863, 1, 0, 1)
+text = "Gold"
+horizontal_alignment = 2
+
+[node name="YourGold" type="Label" parent="Panel/MC/VB/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0 G"
+horizontal_alignment = 2
+
+[node name="HS4" type="HSeparator" parent="Panel/MC/VB"]
+layout_mode = 2
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="Panel/MC/VB"]
+layout_mode = 2
+
+[node name="_Gained" type="Label" parent="Panel/MC/VB/HBoxContainer3"]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.956863, 1, 0, 1)
+text = "Gained
+"
+horizontal_alignment = 2
+
+[node name="GoldGained" type="Label" parent="Panel/MC/VB/HBoxContainer3"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0 G"
+horizontal_alignment = 2
+
+[node name="HS2" type="HSeparator" parent="Panel/MC/VB"]
+layout_mode = 2
+
+[node name="HS6" type="HSeparator" parent="Panel/MC/VB"]
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Panel/MC/VB"]
+layout_mode = 2
+
+[node name="_Fame" type="Label" parent="Panel/MC/VB/HBoxContainer2"]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.956863, 1, 0, 1)
+text = "Fame"
+horizontal_alignment = 2
+
+[node name="YourFame" type="Label" parent="Panel/MC/VB/HBoxContainer2"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0    "
+horizontal_alignment = 2
+
+[node name="HS5" type="HSeparator" parent="Panel/MC/VB"]
+layout_mode = 2
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="Panel/MC/VB"]
+layout_mode = 2
+
+[node name="_Gained" type="Label" parent="Panel/MC/VB/HBoxContainer4"]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.956863, 1, 0, 1)
+text = "Gained
+"
+horizontal_alignment = 2
+
+[node name="FameGained" type="Label" parent="Panel/MC/VB/HBoxContainer4"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0    "
+horizontal_alignment = 2
+
+[node name="LevelUpPanel" type="Panel" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 176.0
+offset_top = 112.0
+offset_right = 592.0
+offset_bottom = 496.0
+script = ExtResource("4_ygphi")
+
+[node name="MarginContainer" type="MarginContainer" parent="LevelUpPanel"]
+layout_mode = 0
+offset_right = 424.0
+offset_bottom = 384.0
+theme_override_constants/margin_left = 7
+theme_override_constants/margin_top = 2
+theme_override_constants/margin_right = 7
+theme_override_constants/margin_bottom = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="LevelUpPanel/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = -4
+
+[node name="LvLine" type="HBoxContainer" parent="LevelUpPanel/MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="L" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/LvLine"]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+text = "Lv."
+
+[node name="Old" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/LvLine"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+text = "1"
+
+[node name="A" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/LvLine"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+text = "→"
+
+[node name="New" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/LvLine"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+text = "2"
+horizontal_alignment = 2
+
+[node name="HPLine" type="HBoxContainer" parent="LevelUpPanel/MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="L" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/HPLine"]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+text = "HP"
+
+[node name="Old" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/HPLine"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+text = "1"
+
+[node name="A" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/HPLine"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+text = "→"
+
+[node name="New" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/HPLine"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+text = "2"
+horizontal_alignment = 2
+
+[node name="MPLine" type="HBoxContainer" parent="LevelUpPanel/MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="L" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/MPLine"]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+text = "MP"
+
+[node name="Old" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/MPLine"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+text = "1"
+
+[node name="A" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/MPLine"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+text = "→"
+
+[node name="New" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/MPLine"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+text = "2"
+horizontal_alignment = 2
+
+[node name="PATKLine" type="HBoxContainer" parent="LevelUpPanel/MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="L" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/PATKLine"]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+text = "P.ATK"
+
+[node name="Old" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/PATKLine"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+text = "1"
+
+[node name="A" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/PATKLine"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+text = "→"
+
+[node name="New" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/PATKLine"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+text = "2"
+horizontal_alignment = 2
+
+[node name="PDEFLine" type="HBoxContainer" parent="LevelUpPanel/MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="L" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/PDEFLine"]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+text = "P.DEF"
+
+[node name="Old" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/PDEFLine"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+text = "1"
+
+[node name="A" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/PDEFLine"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+text = "→"
+
+[node name="New" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/PDEFLine"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+text = "2"
+horizontal_alignment = 2
+
+[node name="MATKLine" type="HBoxContainer" parent="LevelUpPanel/MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="L" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/MATKLine"]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+text = "M.ATK"
+
+[node name="Old" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/MATKLine"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+text = "1"
+
+[node name="A" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/MATKLine"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+text = "→"
+
+[node name="New" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/MATKLine"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+text = "2"
+horizontal_alignment = 2
+
+[node name="MDEFLine" type="HBoxContainer" parent="LevelUpPanel/MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="L" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/MDEFLine"]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+text = "M.DEF"
+
+[node name="Old" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/MDEFLine"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+text = "1"
+
+[node name="A" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/MDEFLine"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+text = "→"
+
+[node name="New" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/MDEFLine"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+text = "2"
+horizontal_alignment = 2
+
+[node name="SPDLine" type="HBoxContainer" parent="LevelUpPanel/MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="L" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/SPDLine"]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+text = "SPD"
+
+[node name="Old" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/SPDLine"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+text = "1"
+
+[node name="A" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/SPDLine"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+text = "→"
+
+[node name="New" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/SPDLine"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+text = "2"
+horizontal_alignment = 2
+
+[node name="StatSkillSeparator" type="HSeparator" parent="LevelUpPanel/MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(0, 12)
+layout_mode = 2
+
+[node name="LearnedSkills" type="VBoxContainer" parent="LevelUpPanel/MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="SkillLabelTemplate" type="Label" parent="LevelUpPanel/MarginContainer/VBoxContainer/LearnedSkills"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+text = "Learned XXXX!"
+
+[node name="LevelUpHeaderPanel" type="Panel" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 248.0
+offset_top = 48.0
+offset_right = 592.0
+offset_bottom = 88.0
+
+[node name="LevelUpHeaderLabel" type="Label" parent="LevelUpHeaderPanel"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_top = -1.0
+offset_right = 344.0
+offset_bottom = 39.0
+text = "%s leveled up!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="gui_input" from="LevelUpPanel" to="." method="_on_level_up_panel_gui_input"]

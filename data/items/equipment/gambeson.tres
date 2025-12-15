@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="EquipmentData" load_steps=5 format=3 uid="uid://ra3cflmv7urj"]
+
+[ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="1_q085o"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_t3ghn"]
+[ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="2_6ltxu"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="3_edcs4"]
+
+[resource]
+script = ExtResource("2_6ltxu")
+type = 2
+w_class = 0
+a_class = 1
+a_subtype = 1
+character_locked = false
+characters = Array[String]([])
+replaces_basic_attack = false
+granted_skills = Array[ExtResource("1_t3ghn")]([])
+innate_states = Array[ExtResource("3_edcs4")]([])
+max_hp_e = 0
+max_mp_e = 0
+patk_e = 0
+pdef_e = 0
+matk_e = 0
+mdef_e = 0
+aatk_e = 0
+adef_e = 0
+eva_e = 0
+spd_e = 0
+c_name = "Gambeson"
+id = ""
+description = "P.DEF +14
+
+TODO: Description"
+usable_in_battle = false
+usable_in_dungeon = false
+consumed_on_use = true
+is_material = false
+value = 0
+icon = ExtResource("1_q085o")

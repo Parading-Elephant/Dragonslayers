@@ -1,0 +1,111 @@
+[gd_resource type="Resource" script_class="HeroData" load_steps=21 format=3 uid="uid://dtbxlcuhfgpap"]
+
+[ext_resource type="Resource" uid="uid://bhknkombpvwee" path="res://data/items/equipment/empty.tres" id="1_61qr3"]
+[ext_resource type="Resource" uid="uid://c3w7xo8hl4l3n" path="res://data/skills/attack.tres" id="1_bip8x"]
+[ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="2_8gh5o"]
+[ext_resource type="Script" uid="uid://dkjeje4pblgiq" path="res://data/resource_bases/hero_data.gd" id="2_jgcya"]
+[ext_resource type="Resource" uid="uid://cqbjb03q5refk" path="res://data/items/equipment/cleaver.tres" id="2_t5apn"]
+[ext_resource type="Texture2D" uid="uid://ccednbfgd1l7t" path="res://img/portraits/chef.png" id="3_jyy0t"]
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="3_m4rpq"]
+[ext_resource type="Resource" uid="uid://d4lltodlcwsy8" path="res://data/items/equipment/leather_jerkin.tres" id="3_shd23"]
+[ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="4_wo2l1"]
+[ext_resource type="Resource" uid="uid://ceffmpk6htvay" path="res://data/skills/chop.tres" id="5_ukh5i"]
+[ext_resource type="Resource" uid="uid://b1eesbn68i1b6" path="res://data/skills/appetizer.tres" id="6_jt7ix"]
+[ext_resource type="Resource" uid="uid://cl5lx5umbnfsv" path="res://data/skills/scorch.tres" id="7_mx3e1"]
+[ext_resource type="Resource" uid="uid://bdecjuk0aj33x" path="res://data/skills/deep_cut.tres" id="9_ydhwi"]
+[ext_resource type="Resource" uid="uid://bf3gu5rtst5mi" path="res://data/skills/main_course.tres" id="10_hxxqn"]
+[ext_resource type="Resource" uid="uid://dstndsish1dua" path="res://data/skills/dice.tres" id="11_d7603"]
+[ext_resource type="Resource" uid="uid://8f63jnmhqghn" path="res://data/skills/dessert.tres" id="12_27scf"]
+[ext_resource type="Resource" uid="uid://cni216j3q70em" path="res://data/skills/mince.tres" id="13_abynv"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="15_cqexl"]
+
+[sub_resource type="Resource" id="Resource_3ls1n"]
+script = ExtResource("3_m4rpq")
+none = 1.0
+bleed = 1.0
+poison = 1.0
+stun = 1.0
+sleep = 1.0
+paralysis = 1.0
+blind = 1.0
+fear = 1.0
+rage = 1.5
+death = 1.0
+wound = 1.0
+curse = 1.0
+petrify = 1.0
+
+[sub_resource type="Resource" id="Resource_xkhav"]
+script = ExtResource("4_wo2l1")
+none = 1.0
+force = 1.0
+fire = 1.0
+ice = 1.0
+lightning = 1.0
+dark = 1.0
+holy = 1.0
+
+[resource]
+script = ExtResource("2_jgcya")
+c_name = "Antonio"
+id = "chef"
+level = 3
+initial_level = 3
+exp_requirements = Array[int]([0, 41, 100, 171, 248, 332, 421, 514, 612, 713, 818, 925, 1036, 1150, 1266, 1385, 1507, 1630, 1756, 1884, 2014, 2146, 2279, 2415, 2553, 2692, 2833, 2975, 3119, 3265, 3412, 3560, 3710, 3862, 4015, 4169, 4324, 4481, 4639, 4799, 4959, 5121, 5284, 5448, 5613, 5780, 5947, 6116, 6286, 6457, 6628, 6801, 6975, 7150, 7326, 7503, 7681, 7859, 8039, 8220, 8401, 8584, 8767, 8952, 9137, 9323, 9510, 9697, 9886, 10075, 10266, 10457, 10649, 10841, 11035, 11229, 11424, 11620, 11816, 12014, 12212, 12411, 12610, 12811, 13012, 13213, 13416, 13619, 13823, 14027, 14233, 14439, 14645, 14852, 15060, 15269, 15478, 15688, 15899, 16110])
+xp = 0
+skill_learn_list = {
+6: ExtResource("9_ydhwi"),
+10: ExtResource("10_hxxqn"),
+14: ExtResource("11_d7603"),
+20: ExtResource("12_27scf"),
+25: ExtResource("13_abynv")
+}
+portrait = ExtResource("3_jyy0t")
+share = 0.2
+loot_quotes = Array[String](["Forget silverware, I'm-a ordering platinumware!", "Mama mia, an Ytalian dubloon!", "My-a bags are not enough to carry it all! I must-a doff my hat!"])
+leave_quote = null
+basic_attack = ExtResource("1_bip8x")
+skills = Array[ExtResource("15_cqexl")]([ExtResource("5_ukh5i"), ExtResource("6_jt7ix"), ExtResource("7_mx3e1")])
+weapon_proficiencies = Array[bool]([false, true, false, false, false, false, false, false])
+armor_proficiencies = Array[bool]([false, true, true, false])
+weapon_proficiencies_as_string = ""
+armor_proficiency_as_string = ""
+has_monster_abilities = false
+gender = 1
+high_damage_variance = false
+hikes_share_after_2_battles = false
+blocks_unicorn = false
+equipped_items = Array[ExtResource("2_8gh5o")]([ExtResource("2_t5apn"), ExtResource("3_shd23"), ExtResource("1_61qr3"), ExtResource("1_61qr3")])
+locked_equipment_slots = Array[bool]([false, false, false, false])
+max_hp_i = 80.0
+max_mp_i = 21.0
+patk_i = 25.0
+pdef_i = 25.0
+matk_i = 22.0
+mdef_i = 18.0
+aatk_i = 0.0
+adef_i = 0.0
+eva_i = 0.0
+spd_i = 28.0
+max_hp_g = 0.0
+max_mp_g = 0.0
+patk_g = 0.0
+pdef_g = 0.0
+matk_g = 0.0
+mdef_g = 0.0
+aatk_g = 0.0
+adef_g = 0.0
+eva_g = 0.0
+spd_g = 0.0
+max_hp_m = 4.0
+max_mp_m = 2.1
+patk_m = 1.25
+pdef_m = 1.25
+matk_m = 1.1
+mdef_m = 0.9
+aatk_m = 0.0
+adef_m = 0.0
+eva_m = 0.0
+spd_m = 1.4
+innate_element_resistances = SubResource("Resource_xkhav")
+innate_ailment_resistances = SubResource("Resource_3ls1n")

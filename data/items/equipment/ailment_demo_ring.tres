@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="EquipmentData" load_steps=9 format=3 uid="uid://c4xwkk7eh3div"]
+
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_gurgl"]
+[ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="1_ptigd"]
+[ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="2_qv2xt"]
+[ext_resource type="Resource" uid="uid://detbvfgrqc53b" path="res://data/states/rage.tres" id="2_xplv5"]
+[ext_resource type="Resource" uid="uid://tsemmm6aikye" path="res://data/states/fear.tres" id="3_l3i5j"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="3_rhhk5"]
+[ext_resource type="Resource" uid="uid://b686mfc2opom7" path="res://data/states/clumsy.tres" id="4_kgr0i"]
+[ext_resource type="Resource" uid="uid://bubwhncj7iksn" path="res://data/states/amnesia.tres" id="5_d6trk"]
+
+[resource]
+script = ExtResource("2_qv2xt")
+type = 3
+w_class = 0
+a_class = 0
+a_subtype = 0
+character_locked = false
+characters = Array[String]([])
+replaces_basic_attack = false
+granted_skills = Array[ExtResource("1_gurgl")]([])
+innate_states = Array[ExtResource("3_rhhk5")]([ExtResource("2_xplv5"), ExtResource("3_l3i5j"), ExtResource("4_kgr0i"), ExtResource("5_d6trk")])
+max_hp_e = 0
+max_mp_e = 0
+patk_e = 0
+pdef_e = 0
+matk_e = 0
+mdef_e = 0
+aatk_e = 0
+adef_e = 0
+eva_e = 0
+spd_e = 0
+c_name = "Ailment Demo Ring"
+id = "ailment_demo_ring"
+description = "[TEST]"
+usable_in_battle = false
+usable_in_dungeon = false
+consumed_on_use = true
+is_material = false
+value = 0
+icon = ExtResource("1_ptigd")

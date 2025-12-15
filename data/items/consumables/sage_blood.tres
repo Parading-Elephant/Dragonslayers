@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=4 format=3 uid="uid://bp7bce0ulqvqh"]
+
+[ext_resource type="Resource" uid="uid://da86ibkksjpk" path="res://data/skills/sage_blood.tres" id="1_f6yyb"]
+[ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="1_ub0mt"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="2_nflln"]
+
+[resource]
+script = ExtResource("2_nflln")
+c_name = "Sage Blood"
+id = "sage_blood"
+description = "Use: Restore all MP"
+usable_in_battle = true
+usable_in_dungeon = false
+consumed_on_use = true
+is_material = false
+battle_skill = ExtResource("1_f6yyb")
+value = 1000
+icon = ExtResource("1_ub0mt")

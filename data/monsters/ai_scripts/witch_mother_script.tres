@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="AIScript" load_steps=5 format=3 uid="uid://bjypaglm4ba7l"]
+
+[ext_resource type="Script" uid="uid://c7pn0ftabih21" path="res://data/resource_bases/ai_script.gd" id="1_wddgn"]
+[ext_resource type="Resource" uid="uid://bttyk2ylxx615" path="res://data/skills/blaze.tres" id="2_dji45"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_vjfe0"]
+[ext_resource type="Script" uid="uid://busvd8u01g3dx" path="res://data/resource_bases/ai_step.gd" id="4_1m06c"]
+
+[resource]
+script = ExtResource("1_wddgn")
+action_count = 1
+skills = Array[ExtResource("2_vjfe0")]([ExtResource("2_dji45")])
+skills_alt = Array[ExtResource("2_vjfe0")]([])
+skills_2D = Array[ExtResource("4_1m06c")]([])
+skills_2D_alt = Array[ExtResource("4_1m06c")]([])
+random_reroll_rate = 1.0
+post_loop_index = 0
+func_name = "z_witch_mother"
+func2_name = "random"
+extra_action_at_round_end = true
+round_end_func_name = "z_witch_mother_end"
+death_action_func = ""
+targeting_algorithm = "none"

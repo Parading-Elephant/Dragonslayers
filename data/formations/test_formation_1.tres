@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="FormationData" load_steps=5 format=3 uid="uid://c54n8ex5c40bf"]
+
+[ext_resource type="Resource" uid="uid://crqw5tsi2xihd" path="res://data/monsters/evil_eye.tres" id="1_pv1qn"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_taix7"]
+[ext_resource type="Script" uid="uid://d0hjnuy24j60q" path="res://data/resource_bases/formation_data.gd" id="1_u7eyi"]
+[ext_resource type="Resource" uid="uid://c4atgnq180lac" path="res://data/monsters/slime.tres" id="2_vsene"]
+
+[resource]
+script = ExtResource("1_u7eyi")
+enemies = Array[ExtResource("1_taix7")]([ExtResource("1_pv1qn"), ExtResource("2_vsene"), ExtResource("2_vsene"), ExtResource("1_pv1qn")])
+can_flee = true
+enemy_sprite_positions = Array[Vector2]([Vector2(410, 288)])
+summon_blacklisted = Array[bool]([])
+type = 0
+music_override = ""

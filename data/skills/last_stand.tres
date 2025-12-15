@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://bfvxvf6hvhkul"]
+
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_2igan"]
+[ext_resource type="Resource" uid="uid://b0saxxw3hkhfr" path="res://data/effects/last_stand0.tres" id="1_fwf0s"]
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_q2vem"]
+[ext_resource type="Texture2D" uid="uid://c6y1oilja734j" path="res://img/icons/skills/force_attack.png" id="2_n1sq1"]
+
+[resource]
+script = ExtResource("1_2igan")
+c_name = "Last Stand"
+id = "last_stand"
+description = "(Enemy) Power increases as own HP decreases
+[HIT: 100%]"
+is_basic_attack = false
+icon = ExtResource("2_n1sq1")
+ignores_cant_act = false
+cost_type = 2
+cost_value = 0
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 0
+effects = Array[ExtResource("1_q2vem")]([ExtResource("1_fwf0s")])
+can_target_dead = false
+skips_effects_on_miss = false
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 1
+damage_type = 1
+notes = ""
+music_override = ""

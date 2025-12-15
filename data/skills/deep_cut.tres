@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://bdecjuk0aj33x"]
+
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_jfsxn"]
+[ext_resource type="Resource" uid="uid://daraiv0h2rlsq" path="res://data/effects/deep_cut0.tres" id="1_nmjab"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_yh7at"]
+[ext_resource type="Resource" uid="uid://b8rn7vb41s778" path="res://data/effects/deep_cut1.tres" id="2_k3wu1"]
+[ext_resource type="Texture2D" uid="uid://cuvfvwckc0gib" path="res://img/icons/skills/force_attack_ailment.png" id="3_sd165"]
+
+[resource]
+script = ExtResource("1_yh7at")
+c_name = "Carve"
+id = "deep_cut"
+description = "(Enemy) Damage + Wound
+[Hit: 95%/100%]"
+is_basic_attack = false
+icon = ExtResource("3_sd165")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 4
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 0
+effects = Array[ExtResource("1_jfsxn")]([ExtResource("1_nmjab"), ExtResource("2_k3wu1")])
+can_target_dead = false
+skips_effects_on_miss = true
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 1
+damage_type = 1
+notes = ""
+music_override = ""

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PatronData" load_steps=3 format=3 uid="uid://7eopjfd8ihqt"]
+
+[ext_resource type="Script" uid="uid://ceu1re5ietaw4" path="res://data/resource_bases/facilities/patron_data.gd" id="1_h0jvf"]
+[ext_resource type="Texture2D" uid="uid://duoy1yc5mk1k" path="res://img/portraits/fighter1.png" id="3_b21xx"]
+
+[resource]
+script = ExtResource("1_h0jvf")
+c_name = "FIGHTER1"
+id = "fighter1"
+initial_location_id = "test_tavern_2"
+prejoin_quote = "Aren't there any six-man parties around here?"
+join_quote = "I guess this will have to do."
+pre_recruit_name = ""
+min_fame = 10
+has_attribute = true
+attribute = "Retro"
+small_portrait = ExtResource("3_b21xx")

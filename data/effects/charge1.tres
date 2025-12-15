@@ -1,0 +1,71 @@
+[gd_resource type="Resource" script_class="StateEffect" load_steps=5 format=3 uid="uid://cu5kmrgxxhnlp"]
+
+[ext_resource type="Script" uid="uid://1kijnnragb0e" path="res://data/resource_bases/skill_effects/state_effect.gd" id="1_6bxvg"]
+[ext_resource type="Texture2D" uid="uid://cdolfkk0tggn7" path="res://img/icons/states/pdef_down.png" id="2_37awy"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="3_d5ikm"]
+
+[sub_resource type="Resource" id="Resource_ehxxe"]
+script = ExtResource("3_d5ikm")
+c_name = "P.DEF—"
+id = "pdef_down"
+is_indefinite = false
+base_turns = 0
+type = 2
+ailment_subtype = 0
+icon = ExtResource("2_37awy")
+is_hidden = false
+hide_duration = false
+ends_on_death = true
+ends_on_damage_taken = false
+ends_on_action_taken = false
+stackable = false
+irremovable = false
+modifies_stats = true
+prevents_action = false
+prevents_targeting_enemies = false
+prevents_targeting_allies = false
+blocks_buffs = false
+flat_damage_at_end_of_turn = false
+percentile_damage_at_end_of_turn = false
+flat_healing_at_end_of_turn = false
+percentile_healing_at_end_of_turn = false
+prevents_healing = false
+reduces_priority = false
+prevents_skill_use = false
+prevents_item_use = false
+triggers_effect = false
+is_defeated = false
+required_allies_with_same_state = 0
+magnitude = 0
+outgoing_pdmg_mod = 1.0
+incoming_pdmg_mod = 1.5
+outgoing_mdmg_mod = 1.0
+incoming_mdmg_mod = 1.0
+spd_mod = 1.0
+hit_mod = 0
+eva_mod = 0
+a_eva_mod = 0
+outgoing_healing_mod = 1.0
+incoming_healing_mod = 1.0
+effect_trigger = 0
+
+[resource]
+script = ExtResource("1_6bxvg")
+type = 1
+can_miss = false
+is_indefinite = false
+base_turns = 1
+state = SubResource("Resource_ehxxe")
+base_accuracy = 100
+ailment_resistance_type = 0
+magnitude_formula = 0
+flat_magnitude = 0
+matk_weight = 0.0
+c_name = "P.DEF"
+notes = ""
+has_animation = true
+animation = "debuff"
+targeting_type = 6
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""

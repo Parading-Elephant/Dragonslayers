@@ -1,0 +1,62 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=9 format=3 uid="uid://ggopnwvutnfg"]
+
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_5r72b"]
+[ext_resource type="Resource" uid="uid://dabec1vl8ey3k" path="res://data/monsters/ai_scripts/headless_horseman_script.tres" id="1_gnw0k"]
+[ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="2_d2qvm"]
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="2_pcr6v"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="4_b8u0w"]
+[ext_resource type="Texture2D" uid="uid://doku22u3k1vuf" path="res://img/Enemies/headless_horseman.png" id="5_nxmgu"]
+
+[sub_resource type="Resource" id="Resource_2nh6t"]
+script = ExtResource("2_pcr6v")
+none = 1.0
+bleed = 1.0
+poison = 1.0
+stun = 1.0
+sleep = 1.0
+paralysis = 1.0
+blind = 1.0
+fear = 1.0
+rage = 1.0
+death = 1.0
+wound = 1.0
+curse = 1.0
+petrify = 1.0
+
+[sub_resource type="Resource" id="Resource_ihx3m"]
+script = ExtResource("2_d2qvm")
+none = 1.0
+force = 1.0
+fire = 1.0
+ice = 1.0
+lightning = 2.0
+dark = 0.0
+holy = 2.0
+
+[resource]
+script = ExtResource("1_5r72b")
+c_name = "Headless Horseman"
+id = "headless_horseman"
+ai_script = ExtResource("1_gnw0k")
+innate_states = Array[ExtResource("4_b8u0w")]([])
+phylum = 4
+element_resistances = SubResource("Resource_ihx3m")
+ailment_resistances = SubResource("Resource_2nh6t")
+level = 20
+max_hp = 2350
+max_mp = 0
+patk = 62
+pdef = 56
+matk = 80
+mdef = 50
+aatk = 0
+adef = 0
+eva = 0
+spd = 50
+xp = 0
+gold = 0
+number_of_drops = 1
+item_drops = Array[String]([])
+drop_rates = Array[int]([])
+sprite = ExtResource("5_nxmgu")
+exclude_from_spreadsheet_view = false

@@ -1,0 +1,80 @@
+[gd_resource type="Resource" script_class="HeroData" load_steps=15 format=3 uid="uid://mxf20q5yewan"]
+
+[ext_resource type="Resource" uid="uid://bhknkombpvwee" path="res://data/items/equipment/empty.tres" id="1_muloj"]
+[ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="1_oecet"]
+[ext_resource type="Resource" uid="uid://cewlvqs684cyj" path="res://data/items/equipment/kukri.tres" id="1_u1f4w"]
+[ext_resource type="Resource" uid="uid://bf0b3f8ryodat" path="res://data/items/equipment/desert_cloak.tres" id="2_6u7cb"]
+[ext_resource type="Script" uid="uid://dkjeje4pblgiq" path="res://data/resource_bases/hero_data.gd" id="2_susc0"]
+[ext_resource type="Texture2D" uid="uid://c88j681hmj103" path="res://img/portraits/pierre.png" id="4_pvomu"]
+[ext_resource type="Resource" uid="uid://d27y4nrd48dcc" path="res://data/skills/tranq_edge.tres" id="6_8ar1p"]
+[ext_resource type="Resource" uid="uid://bv48l3vv7lfek" path="res://data/skills/nerve_edge.tres" id="7_br3j5"]
+[ext_resource type="Resource" uid="uid://baajuky85r6ok" path="res://data/skills/venom_rain.tres" id="8_ydtin"]
+[ext_resource type="Resource" uid="uid://bpjhfiylbi48" path="res://data/skills/tranq_rain.tres" id="9_t4kmv"]
+[ext_resource type="Resource" uid="uid://bwyvsqv7p6035" path="res://data/skills/sandstorm.tres" id="10_gdp8r"]
+[ext_resource type="Resource" uid="uid://bkxspyyvs4tj7" path="res://data/skills/venom_edge.tres" id="11_iuipt"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="12_gsb64"]
+[ext_resource type="Resource" uid="uid://dal13h2u7lsqm" path="res://data/skills/sand_whip.tres" id="12_xaiv2"]
+
+[resource]
+script = ExtResource("2_susc0")
+c_name = "Pierre"
+id = "pierre"
+level = 20
+initial_level = 20
+exp_requirements = Array[int]([0, 41, 100, 171, 248, 332, 421, 514, 612, 713, 818, 925, 1036, 1150, 1266, 1385, 1507, 1630, 1756, 1884, 2014, 2146, 2279, 2415, 2553, 2692, 2833, 2975, 3119, 3265, 3412, 3560, 3710, 3862, 4015, 4169, 4324, 4481, 4639, 4799, 4959, 5121, 5284, 5448, 5613, 5780, 5947, 6116, 6286, 6457, 6628, 6801, 6975, 7150, 7326, 7503, 7681, 7859, 8039, 8220, 8401, 8584, 8767, 8952, 9137, 9323, 9510, 9697, 9886, 10075, 10266, 10457, 10649, 10841, 11035, 11229, 11424, 11620, 11816, 12014, 12212, 12411, 12610, 12811, 13012, 13213, 13416, 13619, 13823, 14027, 14233, 14439, 14645, 14852, 15060, 15269, 15478, 15688, 15899, 16110])
+xp = 0
+skill_learn_list = {
+21: ExtResource("6_8ar1p"),
+25: ExtResource("7_br3j5"),
+30: ExtResource("8_ydtin"),
+34: ExtResource("9_t4kmv"),
+42: ExtResource("10_gdp8r")
+}
+portrait = ExtResource("4_pvomu")
+share = 0.15
+loot_quotes = Array[String](["(drooling)", "How nostalgic...", "I thought I'd seen the last of you, my little glittering angels!"])
+leave_quote = "No, I don't want to go back to the streets! No!
+(Pierre refused to leave the party.)
+NOTE: Eventually, this'll be scripted such that Pierre will willingly leave if he's earned >500 gold since joining."
+skills = Array[ExtResource("12_gsb64")]([ExtResource("11_iuipt"), ExtResource("12_xaiv2")])
+weapon_proficiencies = Array[bool]([false, true, false, false, true, false, false, false])
+armor_proficiencies = Array[bool]([false, true, true, false])
+weapon_proficiencies_as_string = ""
+armor_proficiency_as_string = ""
+has_monster_abilities = false
+gender = 1
+high_damage_variance = false
+hikes_share_after_2_battles = false
+blocks_unicorn = true
+equipped_items = Array[ExtResource("1_oecet")]([ExtResource("1_u1f4w"), ExtResource("2_6u7cb"), ExtResource("1_muloj"), ExtResource("1_muloj")])
+locked_equipment_slots = Array[bool]([false, false, false, false])
+max_hp_i = 70.0
+max_mp_i = 10.0
+patk_i = 19.0
+pdef_i = 20.0
+matk_i = 18.0
+mdef_i = 10.0
+aatk_i = 0.0
+adef_i = 0.0
+eva_i = 20.0
+spd_i = 35.0
+max_hp_g = 3.5
+max_mp_g = 0.5
+patk_g = 1.1
+pdef_g = 1.0
+matk_g = 0.9
+mdef_g = 0.5
+aatk_g = 0.0
+adef_g = 0.0
+eva_g = 0.0
+spd_g = 1.75
+max_hp_m = 0.0
+max_mp_m = 0.0
+patk_m = 0.0
+pdef_m = 0.0
+matk_m = 0.0
+mdef_m = 0.0
+aatk_m = 0.0
+adef_m = 0.0
+eva_m = 0.0
+spd_m = 0.0

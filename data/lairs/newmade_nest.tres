@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="LairData" load_steps=8 format=3 uid="uid://b6yemqfqpn1u1"]
+
+[ext_resource type="Texture2D" uid="uid://1eb1xgau36pu" path="res://img/backgrounds/battle.png" id="1_bg275"]
+[ext_resource type="Script" uid="uid://cupllfpeo2yg4" path="res://data/resource_bases/lair_data.gd" id="1_jwcdo"]
+[ext_resource type="Resource" uid="uid://w1d32jbleloy" path="res://data/monsters/wyrmling.tres" id="1_sjxv6"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="2_pox0x"]
+[ext_resource type="Script" uid="uid://d0hjnuy24j60q" path="res://data/resource_bases/formation_data.gd" id="2_upnsg"]
+[ext_resource type="Resource" uid="uid://r7g34f6v27kd" path="res://data/skills/breath.tres" id="4_2bv63"]
+
+[sub_resource type="Resource" id="Resource_d1hx6"]
+script = ExtResource("2_upnsg")
+enemies = Array[ExtResource("2_pox0x")]([ExtResource("1_sjxv6")])
+can_flee = false
+enemy_sprite_positions = Array[Vector2]([Vector2(410, 288)])
+summon_blacklisted = Array[bool]([])
+type = 0
+music_override = ""
+
+[resource]
+script = ExtResource("1_jwcdo")
+is_cleared = null
+background = ExtResource("1_bg275")
+formation = SubResource("Resource_d1hx6")
+gold = 4000
+fame = 100
+xp = 600
+items = null
+has_skill = null
+skill_absorbed = ExtResource("4_2bv63")
+absorb_penalty_stat = null
+absorb_penalty_value = 3
+locations_unlocked = null
+c_name = "New-Made Nest"
+id = "newmade_nest"
+initially_known = null
+coordinates = null

@@ -1,0 +1,61 @@
+[gd_scene load_steps=4 format=3 uid="uid://db5pud5o6tk4n"]
+
+[ext_resource type="PackedScene" uid="uid://q5rx0iltbjxk" path="res://status_icon_template.tscn" id="2_64xoc"]
+[ext_resource type="Script" uid="uid://cbvw6u67s83em" path="res://enemy_panel.gd" id="2_616hy"]
+[ext_resource type="StyleBox" uid="uid://by5q1u56qr7oy" path="res://customlistmenu_stylebox.tres" id="2_iufds"]
+
+[node name="VBoxContainer" type="VBoxContainer"]
+offset_right = 152.0
+offset_bottom = 47.0
+theme_override_constants/separation = 3
+script = ExtResource("2_616hy")
+
+[node name="EnemyPanel" type="Panel" parent="."]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/panel = ExtResource("2_iufds")
+
+[node name="MarginContainer" type="MarginContainer" parent="EnemyPanel"]
+layout_mode = 2
+offset_right = 152.0
+offset_bottom = 31.0
+theme_override_constants/margin_left = 7
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 4
+
+[node name="VBoxContainer" type="VBoxContainer" parent="EnemyPanel/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = -3
+
+[node name="NameLine" type="HSplitContainer" parent="EnemyPanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="NameLabel" type="Label" parent="EnemyPanel/MarginContainer/VBoxContainer/NameLine"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "NAME"
+
+[node name="HPLine" type="HBoxContainer" parent="EnemyPanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="HPLabel" type="Label" parent="EnemyPanel/MarginContainer/VBoxContainer/HPLine"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "HP"
+
+[node name="HPValueLabel" type="Label" parent="EnemyPanel/MarginContainer/VBoxContainer/HPLine"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 10
+text = "10000"
+
+[node name="StatusIconTemplate" parent="EnemyPanel" instance=ExtResource("2_64xoc")]
+layout_mode = 2
+offset_top = 56.0
+offset_right = 18.0
+offset_bottom = 96.0
+
+[node name="StateBar" type="HBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 2

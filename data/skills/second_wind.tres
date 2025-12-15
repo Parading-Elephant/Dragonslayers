@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://b4iwek34f62ea"]
+
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_2hulh"]
+[ext_resource type="Texture2D" uid="uid://b8rn1ou13dwr5" path="res://img/icons/skills/heal.png" id="1_bo2h1"]
+[ext_resource type="Resource" uid="uid://dtla2k7ksibng" path="res://data/effects/second_wind0.tres" id="1_y1pmt"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_ss50i"]
+
+[resource]
+script = ExtResource("2_ss50i")
+c_name = "Second Wind"
+id = ""
+description = "(Self) Regain HP equal to 3/4 of Max HP"
+is_basic_attack = false
+icon = ExtResource("1_bo2h1")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 8
+required_state = ""
+speed_multiplier = 1.5
+priority = 0
+targeting_type = 6
+effects = Array[ExtResource("1_2hulh")]([ExtResource("1_y1pmt")])
+can_target_dead = false
+skips_effects_on_miss = false
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 0
+damage_type = 0
+notes = ""
+music_override = ""

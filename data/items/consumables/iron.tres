@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=3 format=3 uid="uid://c6a2bjeuvcfqa"]
+
+[ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="1_6d07c"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="2_bvil3"]
+
+[resource]
+script = ExtResource("2_bvil3")
+c_name = "Iron"
+id = "iron"
+description = "[Material]"
+usable_in_battle = false
+usable_in_dungeon = false
+consumed_on_use = true
+is_material = true
+value = 0
+icon = ExtResource("1_6d07c")

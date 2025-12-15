@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="InstantDeathEffect" load_steps=2 format=3 uid="uid://cajkcdokgy538"]
+
+[ext_resource type="Script" uid="uid://cb8dmxxbq4rvu" path="res://data/resource_bases/skill_effects/instant_death_effect.gd" id="1_umll4"]
+
+[resource]
+script = ExtResource("1_umll4")
+can_miss = true
+base_accuracy = 90
+c_name = ""
+notes = ""
+has_animation = true
+animation = "ailment"
+targeting_type = 0
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""

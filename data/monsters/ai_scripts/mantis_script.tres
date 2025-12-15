@@ -1,0 +1,44 @@
+[gd_resource type="Resource" script_class="AIScript" load_steps=12 format=3 uid="uid://b6v73ca545g7l"]
+
+[ext_resource type="Script" uid="uid://c7pn0ftabih21" path="res://data/resource_bases/ai_script.gd" id="1_u531y"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_airys"]
+[ext_resource type="Resource" uid="uid://bdecjuk0aj33x" path="res://data/skills/deep_cut.tres" id="2_jjp38"]
+[ext_resource type="Resource" uid="uid://d1qnoi86dmk7e" path="res://data/skills/ambush.tres" id="3_l1k02"]
+[ext_resource type="Script" uid="uid://dic2dovh2b0fm" path="res://data/resource_bases/ai_substep.gd" id="4_5a8mc"]
+[ext_resource type="Resource" uid="uid://trwngse6kmmn" path="res://data/skills/blade_dance.tres" id="5_4vfsk"]
+[ext_resource type="Resource" uid="uid://smscib3ortgr" path="res://data/skills/guillotine.tres" id="6_7mrwa"]
+[ext_resource type="Script" uid="uid://busvd8u01g3dx" path="res://data/resource_bases/ai_step.gd" id="6_r8vdj"]
+
+[sub_resource type="Resource" id="Resource_8nyd3"]
+script = ExtResource("4_5a8mc")
+skill = ExtResource("5_4vfsk")
+weight = 2.0
+targeting_algorithm = ""
+
+[sub_resource type="Resource" id="Resource_ea37k"]
+script = ExtResource("4_5a8mc")
+skill = ExtResource("6_7mrwa")
+weight = 1.0
+targeting_algorithm = ""
+
+[sub_resource type="Resource" id="Resource_fb3xy"]
+script = ExtResource("6_r8vdj")
+options = Array[ExtResource("4_5a8mc")]([SubResource("Resource_8nyd3"), SubResource("Resource_ea37k")])
+skills = Array[ExtResource("2_airys")]([])
+weights = Array[int]([])
+
+[resource]
+script = ExtResource("1_u531y")
+action_count = null
+skills = Array[ExtResource("2_airys")]([ExtResource("2_jjp38"), ExtResource("3_l1k02")])
+skills_alt = null
+skills_2D = Array[ExtResource("6_r8vdj")]([SubResource("Resource_fb3xy")])
+skills_2D_alt = null
+random_reroll_rate = null
+post_loop_index = null
+func_name = "z_mantis"
+func2_name = null
+extra_action_at_round_end = null
+round_end_func_name = null
+death_action_func = null
+targeting_algorithm = null

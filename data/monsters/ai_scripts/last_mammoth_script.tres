@@ -1,0 +1,68 @@
+[gd_resource type="Resource" script_class="AIScript" load_steps=16 format=3 uid="uid://dl6yiphxri4wh"]
+
+[ext_resource type="Script" uid="uid://c7pn0ftabih21" path="res://data/resource_bases/ai_script.gd" id="1_x5lrm"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_agf2l"]
+[ext_resource type="Script" uid="uid://dic2dovh2b0fm" path="res://data/resource_bases/ai_substep.gd" id="2_t178v"]
+[ext_resource type="Resource" uid="uid://dpcoc7l2qj806" path="res://data/skills/trample.tres" id="3_sxw7e"]
+[ext_resource type="Resource" uid="uid://cqt0rwpmcwykb" path="res://data/skills/impale.tres" id="4_mg3d0"]
+[ext_resource type="Script" uid="uid://busvd8u01g3dx" path="res://data/resource_bases/ai_step.gd" id="5_d7n3x"]
+[ext_resource type="Resource" uid="uid://dix0e5kynqeup" path="res://data/skills/flurry.tres" id="6_i7soj"]
+[ext_resource type="Resource" uid="uid://bqb8iv4pcyxc4" path="res://data/skills/grand_trumpet.tres" id="7_prjkj"]
+
+[sub_resource type="Resource" id="Resource_1neeg"]
+script = ExtResource("2_t178v")
+skill = ExtResource("3_sxw7e")
+weight = 1.0
+targeting_algorithm = "target_random_enemy"
+
+[sub_resource type="Resource" id="Resource_hnp1w"]
+script = ExtResource("2_t178v")
+skill = ExtResource("4_mg3d0")
+weight = 1.0
+targeting_algorithm = "target_random_enemy"
+
+[sub_resource type="Resource" id="Resource_1uwgm"]
+script = ExtResource("5_d7n3x")
+options = Array[ExtResource("2_t178v")]([SubResource("Resource_1neeg"), SubResource("Resource_hnp1w")])
+skills = Array[ExtResource("2_agf2l")]([])
+weights = Array[int]([])
+
+[sub_resource type="Resource" id="Resource_m48g0"]
+script = ExtResource("2_t178v")
+skill = ExtResource("6_i7soj")
+weight = 1.0
+targeting_algorithm = "target_random_enemy"
+
+[sub_resource type="Resource" id="Resource_6bqhw"]
+script = ExtResource("2_t178v")
+skill = ExtResource("7_prjkj")
+weight = 2.0
+targeting_algorithm = "target_self"
+
+[sub_resource type="Resource" id="Resource_3t1dx"]
+script = ExtResource("5_d7n3x")
+options = Array[ExtResource("2_t178v")]([SubResource("Resource_m48g0"), SubResource("Resource_6bqhw")])
+skills = Array[ExtResource("2_agf2l")]([])
+weights = Array[int]([])
+
+[sub_resource type="Resource" id="Resource_3gh0u"]
+script = ExtResource("5_d7n3x")
+options = Array[ExtResource("2_t178v")]([SubResource("Resource_1neeg"), SubResource("Resource_hnp1w")])
+skills = Array[ExtResource("2_agf2l")]([])
+weights = Array[int]([])
+
+[resource]
+script = ExtResource("1_x5lrm")
+action_count = null
+skills = Array[ExtResource("2_agf2l")]([ExtResource("3_sxw7e"), ExtResource("6_i7soj"), ExtResource("7_prjkj"), ExtResource("4_mg3d0")])
+skills_alt = null
+skills_2D = Array[ExtResource("5_d7n3x")]([SubResource("Resource_1uwgm"), SubResource("Resource_3t1dx"), SubResource("Resource_3gh0u")])
+skills_2D_alt = null
+random_reroll_rate = null
+post_loop_index = null
+func_name = null
+func2_name = null
+extra_action_at_round_end = null
+round_end_func_name = null
+death_action_func = null
+targeting_algorithm = null

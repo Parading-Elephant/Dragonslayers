@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="LairData" load_steps=11 format=3 uid="uid://dy3bultbq7ggf"]
+
+[ext_resource type="Texture2D" uid="uid://1eb1xgau36pu" path="res://img/backgrounds/battle.png" id="1_kr7yb"]
+[ext_resource type="Script" uid="uid://cupllfpeo2yg4" path="res://data/resource_bases/lair_data.gd" id="2_4ky14"]
+[ext_resource type="Resource" uid="uid://cj1ljqauvaan" path="res://data/monsters/unicorn.tres" id="2_ue0xw"]
+[ext_resource type="Resource" uid="uid://caqxgc13ss78u" path="res://data/events/_sacred_glade_prebattle.tres" id="2_xk4ir"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="3_7mnyh"]
+[ext_resource type="Script" uid="uid://d0hjnuy24j60q" path="res://data/resource_bases/formation_data.gd" id="3_n2y4b"]
+[ext_resource type="Resource" uid="uid://cx610nbxq7mn2" path="res://data/items/equipment/unicorn_horn.tres" id="4_mihm3"]
+[ext_resource type="Resource" uid="uid://bonysfashests" path="res://data/skills/purify.tres" id="6_id5on"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="6_ynfgo"]
+
+[sub_resource type="Resource" id="Resource_2omau"]
+script = ExtResource("3_n2y4b")
+enemies = Array[ExtResource("3_7mnyh")]([ExtResource("2_ue0xw")])
+can_flee = false
+enemy_sprite_positions = Array[Vector2]([Vector2(410, 288)])
+summon_blacklisted = Array[bool]([])
+type = 0
+music_override = ""
+
+[resource]
+script = ExtResource("2_4ky14")
+is_cleared = null
+background = ExtResource("1_kr7yb")
+formation = SubResource("Resource_2omau")
+entry_event = ExtResource("2_xk4ir")
+gold = 2000
+fame = 200
+xp = 1250
+items = Array[ExtResource("6_ynfgo")]([ExtResource("4_mihm3")])
+has_skill = null
+skill_absorbed = ExtResource("6_id5on")
+absorb_penalty_stat = 5
+absorb_penalty_value = 2
+locations_unlocked = null
+c_name = "Sacred Glade"
+id = "sacred_glade "
+initially_known = null
+coordinates = null

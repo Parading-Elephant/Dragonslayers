@@ -1,0 +1,57 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://bd76bep8vqn26"]
+
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_1y7eh"]
+[ext_resource type="Script" uid="uid://bprqqan3gwgq1" path="res://data/resource_bases/skill_effects/damage_effect.gd" id="1_26glo"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_ta2do"]
+[ext_resource type="Texture2D" uid="uid://b8dldswfkl8ql" path="res://img/icons/items/empty.png" id="3_v680k"]
+
+[sub_resource type="Resource" id="Resource_8flur"]
+script = ExtResource("1_26glo")
+damage_formula = 0
+user_patk_weight = 0.0
+user_matk_weight = 0.0
+target_pdef_weight = 0.0
+target_mdef_weight = 0.0
+flat_damage = 0
+percentile_damage = 0.0
+can_miss = false
+base_accuracy = 0
+element = 0
+damage_type = 0
+eff_phylum = 0
+damage_capped_to_hp = false
+double_damage_vs_inactionable = false
+double_damage_vs_hasnt_acted = false
+lost_hp_mult = 0.0
+c_name = ""
+notes = ""
+has_animation = true
+animation = ""
+targeting_type = 0
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""
+
+[resource]
+script = ExtResource("1_ta2do")
+c_name = "Power Attack"
+id = ""
+description = ""
+is_basic_attack = false
+icon = ExtResource("3_v680k")
+ignores_cant_act = false
+cost_type = 1
+cost_value = 50
+required_state = ""
+speed_multiplier = 0.2
+priority = 0
+targeting_type = 0
+effects = Array[ExtResource("1_1y7eh")]([SubResource("Resource_8flur")])
+can_target_dead = false
+skips_effects_on_miss = false
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 1
+damage_type = 1
+notes = ""
+music_override = ""

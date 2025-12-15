@@ -1,0 +1,70 @@
+[gd_scene load_steps=8 format=3 uid="uid://7ego5a8wkcig"]
+
+[ext_resource type="Texture2D" uid="uid://d0irmlac5dgej" path="res://img/player_new_frames.png" id="1_u7dba"]
+[ext_resource type="Script" uid="uid://bkrqhs5tmddmh" path="res://player_map.gd" id="2_2hbhn"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gtxy5"]
+atlas = ExtResource("1_u7dba")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d8e1a"]
+atlas = ExtResource("1_u7dba")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_i7n6v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gtxy5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d8e1a")
+}],
+"loop": true,
+"name": &"default",
+"speed": 2.0
+}]
+
+[sub_resource type="Animation" id="Animation_wlfi0"]
+resource_name = "event_popup"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(-3, -2), Vector2(-3, -12), Vector2(-3, -10)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_887w7"]
+_data = {
+&"event_popup": SubResource("Animation_wlfi0")
+}
+
+[node name="Player" type="AnimatedSprite2D"]
+position = Vector2(216, 56)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_i7n6v")
+frame_progress = 0.116751
+centered = false
+script = ExtResource("2_2hbhn")
+
+[node name="EventPopup" type="Label" parent="."]
+unique_name_in_owner = true
+offset_left = -3.0
+offset_top = -2.0
+offset_right = 21.0
+offset_bottom = 13.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 8
+text = "Event!"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="EventPopup"]
+libraries = {
+"": SubResource("AnimationLibrary_887w7")
+}

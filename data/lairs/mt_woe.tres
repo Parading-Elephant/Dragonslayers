@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="LairData" load_steps=9 format=3 uid="uid://cvuxi4cgwqt7j"]
+
+[ext_resource type="Texture2D" uid="uid://1eb1xgau36pu" path="res://img/backgrounds/battle.png" id="1_c44kc"]
+[ext_resource type="Script" uid="uid://cupllfpeo2yg4" path="res://data/resource_bases/lair_data.gd" id="2_5k806"]
+[ext_resource type="Resource" uid="uid://dagken2likffl" path="res://data/monsters/manticore.tres" id="2_d25on"]
+[ext_resource type="Resource" uid="uid://b7bp23egrqksh" path="res://data/events/_mt_woe_prebattle.tres" id="2_r5l55"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="3_8o1ix"]
+[ext_resource type="Resource" uid="uid://dsofegtr5b50k" path="res://data/skills/taunt.tres" id="3_i6x0w"]
+[ext_resource type="Script" uid="uid://d0hjnuy24j60q" path="res://data/resource_bases/formation_data.gd" id="3_w5jhi"]
+
+[sub_resource type="Resource" id="Resource_p6xx3"]
+script = ExtResource("3_w5jhi")
+enemies = Array[ExtResource("3_8o1ix")]([ExtResource("2_d25on")])
+can_flee = false
+enemy_sprite_positions = Array[Vector2]([Vector2(410, 288)])
+summon_blacklisted = Array[bool]([])
+type = 0
+music_override = ""
+
+[resource]
+script = ExtResource("2_5k806")
+is_cleared = true
+background = ExtResource("1_c44kc")
+formation = SubResource("Resource_p6xx3")
+entry_event = ExtResource("2_r5l55")
+gold = 2000
+fame = 150
+xp = 1700
+items = null
+has_skill = null
+skill_absorbed = ExtResource("3_i6x0w")
+absorb_penalty_stat = 3
+absorb_penalty_value = 3
+locations_unlocked = null
+c_name = "Mt. Woe"
+id = "mt_woe"
+initially_known = null
+coordinates = null

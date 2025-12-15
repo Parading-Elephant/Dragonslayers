@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="EventData" load_steps=2 format=3 uid="uid://c6v5eeuw1n0yn"]
+
+[ext_resource type="Script" uid="uid://7p31sugxyrxy" path="res://data/resource_bases/event_data.gd" id="1_p3uwu"]
+
+[resource]
+script = ExtResource("1_p3uwu")
+c_name = ""
+id = ""
+next_screen = 3
+priority = 0
+type = 1
+weight = 1.0
+general_pool = false
+tags = Array[String]([])
+repeatable = false
+minimum_player_level = 1
+minimum_fame = 0
+minimum_gold = 0
+skippable = false
+bgm_id = "none"
+function_name = "zz_lions_den_prebattle"
+encounter_at_end = false

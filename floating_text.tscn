@@ -1,0 +1,41 @@
+[gd_scene load_steps=2 format=3 uid="uid://cvy8i61djeirl"]
+
+[ext_resource type="Script" uid="uid://bddsnvbs1orkf" path="res://floating_text.gd" id="1_sxedd"]
+
+[node name="FloatingText" type="Marker2D"]
+script = ExtResource("1_sxedd")
+
+[node name="Label" type="Label" parent="."]
+offset_left = -136.0
+offset_top = -16.0
+offset_right = 142.0
+offset_bottom = 36.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 7
+theme_override_font_sizes/font_size = 35
+text = "DAMAGE POPUP"
+horizontal_alignment = 1
+
+[node name="SubLabel" type="Label" parent="Label"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_top = 43.0
+offset_right = 278.0
+offset_bottom = 95.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 7
+theme_override_font_sizes/font_size = 12
+text = "RESIST"
+horizontal_alignment = 1
+
+[node name="DeleteTimer" type="Timer" parent="."]
+wait_time = 1.51
+one_shot = true
+
+[node name="FadeBeginTimer" type="Timer" parent="."]
+wait_time = 0.7
+one_shot = true
+
+[connection signal="timeout" from="DeleteTimer" to="." method="_on_delete_timer_timeout"]
+[connection signal="timeout" from="FadeBeginTimer" to="." method="_on_fade_begin_timer_timeout"]

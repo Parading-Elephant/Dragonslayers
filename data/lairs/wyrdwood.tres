@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="LairData" load_steps=10 format=3 uid="uid://5oxt2p208myb"]
+
+[ext_resource type="Texture2D" uid="uid://2irfktpy2tio" path="res://img/backgrounds/cave_cauldron.png" id="1_wfx84"]
+[ext_resource type="Script" uid="uid://cupllfpeo2yg4" path="res://data/resource_bases/lair_data.gd" id="2_38aak"]
+[ext_resource type="Resource" uid="uid://c886w3iev3pxj" path="res://data/formations/three_witches.tres" id="2_g7cvo"]
+[ext_resource type="Resource" uid="uid://bn24wxd7umlqd" path="res://data/items/equipment/coven_staff.tres" id="3_0uiqv"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="3_84fyw"]
+[ext_resource type="Resource" uid="uid://dxagm33i4p7gg" path="res://data/items/equipment/coven_cloak.tres" id="4_721os"]
+[ext_resource type="Resource" uid="uid://dllva0wqa3baw" path="res://data/skills/tri_thunder.tres" id="4_uxdvq"]
+[ext_resource type="Resource" uid="uid://c72i5osm82j31" path="res://data/items/equipment/coven_cap.tres" id="5_axw8h"]
+[ext_resource type="Script" uid="uid://c24s4mekeqrmo" path="res://data/resource_bases/location_data.gd" id="7_0vobd"]
+
+[resource]
+script = ExtResource("2_38aak")
+is_cleared = false
+background = ExtResource("1_wfx84")
+formation = ExtResource("2_g7cvo")
+gold = 2500
+fame = 250
+xp = 3000
+items = Array[ExtResource("3_84fyw")]([ExtResource("3_0uiqv"), ExtResource("4_721os"), ExtResource("5_axw8h")])
+has_skill = true
+skill_absorbed = ExtResource("4_uxdvq")
+absorb_penalty_stat = 4
+absorb_penalty_value = 4
+locations_unlocked = Array[ExtResource("7_0vobd")]([])
+c_name = "Wyrdwood"
+id = "wyrdwood"
+initially_known = false
+coordinates = Vector2i(0, 0)

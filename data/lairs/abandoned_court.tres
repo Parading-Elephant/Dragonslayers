@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="LairData" load_steps=9 format=3 uid="uid://7fjx1eltmqdu"]
+
+[ext_resource type="Texture2D" uid="uid://1eb1xgau36pu" path="res://img/backgrounds/battle.png" id="1_0t6iy"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="2_3fakp"]
+[ext_resource type="Resource" uid="uid://dqxudv4yjbrc7" path="res://data/monsters/cockatrice.tres" id="2_5uokt"]
+[ext_resource type="Script" uid="uid://d0hjnuy24j60q" path="res://data/resource_bases/formation_data.gd" id="2_fby3r"]
+[ext_resource type="Script" uid="uid://cupllfpeo2yg4" path="res://data/resource_bases/lair_data.gd" id="2_rjy0k"]
+[ext_resource type="Resource" uid="uid://dheqguvyt42g" path="res://data/monsters/basilisk.tres" id="3_x5b17"]
+[ext_resource type="Resource" uid="uid://b0gttyppkpbu3" path="res://data/skills/majesty.tres" id="6_b6dm3"]
+
+[sub_resource type="Resource" id="Resource_6a6xq"]
+script = ExtResource("2_fby3r")
+enemies = Array[ExtResource("2_3fakp")]([ExtResource("2_5uokt"), ExtResource("3_x5b17"), ExtResource("2_5uokt")])
+can_flee = false
+enemy_sprite_positions = Array[Vector2]([Vector2(168, 330), Vector2(457, 271), Vector2(679, 330)])
+summon_blacklisted = Array[bool]([])
+type = 0
+music_override = ""
+
+[resource]
+script = ExtResource("2_rjy0k")
+is_cleared = null
+background = ExtResource("1_0t6iy")
+formation = SubResource("Resource_6a6xq")
+gold = 3000
+fame = 100
+xp = 1500
+items = null
+has_skill = null
+skill_absorbed = ExtResource("6_b6dm3")
+absorb_penalty_stat = 1
+absorb_penalty_value = 5
+locations_unlocked = null
+c_name = "Abandoned Court"
+id = "abandoned_court"
+initially_known = null
+coordinates = null

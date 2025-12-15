@@ -1,0 +1,283 @@
+[gd_scene load_steps=13 format=3 uid="uid://swq6gqe4600j"]
+
+[ext_resource type="Script" uid="uid://rekmj77hicfr" path="res://battle.gd" id="1_wqkbq"]
+[ext_resource type="Script" uid="uid://wdo5qg1kb67o" path="res://PartyMarginContainer.gd" id="2_6eife"]
+[ext_resource type="Texture2D" uid="uid://1eb1xgau36pu" path="res://img/backgrounds/battle.png" id="2_xhp3x"]
+[ext_resource type="Script" uid="uid://pg8fukix3mid" path="res://enemy_sprites.tres.gd" id="3_8illf"]
+[ext_resource type="PackedScene" uid="uid://dgw143nuswbm8" path="res://pc_panel.tscn" id="3_j2pvx"]
+[ext_resource type="Script" uid="uid://1vuqne5sknwh" path="res://EnemyMenu.gd" id="3_mrsy4"]
+[ext_resource type="StyleBox" uid="uid://by5q1u56qr7oy" path="res://customlistmenu_stylebox.tres" id="4_rg455"]
+[ext_resource type="Script" uid="uid://b2bg3gwrbw4i3" path="res://item_list_custom.gd" id="6_77jg1"]
+[ext_resource type="PackedScene" uid="uid://cnt2t4rkgx841" path="res://custom_list_menu.tscn" id="6_wxavg"]
+[ext_resource type="PackedScene" uid="uid://vptnuqrn3l64" path="res://scenes/ui_components/command_menu.tscn" id="7_08baf"]
+[ext_resource type="PackedScene" uid="uid://rv738lfhts0k" path="res://audio.tscn" id="8_0qyaw"]
+[ext_resource type="PackedScene" uid="uid://ckto1iyoeh6mx" path="res://fade_rect.tscn" id="10_7ougu"]
+
+[node name="Battle" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wqkbq")
+damage_variance_low_bound = 0.9
+damage_variance_high_bound = 1.1
+metadata/_edit_horizontal_guides_ = [416.0]
+metadata/_edit_vertical_guides_ = []
+metadata/_edit_lock_ = true
+
+[node name="Background" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+texture = ExtResource("2_xhp3x")
+centered = false
+metadata/_edit_lock_ = true
+
+[node name="EnemySprites" type="Node2D" parent="."]
+unique_name_in_owner = true
+script = ExtResource("3_8illf")
+
+[node name="MessagePane" type="Panel" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 30)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -150.0
+offset_top = 23.0
+offset_right = 150.0
+offset_bottom = 53.0
+grow_horizontal = 2
+theme_override_styles/panel = ExtResource("4_rg455")
+
+[node name="Text" type="Label" parent="MessagePane"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Werdna: Attack"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MenuContainer" type="MarginContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 232.0
+offset_bottom = 287.0
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 30
+
+[node name="CommandMenuOld" type="ItemList" parent="MenuContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+item_count = 4
+item_0/text = "Attack"
+item_1/text = "Defend"
+item_2/text = "Skill"
+item_3/text = "Item"
+script = ExtResource("6_77jg1")
+
+[node name="SkillMenu" type="ItemList" parent="MenuContainer"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+script = ExtResource("6_77jg1")
+
+[node name="EnemyMenu" type="ItemList" parent="MenuContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+script = ExtResource("3_mrsy4")
+
+[node name="ItemMenu" type="ItemList" parent="MenuContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+script = ExtResource("6_77jg1")
+
+[node name="CommandMenuOLD" type="VBoxContainer" parent="MenuContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+
+[node name="AttackButton" type="Button" parent="MenuContainer/CommandMenuOLD"]
+layout_mode = 2
+text = "Attack"
+
+[node name="DefendButton" type="Button" parent="MenuContainer/CommandMenuOLD"]
+layout_mode = 2
+text = "Defend"
+
+[node name="SkillButton" type="Button" parent="MenuContainer/CommandMenuOLD"]
+layout_mode = 2
+text = "Magic"
+
+[node name="SkillMenuOLD" type="VBoxContainer" parent="MenuContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+
+[node name="CommandMenu" parent="MenuContainer" instance=ExtResource("7_08baf")]
+visible = false
+layout_mode = 2
+
+[node name="PartyMarginContainer" type="MarginContainer" parent="."]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 448.0
+offset_right = 832.0
+offset_bottom = 638.0
+theme_override_constants/margin_left = 60
+theme_override_constants/margin_top = 33
+theme_override_constants/margin_right = 33
+theme_override_constants/margin_bottom = 33
+script = ExtResource("2_6eife")
+
+[node name="PartyPanels" type="HBoxContainer" parent="PartyMarginContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 190
+
+[node name="PCPanel0" parent="PartyMarginContainer/PartyPanels" instance=ExtResource("3_j2pvx")]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+
+[node name="PCPanel1" parent="PartyMarginContainer/PartyPanels" instance=ExtResource("3_j2pvx")]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+
+[node name="PCPanel2" parent="PartyMarginContainer/PartyPanels" instance=ExtResource("3_j2pvx")]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+
+[node name="PCPanel3" parent="PartyMarginContainer/PartyPanels" instance=ExtResource("3_j2pvx")]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+
+[node name="FX" type="Node" parent="."]
+
+[node name="EnemyPanelMarginContainer" type="MarginContainer" parent="."]
+layout_mode = 0
+offset_left = 656.0
+offset_top = 16.0
+offset_right = 816.0
+offset_bottom = 272.0
+theme_override_constants/margin_left = 7
+theme_override_constants/margin_top = 7
+theme_override_constants/margin_right = 7
+theme_override_constants/margin_bottom = 7
+
+[node name="EnemyPanels" type="VBoxContainer" parent="EnemyPanelMarginContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="MyLabel" type="Label" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 272.0
+offset_right = 632.0
+offset_bottom = 26.0
+text = "WWWWWWWW"
+
+[node name="FadeRect" parent="." instance=ExtResource("10_7ougu")]
+visible = false
+layout_mode = 0
+fade_in_on_ready = true
+
+[node name="DescriptionPanel" type="Panel" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 576.0
+offset_top = 256.0
+offset_right = 808.0
+offset_bottom = 438.0
+theme_override_styles/panel = ExtResource("4_rg455")
+
+[node name="MarginContainer" type="MarginContainer" parent="DescriptionPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 4
+
+[node name="DescriptionText" type="Label" parent="DescriptionPanel/MarginContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 1
+text = "Testing 1-2-3."
+autowrap_mode = 3
+
+[node name="SFX" parent="." instance=ExtResource("8_0qyaw")]
+
+[node name="MenuTemplates" type="Control" parent="."]
+visible = false
+layout_mode = 2
+anchors_preset = 0
+offset_left = 30.0
+offset_top = 30.0
+offset_right = 232.0
+offset_bottom = 287.0
+
+[node name="SkillMenuTemplate" parent="MenuTemplates" instance=ExtResource("6_wxavg")]
+layout_mode = 0
+offset_right = 200.0
+
+[node name="ItemMenuTemplate" parent="MenuTemplates" instance=ExtResource("6_wxavg")]
+layout_mode = 0
+offset_right = 200.0
+
+[node name="EnemyMenuTemplate" parent="MenuTemplates" instance=ExtResource("6_wxavg")]
+layout_mode = 0
+offset_right = 200.0
+
+[connection signal="available_option_selected" from="." to="SFX" method="_on_battle_available_option_selected"]
+[connection signal="unavailable_option_selected" from="." to="SFX" method="_on_battle_unavailable_option_selected"]
+[connection signal="cancelled" from="MenuContainer/CommandMenuOld" to="." method="_on_command_menu_cancelled"]
+[connection signal="gui_input" from="MenuContainer/CommandMenuOld" to="." method="_on_command_menu_gui_input"]
+[connection signal="item_activated" from="MenuContainer/CommandMenuOld" to="." method="_on_command_menu_item_activated"]
+[connection signal="item_clicked" from="MenuContainer/CommandMenuOld" to="." method="_on_command_menu_item_clicked"]
+[connection signal="cancelled" from="MenuContainer/SkillMenu" to="." method="_on_skill_menu_cancelled"]
+[connection signal="gui_input" from="MenuContainer/SkillMenu" to="." method="_on_skill_menu_gui_input"]
+[connection signal="item_activated" from="MenuContainer/SkillMenu" to="." method="_on_skill_menu_item_activated"]
+[connection signal="item_clicked" from="MenuContainer/SkillMenu" to="." method="_on_skill_menu_item_clicked"]
+[connection signal="item_selected" from="MenuContainer/SkillMenu" to="." method="_on_skill_menu_item_selected"]
+[connection signal="cancelled" from="MenuContainer/EnemyMenu" to="." method="_on_enemy_menu_cancelled"]
+[connection signal="gui_input" from="MenuContainer/EnemyMenu" to="." method="_on_enemy_menu_gui_input"]
+[connection signal="gui_input" from="MenuContainer/EnemyMenu" to="MenuContainer/EnemyMenu" method="_on_gui_input"]
+[connection signal="item_activated" from="MenuContainer/EnemyMenu" to="." method="_on_enemy_menu_item_activated"]
+[connection signal="cancelled" from="MenuContainer/ItemMenu" to="." method="_on_item_menu_cancelled"]
+[connection signal="gui_input" from="MenuContainer/ItemMenu" to="." method="_on_item_menu_gui_input"]
+[connection signal="item_activated" from="MenuContainer/ItemMenu" to="." method="_on_item_menu_item_activated"]
+[connection signal="item_selected" from="MenuContainer/ItemMenu" to="." method="_on_item_menu_item_selected"]
+[connection signal="pressed" from="MenuContainer/CommandMenuOLD/SkillButton" to="." method="_on_skill_button_pressed"]
+[connection signal="cancelled" from="MenuContainer/CommandMenu" to="." method="_on_command_menu_cancelled"]
+[connection signal="option_activated" from="MenuContainer/CommandMenu" to="." method="_on_command_menu_item_activated"]
+[connection signal="cancelled" from="MenuTemplates/SkillMenuTemplate" to="." method="_on_skill_menu_cancelled"]
+[connection signal="option_activated" from="MenuTemplates/SkillMenuTemplate" to="." method="_on_skill_menu_item_activated"]
+[connection signal="option_focused" from="MenuTemplates/SkillMenuTemplate" to="." method="_on_skill_menu_item_selected"]
+[connection signal="cancelled" from="MenuTemplates/ItemMenuTemplate" to="." method="_on_item_menu_cancelled"]
+[connection signal="option_activated" from="MenuTemplates/ItemMenuTemplate" to="." method="_on_item_menu_item_activated"]
+[connection signal="option_focused" from="MenuTemplates/ItemMenuTemplate" to="." method="_on_item_menu_item_selected"]
+[connection signal="cancelled" from="MenuTemplates/EnemyMenuTemplate" to="." method="_on_enemy_menu_cancelled"]
+[connection signal="option_activated" from="MenuTemplates/EnemyMenuTemplate" to="." method="_on_enemy_menu_item_activated"]

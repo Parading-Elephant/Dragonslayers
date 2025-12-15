@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://bdbv25sxj6yti"]
+
+[ext_resource type="PackedScene" uid="uid://cvy8i61djeirl" path="res://floating_text.tscn" id="1_c6ns7"]
+
+[node name="FloatingText" instance=ExtResource("1_c6ns7")]
+
+[node name="Label" parent="." index="0"]
+theme_override_colors/font_color = Color(0.443137, 0, 0.690196, 1)

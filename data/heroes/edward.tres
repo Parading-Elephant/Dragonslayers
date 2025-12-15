@@ -1,0 +1,71 @@
+[gd_resource type="Resource" script_class="HeroData" load_steps=13 format=3 uid="uid://cyx55yi4fkt4d"]
+
+[ext_resource type="Resource" uid="uid://c3w7xo8hl4l3n" path="res://data/skills/attack.tres" id="1_6vj3g"]
+[ext_resource type="Resource" uid="uid://bbtendoq8576a" path="res://data/items/equipment/austringers_glove.tres" id="1_mhqgd"]
+[ext_resource type="Resource" uid="uid://bhknkombpvwee" path="res://data/items/equipment/empty.tres" id="1_oimqa"]
+[ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="2_a6nfw"]
+[ext_resource type="Script" uid="uid://dkjeje4pblgiq" path="res://data/resource_bases/hero_data.gd" id="2_vxfyi"]
+[ext_resource type="Resource" uid="uid://d4lltodlcwsy8" path="res://data/items/equipment/leather_jerkin.tres" id="3_xetae"]
+[ext_resource type="Resource" uid="uid://bkm6ei1p8l64l" path="res://data/skills/lure.tres" id="4_25c8b"]
+[ext_resource type="Resource" uid="uid://bebaqbin8jtv0" path="res://data/items/equipment/tweed_hat.tres" id="4_44vm4"]
+[ext_resource type="Texture2D" uid="uid://x3rllfypk4b8" path="res://img/portraits/edward.png" id="4_cutlc"]
+[ext_resource type="Resource" uid="uid://crlkdrrq72722" path="res://data/skills/slip.tres" id="4_wsy8e"]
+[ext_resource type="Resource" uid="uid://00yahj7kueqj" path="res://data/skills/sic_neck.tres" id="6_gxc65"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="9_ayrka"]
+
+[resource]
+script = ExtResource("2_vxfyi")
+c_name = "Edward"
+id = "edward"
+level = 12
+initial_level = 12
+exp_requirements = Array[int]([0, 41, 100, 171, 248, 332, 421, 514, 612, 713, 818, 925, 1036, 1150, 1266, 1385, 1507, 1630, 1756, 1884, 2014, 2146, 2279, 2415, 2553, 2692, 2833, 2975, 3119, 3265, 3412, 3560, 3710, 3862, 4015, 4169, 4324, 4481, 4639, 4799, 4959, 5121, 5284, 5448, 5613, 5780, 5947, 6116, 6286, 6457, 6628, 6801, 6975, 7150, 7326, 7503, 7681, 7859, 8039, 8220, 8401, 8584, 8767, 8952, 9137, 9323, 9510, 9697, 9886, 10075, 10266, 10457, 10649, 10841, 11035, 11229, 11424, 11620, 11816, 12014, 12212, 12411, 12610, 12811, 13012, 13213, 13416, 13619, 13823, 14027, 14233, 14439, 14645, 14852, 15060, 15269, 15478, 15688, 15899, 16110])
+xp = 0
+skill_learn_list = {}
+portrait = ExtResource("4_cutlc")
+share = 0.25
+loot_quotes = Array[String](["—Get over here, Cyrus! Stop nibbling on the corpse!", "Do NOT poop on the gold, Cyrus. I'm watching you.", "Could you grab my share for me while I get Cyrus down from his tree?"])
+leave_quote = "I needed to check on the mews anyway."
+basic_attack = ExtResource("1_6vj3g")
+skills = Array[ExtResource("9_ayrka")]([ExtResource("4_wsy8e"), ExtResource("4_25c8b"), ExtResource("6_gxc65")])
+weapon_proficiencies = Array[bool]([false, false, false, false, false, false, false, false])
+armor_proficiencies = Array[bool]([false, true, true, false])
+weapon_proficiencies_as_string = ""
+armor_proficiency_as_string = ""
+has_monster_abilities = false
+gender = 1
+high_damage_variance = false
+hikes_share_after_2_battles = false
+blocks_unicorn = false
+equipped_items = Array[ExtResource("2_a6nfw")]([ExtResource("1_mhqgd"), ExtResource("3_xetae"), ExtResource("4_44vm4"), ExtResource("1_oimqa")])
+locked_equipment_slots = Array[bool]([true, false, false, false])
+max_hp_i = 85.0
+max_mp_i = 15.0
+patk_i = 30.0
+pdef_i = 20.0
+matk_i = 14.0
+mdef_i = 23.0
+aatk_i = 0.0
+adef_i = 0.0
+eva_i = 0.0
+spd_i = 28.0
+max_hp_g = 4.1
+max_mp_g = 1.5
+patk_g = 1.5
+pdef_g = 0.75
+matk_g = 0.7
+mdef_g = 1.15
+aatk_g = 0.0
+adef_g = 0.0
+eva_g = 0.0
+spd_g = 0.0
+max_hp_m = 0.0
+max_mp_m = 0.0
+patk_m = 0.0
+pdef_m = 0.0
+matk_m = 0.0
+mdef_m = 0.0
+aatk_m = 0.0
+adef_m = 0.0
+eva_m = 0.0
+spd_m = 0.0

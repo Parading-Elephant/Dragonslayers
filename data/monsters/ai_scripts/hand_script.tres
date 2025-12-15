@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="AIScript" load_steps=8 format=3 uid="uid://cprodq8ps2jn4"]
+
+[ext_resource type="Script" uid="uid://c7pn0ftabih21" path="res://data/resource_bases/ai_script.gd" id="1_oi114"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_gbj38"]
+[ext_resource type="Resource" uid="uid://oo6x8mrm1sap" path="res://data/skills/clasp.tres" id="2_yon8v"]
+[ext_resource type="Resource" uid="uid://f3rtsv8s4g63" path="res://data/skills/flip.tres" id="3_egnof"]
+[ext_resource type="Resource" uid="uid://cj3qxnberciwl" path="res://data/skills/punch.tres" id="4_dpmwi"]
+[ext_resource type="Resource" uid="uid://bamh5motmimdl" path="res://data/skills/squeeze.tres" id="5_0grll"]
+[ext_resource type="Script" uid="uid://busvd8u01g3dx" path="res://data/resource_bases/ai_step.gd" id="7_tuu5w"]
+
+[resource]
+script = ExtResource("1_oi114")
+action_count = 1
+skills = Array[ExtResource("2_gbj38")]([ExtResource("2_yon8v"), ExtResource("3_egnof"), ExtResource("4_dpmwi"), ExtResource("5_0grll")])
+skills_alt = Array[ExtResource("2_gbj38")]([])
+skills_2D = Array[ExtResource("7_tuu5w")]([])
+skills_2D_alt = Array[ExtResource("7_tuu5w")]([])
+random_reroll_rate = 1.0
+post_loop_index = 0
+func_name = "random"
+func2_name = "random"
+extra_action_at_round_end = false
+round_end_func_name = "z_hand"
+death_action_func = ""
+targeting_algorithm = "none"

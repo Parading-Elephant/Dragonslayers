@@ -1,0 +1,245 @@
+[gd_scene load_steps=5 format=3 uid="uid://c7w2nc0sgmqii"]
+
+[ext_resource type="Script" uid="uid://bypcxs20srjqr" path="res://status_window.gd" id="1_daeqe"]
+[ext_resource type="Script" uid="uid://b2bg3gwrbw4i3" path="res://item_list_custom.gd" id="2_gajno"]
+[ext_resource type="PackedScene" uid="uid://dhk7pjljcccs4" path="res://status_panel.tscn" id="2_p8j0m"]
+[ext_resource type="Script" uid="uid://cyvklyshlq7ui" path="res://skill_display_window.gd" id="3_3p1jh"]
+
+[node name="StatusWindow" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_daeqe")
+window_to_open = 1
+
+[node name="StatusPanels" type="Control" parent="."]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="StatusPanel0" parent="StatusPanels" instance=ExtResource("2_p8j0m")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.298
+anchor_top = 0.037
+anchor_right = 0.298
+anchor_bottom = 0.037
+offset_left = 236.08
+offset_top = 22.52
+offset_right = 796.08
+offset_bottom = 614.52
+
+[node name="StatusPanel1" parent="StatusPanels" instance=ExtResource("2_p8j0m")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.298
+anchor_top = 0.037
+anchor_right = 0.298
+anchor_bottom = 0.037
+offset_left = 236.08
+offset_top = 22.52
+offset_right = 796.08
+offset_bottom = 614.52
+
+[node name="StatusPanel2" parent="StatusPanels" instance=ExtResource("2_p8j0m")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.298
+anchor_top = 0.037
+anchor_right = 0.298
+anchor_bottom = 0.037
+offset_left = 236.08
+offset_top = 22.52
+offset_right = 796.08
+offset_bottom = 614.52
+
+[node name="StatusPanel3" parent="StatusPanels" instance=ExtResource("2_p8j0m")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.298
+anchor_top = 0.037
+anchor_right = 0.298
+anchor_bottom = 0.037
+offset_left = 236.08
+offset_top = 22.52
+offset_right = 796.08
+offset_bottom = 614.52
+
+[node name="HeroList" type="ItemList" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 24.0
+offset_top = 23.0
+offset_right = 224.0
+offset_bottom = 142.0
+script = ExtResource("2_gajno")
+
+[node name="SkillDisplayWindow" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("3_3p1jh")
+
+[node name="SkillMenu" type="ItemList" parent="SkillDisplayWindow"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 216.0
+offset_bottom = 616.0
+script = ExtResource("2_gajno")
+
+[node name="SkillCosts" type="VBoxContainer" parent="SkillDisplayWindow/SkillMenu"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 155.0
+offset_top = 4.0
+offset_right = 186.0
+offset_bottom = 592.0
+theme_override_constants/separation = 1
+
+[node name="Label" type="Label" parent="SkillDisplayWindow/SkillMenu/SkillCosts"]
+layout_mode = 2
+text = "10"
+horizontal_alignment = 2
+
+[node name="Label2" type="Label" parent="SkillDisplayWindow/SkillMenu/SkillCosts"]
+layout_mode = 2
+text = "10"
+horizontal_alignment = 2
+
+[node name="Label3" type="Label" parent="SkillDisplayWindow/SkillMenu/SkillCosts"]
+layout_mode = 2
+text = "10"
+horizontal_alignment = 2
+
+[node name="Label4" type="Label" parent="SkillDisplayWindow/SkillMenu/SkillCosts"]
+layout_mode = 2
+text = "10"
+horizontal_alignment = 2
+
+[node name="Label5" type="Label" parent="SkillDisplayWindow/SkillMenu/SkillCosts"]
+layout_mode = 2
+text = "10"
+horizontal_alignment = 2
+
+[node name="Label6" type="Label" parent="SkillDisplayWindow/SkillMenu/SkillCosts"]
+layout_mode = 2
+text = "10"
+horizontal_alignment = 2
+
+[node name="Label7" type="Label" parent="SkillDisplayWindow/SkillMenu/SkillCosts"]
+layout_mode = 2
+text = "10"
+horizontal_alignment = 2
+
+[node name="Label8" type="Label" parent="SkillDisplayWindow/SkillMenu/SkillCosts"]
+layout_mode = 2
+text = "10"
+horizontal_alignment = 2
+
+[node name="Label9" type="Label" parent="SkillDisplayWindow/SkillMenu/SkillCosts"]
+layout_mode = 2
+text = "10"
+horizontal_alignment = 2
+
+[node name="Label10" type="Label" parent="SkillDisplayWindow/SkillMenu/SkillCosts"]
+layout_mode = 2
+text = "10"
+horizontal_alignment = 2
+
+[node name="Label11" type="Label" parent="SkillDisplayWindow/SkillMenu/SkillCosts"]
+layout_mode = 2
+text = "10"
+horizontal_alignment = 2
+
+[node name="Label12" type="Label" parent="SkillDisplayWindow/SkillMenu/SkillCosts"]
+layout_mode = 2
+text = "10"
+horizontal_alignment = 2
+
+[node name="Label13" type="Label" parent="SkillDisplayWindow/SkillMenu/SkillCosts"]
+layout_mode = 2
+text = "10"
+horizontal_alignment = 2
+
+[node name="Label14" type="Label" parent="SkillDisplayWindow/SkillMenu/SkillCosts"]
+layout_mode = 2
+text = "10"
+horizontal_alignment = 2
+
+[node name="Label15" type="Label" parent="SkillDisplayWindow/SkillMenu/SkillCosts"]
+layout_mode = 2
+text = "10"
+horizontal_alignment = 2
+
+[node name="Label16" type="Label" parent="SkillDisplayWindow/SkillMenu/SkillCosts"]
+layout_mode = 2
+text = "10"
+horizontal_alignment = 2
+
+[node name="Label17" type="Label" parent="SkillDisplayWindow/SkillMenu/SkillCosts"]
+layout_mode = 2
+text = "10"
+horizontal_alignment = 2
+
+[node name="Label18" type="Label" parent="SkillDisplayWindow/SkillMenu/SkillCosts"]
+layout_mode = 2
+text = "10"
+horizontal_alignment = 2
+
+[node name="Label19" type="Label" parent="SkillDisplayWindow/SkillMenu/SkillCosts"]
+layout_mode = 2
+text = "10"
+horizontal_alignment = 2
+
+[node name="Label20" type="Label" parent="SkillDisplayWindow/SkillMenu/SkillCosts"]
+layout_mode = 2
+text = "10"
+horizontal_alignment = 2
+
+[node name="Label21" type="Label" parent="SkillDisplayWindow/SkillMenu/SkillCosts"]
+layout_mode = 2
+text = "10"
+horizontal_alignment = 2
+
+[node name="SkillDescriptionPanel" type="Panel" parent="SkillDisplayWindow"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 576.0
+offset_top = 256.0
+offset_right = 808.0
+offset_bottom = 616.0
+
+[node name="MarginContainer" type="MarginContainer" parent="SkillDisplayWindow/SkillDescriptionPanel"]
+layout_mode = 0
+offset_right = 232.0
+offset_bottom = 360.0
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 3
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 3
+
+[node name="SkillDescriptionLabel" type="Label" parent="SkillDisplayWindow/SkillDescriptionPanel/MarginContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 1
+autowrap_mode = 3
+
+[connection signal="gui_input" from="HeroList" to="." method="_on_hero_list_gui_input"]
+[connection signal="item_activated" from="HeroList" to="." method="_on_hero_list_item_activated"]
+[connection signal="item_selected" from="HeroList" to="." method="_on_hero_list_item_selected"]
+[connection signal="visibility_changed" from="HeroList" to="HeroList" method="_on_visibility_changed"]
+[connection signal="closed" from="SkillDisplayWindow" to="." method="_on_submenu_closed"]
+[connection signal="gui_input" from="SkillDisplayWindow/SkillMenu" to="SkillDisplayWindow" method="_on_skill_menu_gui_input"]
+[connection signal="item_selected" from="SkillDisplayWindow/SkillMenu" to="SkillDisplayWindow" method="_on_skill_menu_item_selected"]

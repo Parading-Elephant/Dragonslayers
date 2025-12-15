@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="LairData" load_steps=16 format=3 uid="uid://dt36wukc1djie"]
+
+[ext_resource type="Resource" uid="uid://cj5lm4g6ujxh7" path="res://data/formations/test_formation_ogre.tres" id="1_4nwkk"]
+[ext_resource type="Script" uid="uid://cupllfpeo2yg4" path="res://data/resource_bases/lair_data.gd" id="1_2526j"]
+[ext_resource type="Texture2D" uid="uid://1eb1xgau36pu" path="res://img/backgrounds/battle.png" id="1_jl8vm"]
+[ext_resource type="Resource" uid="uid://0xy4vyqp28kq" path="res://data/items/equipment/ogre_gauntlet.tres" id="2_4mqvw"]
+[ext_resource type="Resource" uid="uid://kkum4k6wi85s" path="res://data/events/_cauldron_pass_prebattle.tres" id="2_xdvr7"]
+[ext_resource type="Resource" uid="uid://br4xf3fjbqsvv" path="res://data/items/equipment/tree_trunk.tres" id="3_mmb1r"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="4_tfddg"]
+[ext_resource type="Resource" uid="uid://b6yemqfqpn1u1" path="res://data/lairs/newmade_nest.tres" id="5_gu2a3"]
+[ext_resource type="Resource" uid="uid://mqvq3mvwgrgi" path="res://data/skills/wild_swing.tres" id="6_57kno"]
+[ext_resource type="Resource" uid="uid://lcnamuu78t46" path="res://data/towns/test_town_2.tres" id="6_r6n6t"]
+[ext_resource type="Script" uid="uid://c24s4mekeqrmo" path="res://data/resource_bases/location_data.gd" id="7_lnos1"]
+[ext_resource type="Resource" uid="uid://b3khdmldy6opl" path="res://data/lairs/lions_den.tres" id="7_r158h"]
+[ext_resource type="Resource" uid="uid://c5ifp4uok886v" path="res://data/lairs/pleistocene_vestige.tres" id="8_xv1fb"]
+[ext_resource type="Resource" uid="uid://bh164kajactpi" path="res://data/lairs/giants_garden.tres" id="9_a8vax"]
+[ext_resource type="Resource" uid="uid://caf4vgl54jyst" path="res://data/lairs/bridge.tres" id="10_7hfev"]
+
+[resource]
+script = ExtResource("1_2526j")
+is_cleared = false
+background = ExtResource("1_jl8vm")
+formation = ExtResource("1_4nwkk")
+entry_event = ExtResource("2_xdvr7")
+gold = 1000
+fame = 40
+xp = 400
+items = Array[ExtResource("4_tfddg")]([ExtResource("2_4mqvw"), ExtResource("3_mmb1r")])
+has_skill = true
+skill_absorbed = ExtResource("6_57kno")
+absorb_penalty_stat = 2
+absorb_penalty_value = 1
+locations_unlocked = Array[ExtResource("7_lnos1")]([ExtResource("5_gu2a3"), ExtResource("6_r6n6t"), ExtResource("7_r158h"), ExtResource("8_xv1fb"), ExtResource("9_a8vax"), ExtResource("10_7hfev")])
+c_name = "Cauldron Pass"
+id = "test_lair_ogre"
+initially_known = true
+coordinates = Vector2i(0, 0)

@@ -1,0 +1,19 @@
+-- JOE
+
+joe: So I've been thinking...
+joe: I've been doing an awful lot of the work, haven't I? Surely more than 10%. I could use a raise.
+joe: To 40%, say.
+  + Yes
+      -> yes <-
+  + No
+      joe: Sorry, I didn't quite catch that. You said "yes", right?
+      + Yes
+        -> yes <-
+      + No
+        -> no <-
+
+== yes
+joe: Great!
+
+== no
+joe: L + ratio + Lv. 1 + 0% + Armor\: Light + dead on the first turn + Devour

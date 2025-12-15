@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PatronData" load_steps=3 format=3 uid="uid://cqko7xohfnsht"]
+
+[ext_resource type="Script" uid="uid://ceu1re5ietaw4" path="res://data/resource_bases/facilities/patron_data.gd" id="1_sp2ql"]
+[ext_resource type="Texture2D" uid="uid://dyncnihn3xv80" path="res://img/portraits/bronte.png" id="2_45k3t"]
+
+[resource]
+script = ExtResource("1_sp2ql")
+c_name = "Bronte"
+id = "bronte"
+initial_location_id = "royal_city_tavern"
+prejoin_quote = "Worry not! A princess I may be, but not a stranger to battle!"
+join_quote = "Adventure awaits!"
+pre_recruit_name = ""
+min_fame = 700
+has_attribute = true
+attribute = "Zeusblood"
+small_portrait = ExtResource("2_45k3t")

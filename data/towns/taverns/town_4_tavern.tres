@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="TavernData" load_steps=6 format=3 uid="uid://cm2ywerrgel6c"]
+
+[ext_resource type="Script" uid="uid://c5qsoeiqce1gs" path="res://data/resource_bases/facilities/tavern_data.gd" id="1_7ieaf"]
+[ext_resource type="Script" uid="uid://b4pb7sg5nne1f" path="res://data/resource_bases/facilities/rumor_data.gd" id="1_8vw71"]
+[ext_resource type="Script" uid="uid://ceu1re5ietaw4" path="res://data/resource_bases/facilities/patron_data.gd" id="2_0f46g"]
+
+[sub_resource type="Resource" id="Resource_3nq5r"]
+script = ExtResource("1_8vw71")
+c_name = ""
+type = 0
+cost = 0
+purchased = false
+teaser = "CAR_TEASER"
+info = "The Steel Nightmare is a real speed demon. It hates to be outsped."
+
+[sub_resource type="Resource" id="Resource_ov3i3"]
+script = ExtResource("1_8vw71")
+c_name = "Pan"
+type = 0
+cost = 0
+purchased = false
+teaser = ""
+info = "Pan's pipes are absolutely irresistable! There's nothing you can do to prevent them from affecting you; don't even bother trying."
+
+[resource]
+script = ExtResource("1_7ieaf")
+patrons = Array[ExtResource("2_0f46g")]([])
+lair_rumors = Array[ExtResource("1_8vw71")]([SubResource("Resource_3nq5r"), SubResource("Resource_ov3i3")])
+monster_rumors = Array[ExtResource("1_8vw71")]([])
+treasure_rumors = Array[ExtResource("1_8vw71")]([])
+c_name = "Tavern"
+id = "town_4_tavern"

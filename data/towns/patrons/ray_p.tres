@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PatronData" load_steps=3 format=3 uid="uid://bv4mk1o2h6io8"]
+
+[ext_resource type="Script" uid="uid://ceu1re5ietaw4" path="res://data/resource_bases/facilities/patron_data.gd" id="1_y4cda"]
+[ext_resource type="Texture2D" uid="uid://co7u7ij8k5ku5" path="res://img/portraits/ray.png" id="2_7mkd2"]
+
+[resource]
+script = ExtResource("1_y4cda")
+c_name = "Ray"
+id = "ray"
+initial_location_id = "town_4_tavern"
+prejoin_quote = "Can you feel the light?	"
+join_quote = "Glad to be with you."
+pre_recruit_name = ""
+min_fame = 200
+has_attribute = false
+attribute = ""
+small_portrait = ExtResource("2_7mkd2")

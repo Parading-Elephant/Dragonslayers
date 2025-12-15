@@ -1,0 +1,62 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=9 format=3 uid="uid://bn5bb7lw0utdo"]
+
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_omh32"]
+[ext_resource type="Resource" uid="uid://bxcqdqlmjg0rk" path="res://data/monsters/ai_scripts/satyr_script.tres" id="1_w5ho7"]
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="2_g2ch5"]
+[ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="3_hppuu"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="4_hgu1r"]
+[ext_resource type="Texture2D" uid="uid://cmsi8awjo5lvb" path="res://img/Enemies/satyr.png" id="5_d4aiu"]
+
+[sub_resource type="Resource" id="Resource_3y51y"]
+script = ExtResource("2_g2ch5")
+none = 1.0
+bleed = 1.0
+poison = 1.0
+stun = 1.0
+sleep = 2.0
+paralysis = 1.0
+blind = 1.0
+fear = 1.0
+rage = 2.0
+death = 2.0
+wound = 1.0
+curse = 1.0
+petrify = 1.0
+
+[sub_resource type="Resource" id="Resource_otvoy"]
+script = ExtResource("3_hppuu")
+none = 1.0
+force = 1.0
+fire = 2.0
+ice = 1.0
+lightning = 1.0
+dark = 2.0
+holy = 1.0
+
+[resource]
+script = ExtResource("1_omh32")
+c_name = "Satyr"
+id = ""
+ai_script = ExtResource("1_w5ho7")
+innate_states = Array[ExtResource("4_hgu1r")]([])
+phylum = 1
+element_resistances = SubResource("Resource_otvoy")
+ailment_resistances = SubResource("Resource_3y51y")
+level = 20
+max_hp = 600
+max_mp = 0
+patk = 45
+pdef = 40
+matk = 40
+mdef = 40
+aatk = 40
+adef = 40
+eva = 0
+spd = 55
+xp = 0
+gold = 0
+number_of_drops = 0
+item_drops = Array[String]([])
+drop_rates = Array[int]([])
+sprite = ExtResource("5_d4aiu")
+exclude_from_spreadsheet_view = false

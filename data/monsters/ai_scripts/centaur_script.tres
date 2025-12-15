@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="AIScript" load_steps=6 format=3 uid="uid://cqwpfjf5rkdd2"]
+
+[ext_resource type="Script" uid="uid://c7pn0ftabih21" path="res://data/resource_bases/ai_script.gd" id="1_j0fqv"]
+[ext_resource type="Resource" uid="uid://bg84dmaeuyn68" path="res://data/skills/rain_of_arrows.tres" id="2_k30kp"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_wfgky"]
+[ext_resource type="Resource" uid="uid://ni0dy4kqyc5g" path="res://data/skills/barbed_arrow.tres" id="3_0yxcy"]
+[ext_resource type="Script" uid="uid://busvd8u01g3dx" path="res://data/resource_bases/ai_step.gd" id="5_e5ylx"]
+
+[resource]
+script = ExtResource("1_j0fqv")
+action_count = 1
+skills = Array[ExtResource("2_wfgky")]([ExtResource("2_k30kp"), ExtResource("3_0yxcy")])
+skills_alt = Array[ExtResource("2_wfgky")]([])
+skills_2D = Array[ExtResource("5_e5ylx")]([])
+skills_2D_alt = Array[ExtResource("5_e5ylx")]([])
+random_reroll_rate = 1.0
+post_loop_index = 0
+func_name = "z_centaur"
+func2_name = "random"
+extra_action_at_round_end = false
+round_end_func_name = ""
+death_action_func = "z_centaur_death"
+targeting_algorithm = "none"

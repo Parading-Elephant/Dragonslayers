@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="TavernData" load_steps=5 format=3 uid="uid://b77l8v0old3hg"]
+
+[ext_resource type="Resource" uid="uid://cvw5nppirc8cd" path="res://data/towns/patrons/pierre_p.tres" id="1_0sfmj"]
+[ext_resource type="Script" uid="uid://c5qsoeiqce1gs" path="res://data/resource_bases/facilities/tavern_data.gd" id="1_1no0y"]
+[ext_resource type="Script" uid="uid://b4pb7sg5nne1f" path="res://data/resource_bases/facilities/rumor_data.gd" id="1_4iqk5"]
+[ext_resource type="Script" uid="uid://ceu1re5ietaw4" path="res://data/resource_bases/facilities/patron_data.gd" id="2_2vedh"]
+
+[resource]
+script = ExtResource("1_1no0y")
+patrons = Array[ExtResource("2_2vedh")]([ExtResource("1_0sfmj")])
+lair_rumors = Array[ExtResource("1_4iqk5")]([])
+monster_rumors = Array[ExtResource("1_4iqk5")]([])
+treasure_rumors = Array[ExtResource("1_4iqk5")]([])
+c_name = "Watering Hole"
+id = "oasis_tavern"

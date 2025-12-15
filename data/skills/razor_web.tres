@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://cuxcxkiyg1vc2"]
+
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_1ad1f"]
+[ext_resource type="Resource" uid="uid://ci0uufeuxvm63" path="res://data/effects/wide_web0.tres" id="1_n86hc"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_sx2pb"]
+[ext_resource type="Resource" uid="uid://be44g2qaqbte6" path="res://data/effects/razor_web1.tres" id="2_y2bxl"]
+[ext_resource type="Texture2D" uid="uid://b8dldswfkl8ql" path="res://img/icons/items/empty.png" id="4_jovr1"]
+
+[resource]
+script = ExtResource("1_sx2pb")
+c_name = "Razor Web"
+id = "razor_web"
+description = "(All Enemies) Slow + Bleed
+[HIT: 100%/80%]"
+is_basic_attack = false
+icon = ExtResource("4_jovr1")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 30
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 1
+effects = Array[ExtResource("1_1ad1f")]([ExtResource("1_n86hc"), ExtResource("2_y2bxl")])
+can_target_dead = false
+skips_effects_on_miss = false
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 0
+damage_type = 0
+notes = ""
+music_override = ""

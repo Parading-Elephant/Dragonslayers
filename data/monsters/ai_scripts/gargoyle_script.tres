@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="AIScript" load_steps=9 format=3 uid="uid://dfji2fcxftequ"]
+
+[ext_resource type="Script" uid="uid://c7pn0ftabih21" path="res://data/resource_bases/ai_script.gd" id="1_bwpp3"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_0j4q1"]
+[ext_resource type="Resource" uid="uid://bj0n4mehkjcxt" path="res://data/skills/glare.tres" id="2_5yojj"]
+[ext_resource type="Resource" uid="uid://di7a1xrv1onw4" path="res://data/skills/swoop.tres" id="3_qurjm"]
+[ext_resource type="Resource" uid="uid://cj1hm4m7lqrjx" path="res://data/skills/vamp.tres" id="4_qcpk1"]
+[ext_resource type="Resource" uid="uid://dc627n6yxvvgq" path="res://data/skills/shadowrack.tres" id="5_lhi0s"]
+[ext_resource type="Resource" uid="uid://bwesyv38oaiki" path="res://data/skills/frostall.tres" id="6_omnsn"]
+[ext_resource type="Resource" uid="uid://ovfgqouwxuu0" path="res://data/skills/stonetouch.tres" id="7_bhy2j"]
+
+[resource]
+script = ExtResource("1_bwpp3")
+action_count = null
+skills = Array[ExtResource("2_0j4q1")]([ExtResource("2_5yojj"), ExtResource("3_qurjm"), ExtResource("4_qcpk1"), ExtResource("5_lhi0s"), ExtResource("6_omnsn")])
+skills_alt = Array[ExtResource("2_0j4q1")]([ExtResource("7_bhy2j"), ExtResource("3_qurjm"), ExtResource("4_qcpk1"), ExtResource("5_lhi0s"), ExtResource("6_omnsn")])
+skills_2D = null
+skills_2D_alt = null
+random_reroll_rate = null
+post_loop_index = null
+func_name = null
+func2_name = null
+extra_action_at_round_end = null
+round_end_func_name = null
+death_action_func = null
+targeting_algorithm = null

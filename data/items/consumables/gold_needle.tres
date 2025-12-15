@@ -1,0 +1,65 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=9 format=3 uid="uid://cygle2uhbjgn"]
+
+[ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="1_el1k7"]
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_u6smn"]
+[ext_resource type="Script" uid="uid://b1g0w1c12c6m" path="res://data/resource_bases/skill_effects/state_removal_effect.gd" id="1_wjfp6"]
+[ext_resource type="Texture2D" uid="uid://b8rn1ou13dwr5" path="res://img/icons/skills/heal.png" id="2_bedlm"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="2_w0e0i"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="3_5lvvf"]
+
+[sub_resource type="Resource" id="Resource_i4s2g"]
+script = ExtResource("1_wjfp6")
+removes_specific_id = ""
+removes_buffs = false
+removes_debuffs = false
+removes_ailments = true
+ailment_types_to_remove = Array[bool]([false, false, false, false, false, false, false, false, false, false, false, false, true, false, false, false, false])
+can_miss = false
+accuracy = 100
+c_name = ""
+notes = ""
+has_animation = true
+animation = ""
+targeting_type = 0
+can_target_dead = false
+cant_target_id = Array[String]([])
+required_target_state = ""
+
+[sub_resource type="Resource" id="Resource_smcv2"]
+script = ExtResource("3_5lvvf")
+c_name = "Gold Needle"
+id = ""
+description = "[INTERNAL] One ally: cure Petrification"
+is_basic_attack = false
+icon = ExtResource("2_bedlm")
+ignores_cant_act = false
+cost_type = 2
+cost_value = 0
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 3
+effects = Array[ExtResource("1_u6smn")]([SubResource("Resource_i4s2g")])
+can_target_dead = false
+skips_effects_on_miss = false
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 0
+damage_type = 0
+notes = ""
+music_override = ""
+
+[resource]
+script = ExtResource("2_w0e0i")
+c_name = "Gold Needle"
+id = ""
+description = "Use: Cure Petrification
+
+TODO: Description"
+usable_in_battle = true
+usable_in_dungeon = false
+consumed_on_use = true
+is_material = false
+battle_skill = SubResource("Resource_smcv2")
+value = 250
+icon = ExtResource("1_el1k7")

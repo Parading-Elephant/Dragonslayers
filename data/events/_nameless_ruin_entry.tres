@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="EventData" load_steps=2 format=3 uid="uid://c5p2ao1qk35i8"]
+
+[ext_resource type="Script" uid="uid://7p31sugxyrxy" path="res://data/resource_bases/event_data.gd" id="1_fqhcr"]
+
+[resource]
+script = ExtResource("1_fqhcr")
+c_name = "_nameless_ruin_entry"
+id = ""
+next_screen = 3
+priority = 0
+type = 1
+weight = 1.0
+general_pool = false
+tags = Array[String]([])
+repeatable = false
+minimum_player_level = 1
+minimum_fame = 0
+minimum_gold = 0
+skippable = false
+bgm_id = "event_eerie"
+function_name = "zz_nameless_ruin_entry"
+encounter_at_end = false

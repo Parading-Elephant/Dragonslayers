@@ -1,0 +1,108 @@
+[gd_resource type="Resource" script_class="HeroData" load_steps=21 format=3 uid="uid://cgydxrsijjgw3"]
+
+[ext_resource type="Resource" uid="uid://bhknkombpvwee" path="res://data/items/equipment/empty.tres" id="1_5r2iu"]
+[ext_resource type="Resource" uid="uid://c3w7xo8hl4l3n" path="res://data/skills/attack.tres" id="1_ggpxy"]
+[ext_resource type="Resource" uid="uid://4pge83f0teio" path="res://data/items/equipment/harpe.tres" id="2_cif74"]
+[ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="2_lw1g8"]
+[ext_resource type="Script" uid="uid://dkjeje4pblgiq" path="res://data/resource_bases/hero_data.gd" id="2_v4yl5"]
+[ext_resource type="Resource" uid="uid://c80ykl72i1me5" path="res://data/items/equipment/ward_dress.tres" id="3_1d2br"]
+[ext_resource type="Resource" uid="uid://byvgn3nadxfsm" path="res://data/items/equipment/gale_cape.tres" id="4_7wqw7"]
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="5_2qc8m"]
+[ext_resource type="Texture2D" uid="uid://dyncnihn3xv80" path="res://img/portraits/bronte.png" id="5_3ifdg"]
+[ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="6_hs5ys"]
+[ext_resource type="Resource" uid="uid://4thm5x1i4ewf" path="res://data/skills/turbo_thrust.tres" id="6_jetsr"]
+[ext_resource type="Resource" uid="uid://ch8k25ci7rjmr" path="res://data/skills/living_lightning.tres" id="6_stpdf"]
+[ext_resource type="Resource" uid="uid://jj5footie4yl" path="res://data/skills/flashing_blade.tres" id="7_bqv8l"]
+[ext_resource type="Resource" uid="uid://umkf2k7skegc" path="res://data/skills/thunder_drop.tres" id="7_tbhva"]
+[ext_resource type="Resource" uid="uid://co3epav5wb7ju" path="res://data/skills/iron_circuit.tres" id="8_6cil1"]
+[ext_resource type="Resource" uid="uid://bw1tggfi07m4t" path="res://data/skills/invoke_zeus.tres" id="9_rj3pi"]
+[ext_resource type="Resource" uid="uid://dpx1ns5dyvdqe" path="res://data/skills/instant_knighthood.tres" id="10_6if1p"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="13_qou3s"]
+
+[sub_resource type="Resource" id="Resource_5k3hs"]
+script = ExtResource("5_2qc8m")
+none = 1.0
+bleed = 1.0
+poison = 1.0
+stun = 1.0
+sleep = 1.0
+paralysis = 1.0
+blind = 1.0
+fear = 1.0
+rage = 1.0
+death = 1.0
+wound = 1.0
+curse = 1.0
+petrify = 1.0
+
+[sub_resource type="Resource" id="Resource_4pbti"]
+script = ExtResource("6_hs5ys")
+none = 1.0
+force = 1.0
+fire = 1.0
+ice = 1.0
+lightning = 0.5
+dark = 1.0
+holy = 1.0
+
+[resource]
+script = ExtResource("2_v4yl5")
+c_name = "Bronte"
+id = "bronte"
+level = 20
+initial_level = 20
+exp_requirements = Array[int]([0, 41, 100, 171, 248, 332, 421, 514, 612, 713, 818, 925, 1036, 1150, 1266, 1385, 1507, 1630, 1756, 1884, 2014, 2146, 2279, 2415, 2553, 2692, 2833, 2975, 3119, 3265, 3412, 3560, 3710, 3862, 4015, 4169, 4324, 4481, 4639, 4799, 4959, 5121, 5284, 5448, 5613, 5780, 5947, 6116, 6286, 6457, 6628, 6801, 6975, 7150, 7326, 7503, 7681, 7859, 8039, 8220, 8401, 8584, 8767, 8952, 9137, 9323, 9510, 9697, 9886, 10075, 10266, 10457, 10649, 10841, 11035, 11229, 11424, 11620, 11816, 12014, 12212, 12411, 12610, 12811, 13012, 13213, 13416, 13619, 13823, 14027, 14233, 14439, 14645, 14852, 15060, 15269, 15478, 15688, 15899, 16110])
+xp = 0
+skill_learn_list = {
+23: ExtResource("6_stpdf"),
+27: ExtResource("7_tbhva")
+}
+portrait = ExtResource("5_3ifdg")
+share = 0.35
+loot_quotes = Array[String](["A fine addition to my treasury!", "Magnificent!", "Another falls before our blades!"])
+leave_quote = "Very well."
+basic_attack = ExtResource("1_ggpxy")
+skills = Array[ExtResource("13_qou3s")]([ExtResource("6_jetsr"), ExtResource("7_bqv8l"), ExtResource("8_6cil1"), ExtResource("9_rj3pi"), ExtResource("10_6if1p")])
+weapon_proficiencies = Array[bool]([false, false, true, false, false, true, false, false])
+armor_proficiencies = Array[bool]([false, true, false, false])
+weapon_proficiencies_as_string = "Swords, Lances"
+armor_proficiency_as_string = "Light"
+has_monster_abilities = false
+gender = 2
+high_damage_variance = false
+hikes_share_after_2_battles = false
+blocks_unicorn = true
+equipped_items = Array[ExtResource("2_lw1g8")]([ExtResource("2_cif74"), ExtResource("3_1d2br"), ExtResource("4_7wqw7"), ExtResource("1_5r2iu")])
+locked_equipment_slots = Array[bool]([false, false, false, false])
+max_hp_i = 90.0
+max_mp_i = 24.0
+patk_i = 27.0
+pdef_i = 21.0
+matk_i = 25.0
+mdef_i = 24.0
+aatk_i = 0.0
+adef_i = 0.0
+eva_i = 5.0
+spd_i = 30.0
+max_hp_g = 4.5
+max_mp_g = 2.4
+patk_g = 1.35
+pdef_g = 1.05
+matk_g = 1.25
+mdef_g = 1.2
+aatk_g = 0.0
+adef_g = 0.0
+eva_g = 0.0
+spd_g = 1.5
+max_hp_m = 0.0
+max_mp_m = 0.0
+patk_m = 0.0
+pdef_m = 0.0
+matk_m = 0.0
+mdef_m = 0.0
+aatk_m = 0.0
+adef_m = 0.0
+eva_m = 0.0
+spd_m = 0.0
+innate_element_resistances = SubResource("Resource_4pbti")
+innate_ailment_resistances = SubResource("Resource_5k3hs")

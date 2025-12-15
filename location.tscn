@@ -1,0 +1,42 @@
+[gd_scene load_steps=6 format=3 uid="uid://b7pc4hb7w4e6p"]
+
+[ext_resource type="Texture2D" uid="uid://cmclbip8er2ci" path="res://img/map_icons/cave.png" id="1_7jxgc"]
+[ext_resource type="Texture2D" uid="uid://babdkrw41a0he" path="res://img/map_icons/cave_highlit.png" id="2_edbxo"]
+[ext_resource type="Script" uid="uid://babbxd7x2so7s" path="res://Location.gd" id="3_alfll"]
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_yhfv1"]
+points = PackedVector2Array(0, 0, 2500, 1000, -2500, 1000)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5v4jx"]
+size = Vector2(40, 40)
+
+[node name="Location" type="TextureButton"]
+offset_left = -24.0
+offset_top = -16.0
+offset_right = 16.0
+offset_bottom = 24.0
+texture_normal = ExtResource("1_7jxgc")
+texture_hover = ExtResource("1_7jxgc")
+texture_disabled = ExtResource("1_7jxgc")
+texture_focused = ExtResource("2_edbxo")
+stretch_mode = 0
+script = ExtResource("3_alfll")
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_mask = 0
+
+[node name="Shapecast" type="ShapeCast2D" parent="Area2D"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(20, 20)
+shape = SubResource("ConvexPolygonShape2D_yhfv1")
+target_position = Vector2(0, 0)
+collide_with_areas = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_5v4jx")
+metadata/_edit_lock_ = true
+
+[connection signal="focus_entered" from="." to="." method="_on_focus_entered"]
+[connection signal="pressed" from="." to="." method="_on_pressed"]

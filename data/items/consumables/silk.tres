@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=3 format=3 uid="uid://hwpspuxnwuau"]
+
+[ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="1_a1cx1"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="2_yrv2v"]
+
+[resource]
+script = ExtResource("2_yrv2v")
+c_name = "Spider Silk"
+id = "silk"
+description = "[Material]"
+usable_in_battle = false
+usable_in_dungeon = false
+consumed_on_use = true
+is_material = true
+value = 0
+icon = ExtResource("1_a1cx1")

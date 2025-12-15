@@ -1,0 +1,42 @@
+[gd_scene load_steps=7 format=3 uid="uid://cxkjxpkwapm0r"]
+
+[ext_resource type="Script" uid="uid://cp43f17xl231u" path="res://CustomListMenuButton.gd" id="1_f55lb"]
+[ext_resource type="StyleBox" uid="uid://bg61e8a106peu" path="res://selected_menu_option_stylebox.tres" id="1_ftvon"]
+[ext_resource type="StyleBox" uid="uid://ggu766s7ipg5" path="res://default_menu_option_stylebox.tres" id="1_ik1cb"]
+[ext_resource type="StyleBox" uid="uid://d183y377bysp2" path="res://disabled_menu_option_stylebox.tres" id="1_p2dh6"]
+[ext_resource type="FontVariation" uid="uid://b0qiilluwh0ap" path="res://img/fonts/button_font.tres" id="1_v14wv"]
+[ext_resource type="Texture2D" uid="uid://c6y1oilja734j" path="res://img/icons/skills/force_attack.png" id="4_ltvde"]
+
+[node name="Button" type="Button"]
+size_flags_horizontal = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("1_v14wv")
+theme_override_styles/focus = ExtResource("1_ftvon")
+theme_override_styles/disabled = ExtResource("1_p2dh6")
+theme_override_styles/normal = ExtResource("1_ik1cb")
+text = "Attack"
+icon = ExtResource("4_ltvde")
+alignment = 0
+script = ExtResource("1_f55lb")
+
+[node name="MC" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_right = 5
+
+[node name="Label" type="Label" parent="MC"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+text = "30"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[connection signal="focus_entered" from="." to="." method="_on_focus_entered"]
+[connection signal="pressed" from="." to="." method="_on_pressed"]

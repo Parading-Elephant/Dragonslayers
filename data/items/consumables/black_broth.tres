@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=3 format=3 uid="uid://df2meuw0hajyj"]
+
+[ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="1_48gid"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="2_u3s0n"]
+
+[resource]
+script = ExtResource("2_u3s0n")
+c_name = "Black Broth"
+id = "black_broth"
+description = "Use: ATK+, Poison"
+usable_in_battle = true
+usable_in_dungeon = false
+consumed_on_use = true
+is_material = false
+value = 0
+icon = ExtResource("1_48gid")

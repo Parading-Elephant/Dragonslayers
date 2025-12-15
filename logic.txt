@@ -1,0 +1,28 @@
+process_skill(user : Combatant, target):
+	Confirm skill usability
+	Confirm skill target, retargeting if necessary
+	For each effect:
+		If conditions for effect are met:
+			var targets_hit_by_effect = process_effect()
+
+process_effect(user : Combatant, targets : Array[Combatant], effect : SkillEffect):
+	var targets_hit_by_effect = Array[Combatant]
+	For each valid target:
+		process_effect_on_target()
+	Save list of living targets hit by skill (make process_effect_on_target() return a bool?) for conditional followups
+	Return list of targets hit by effect
+
+skill enum target_dead_behavior
+
+EFFECT TYPES
+DamageEffect
+HealingEffect
+BuffEffect
+DebuffEffect
+AilmentEffect
+
+DAMAGE FORMULAS
+StandardDamage
+FixedDamage
+PercentileDamage
+AilmentDamage

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PatronData" load_steps=3 format=3 uid="uid://2yylkx3pttu4"]
+
+[ext_resource type="Script" uid="uid://ceu1re5ietaw4" path="res://data/resource_bases/facilities/patron_data.gd" id="1_wmxwq"]
+[ext_resource type="Texture2D" uid="uid://hgsn2aplb1io" path="res://img/portraits/eleanor.png" id="2_kurw8"]
+
+[resource]
+script = ExtResource("1_wmxwq")
+c_name = "Eleanor"
+id = "eleanor"
+initial_location_id = "town_2_tavern"
+prejoin_quote = "I seek three things: fortune, the Questing Beast, and glory for House Pellinore. Will you help me find them?"
+join_quote = "Let us go."
+pre_recruit_name = ""
+min_fame = 120
+has_attribute = false
+attribute = ""
+small_portrait = ExtResource("2_kurw8")

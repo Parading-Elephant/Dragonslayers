@@ -1,0 +1,81 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=13 format=3 uid="uid://d0vqaxryvfdiw"]
+
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_hryny"]
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_tsmy1"]
+[ext_resource type="Script" uid="uid://c7pn0ftabih21" path="res://data/resource_bases/ai_script.gd" id="1_xl3ep"]
+[ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="2_khjjo"]
+[ext_resource type="Resource" uid="uid://ctm1gvh5ehuhj" path="res://data/skills/necrosis.tres" id="2_ph1u7"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_v6b2t"]
+[ext_resource type="Script" uid="uid://busvd8u01g3dx" path="res://data/resource_bases/ai_step.gd" id="4_6tn4r"]
+[ext_resource type="Texture2D" uid="uid://22cjxmaq3g7w" path="res://img/Enemies/spider_recluse.png" id="6_54upu"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="7_kssx7"]
+
+[sub_resource type="Resource" id="Resource_qf7xm"]
+script = ExtResource("1_xl3ep")
+action_count = 1
+skills = Array[ExtResource("2_v6b2t")]([ExtResource("2_ph1u7")])
+skills_alt = Array[ExtResource("2_v6b2t")]([])
+skills_2D = Array[ExtResource("4_6tn4r")]([])
+skills_2D_alt = Array[ExtResource("4_6tn4r")]([])
+random_reroll_rate = 1.0
+post_loop_index = 0
+func_name = "random"
+func2_name = "random"
+extra_action_at_round_end = false
+round_end_func_name = ""
+death_action_func = ""
+targeting_algorithm = "none"
+
+[sub_resource type="Resource" id="Resource_c8nr4"]
+script = ExtResource("1_tsmy1")
+none = 1.0
+bleed = 1.0
+poison = 1.0
+stun = 1.0
+sleep = 1.0
+paralysis = 1.0
+blind = 1.0
+fear = 1.0
+rage = 1.0
+death = 1.0
+wound = 1.0
+curse = 1.0
+petrify = 1.0
+
+[sub_resource type="Resource" id="Resource_e4j6x"]
+script = ExtResource("2_khjjo")
+none = 1.0
+force = 1.0
+fire = 2.0
+ice = 1.0
+lightning = 1.0
+dark = 1.0
+holy = 1.0
+
+[resource]
+script = ExtResource("1_hryny")
+c_name = "Brown Recluse"
+id = ""
+ai_script = SubResource("Resource_qf7xm")
+innate_states = Array[ExtResource("7_kssx7")]([])
+phylum = 2
+element_resistances = SubResource("Resource_e4j6x")
+ailment_resistances = SubResource("Resource_c8nr4")
+level = 10
+max_hp = 80
+max_mp = 0
+patk = 30
+pdef = 30
+matk = 30
+mdef = 30
+aatk = 0
+adef = 0
+eva = 0
+spd = 50
+xp = 0
+gold = 0
+number_of_drops = 0
+item_drops = Array[String]([])
+drop_rates = Array[int]([])
+sprite = ExtResource("6_54upu")
+exclude_from_spreadsheet_view = false

@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="LairData" load_steps=8 format=3 uid="uid://cwxkj5eaujvs3"]
+
+[ext_resource type="Resource" uid="uid://cs43rkayt0q50" path="res://data/monsters/i_warned_you.tres" id="1_bxx2d"]
+[ext_resource type="Script" uid="uid://cupllfpeo2yg4" path="res://data/resource_bases/lair_data.gd" id="1_cb8kq"]
+[ext_resource type="Texture2D" uid="uid://1eb1xgau36pu" path="res://img/backgrounds/battle.png" id="1_knn6l"]
+[ext_resource type="Script" uid="uid://d0hjnuy24j60q" path="res://data/resource_bases/formation_data.gd" id="2_ihl57"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="2_n44q7"]
+[ext_resource type="Resource" uid="uid://dqk23ej002r1m" path="res://data/skills/quattordecuple_attack.tres" id="5_0epur"]
+
+[sub_resource type="Resource" id="Resource_26iep"]
+script = ExtResource("2_ihl57")
+enemies = Array[ExtResource("2_n44q7")]([ExtResource("1_bxx2d")])
+can_flee = false
+enemy_sprite_positions = Array[Vector2]([Vector2(410, 288)])
+summon_blacklisted = Array[bool]([])
+type = 0
+music_override = ""
+
+[resource]
+script = ExtResource("1_cb8kq")
+is_cleared = null
+background = ExtResource("1_knn6l")
+formation = SubResource("Resource_26iep")
+gold = 9999
+fame = 999
+xp = 9999
+items = null
+has_skill = null
+skill_absorbed = ExtResource("5_0epur")
+absorb_penalty_stat = null
+absorb_penalty_value = null
+locations_unlocked = null
+c_name = "Don't Click On This One"
+id = "dont_click"
+initially_known = null
+coordinates = null

@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://dce6xtpwb6o5i"]
+
+[ext_resource type="Resource" uid="uid://b62vwccpt34kq" path="res://data/effects/degrave0.tres" id="1_hltsv"]
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_n2uqh"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_tx08j"]
+[ext_resource type="Texture2D" uid="uid://b8rn1ou13dwr5" path="res://img/icons/skills/heal.png" id="2_lft7h"]
+
+[resource]
+script = ExtResource("1_tx08j")
+c_name = "Degrave"
+id = ""
+description = "(Ally) Revive"
+is_basic_attack = false
+icon = ExtResource("2_lft7h")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 15
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 7
+effects = Array[ExtResource("1_n2uqh")]([ExtResource("1_hltsv")])
+can_target_dead = true
+skips_effects_on_miss = false
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 0
+damage_type = 0
+notes = ""
+music_override = ""

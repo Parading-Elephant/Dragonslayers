@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://dw5bcyykbpsaj"]
+
+[ext_resource type="Resource" uid="uid://b67emainodudb" path="res://data/effects/injection0.tres" id="1_lt7hl"]
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_qb6hl"]
+[ext_resource type="Resource" uid="uid://cwasgksq75hl0" path="res://data/effects/injection1.tres" id="2_p8sly"]
+[ext_resource type="Texture2D" uid="uid://cuvfvwckc0gib" path="res://img/icons/skills/force_attack_ailment.png" id="3_32m5s"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="4_23aca"]
+
+[resource]
+script = ExtResource("4_23aca")
+c_name = "Sting"
+id = ""
+description = "(Enemy) Damage + Poison
+[HIT: 95%/100%]"
+is_basic_attack = false
+icon = ExtResource("3_32m5s")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 8
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 0
+effects = Array[ExtResource("1_qb6hl")]([ExtResource("1_lt7hl"), ExtResource("2_p8sly")])
+can_target_dead = false
+skips_effects_on_miss = true
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 1
+damage_type = 1
+notes = ""
+music_override = ""

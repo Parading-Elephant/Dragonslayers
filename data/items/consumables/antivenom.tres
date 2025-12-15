@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=4 format=3 uid="uid://b14bugtu41o2v"]
+
+[ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="1_85wfb"]
+[ext_resource type="Resource" uid="uid://6fsvafxqokdf" path="res://data/skills/antivenom.tres" id="1_resjv"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="2_1jpkh"]
+
+[resource]
+script = ExtResource("2_1jpkh")
+c_name = "Antidote"
+id = "antivenom"
+description = "Use: Cure Poison/Paralysis"
+usable_in_battle = true
+usable_in_dungeon = false
+consumed_on_use = true
+is_material = false
+battle_skill = ExtResource("1_resjv")
+value = 75
+icon = ExtResource("1_85wfb")

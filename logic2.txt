@@ -1,0 +1,17 @@
+State
+	StatModifyingState
+	AilmentState
+
+Each combatant has a list of states
+
+When attacking or being attacked:
+	for state in states:
+		if state is statmodifyingstate:
+			(modify appropriate formula value)
+
+At end of turn:
+	for state in states:
+		if state is ailment:
+			do end-of-turn effect
+		if (state.!is_indefinite):
+			state.turns_remaining -= 1

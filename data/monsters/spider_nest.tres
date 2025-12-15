@@ -1,0 +1,64 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=10 format=3 uid="uid://be3tvxnuf75fi"]
+
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_0fd5a"]
+[ext_resource type="Resource" uid="uid://dqs4yd76xsxha" path="res://data/monsters/ai_scripts/spider_nest_script.tres" id="1_l67yy"]
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_vyyie"]
+[ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="2_4lagx"]
+[ext_resource type="Resource" uid="uid://bc5561k36qf4h" path="res://data/effects/disgorge_all0.tres" id="3_pasaj"]
+[ext_resource type="Texture2D" uid="uid://cwb62e43c7vrr" path="res://img/Enemies/spider_nest.png" id="4_wicvy"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="5_k80sc"]
+
+[sub_resource type="Resource" id="Resource_3jp0f"]
+script = ExtResource("1_0fd5a")
+none = 1.0
+bleed = 0.0
+poison = 0.0
+stun = 0.0
+sleep = 0.0
+paralysis = 0.0
+blind = 0.0
+fear = 0.0
+rage = 0.0
+death = 0.0
+wound = 0.0
+curse = 0.0
+petrify = 1.0
+
+[sub_resource type="Resource" id="Resource_wpfpp"]
+script = ExtResource("2_4lagx")
+none = 1.0
+force = 1.0
+fire = 2.0
+ice = 1.0
+lightning = 1.0
+dark = 1.0
+holy = 1.0
+
+[resource]
+script = ExtResource("1_vyyie")
+c_name = "Spider Nest"
+id = ""
+ai_script = ExtResource("1_l67yy")
+innate_states = Array[ExtResource("5_k80sc")]([])
+phylum = 6
+element_resistances = SubResource("Resource_wpfpp")
+ailment_resistances = SubResource("Resource_3jp0f")
+death_effect = ExtResource("3_pasaj")
+level = 0
+max_hp = 2500
+max_mp = 0
+patk = 0
+pdef = 0
+matk = 0
+mdef = 0
+aatk = 0
+adef = 0
+eva = 0
+spd = 0
+xp = 0
+gold = 0
+number_of_drops = 0
+item_drops = Array[String]([])
+drop_rates = Array[int]([])
+sprite = ExtResource("4_wicvy")
+exclude_from_spreadsheet_view = false

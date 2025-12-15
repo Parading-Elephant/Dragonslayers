@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://dewthw00ovtql"]
+
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_7u2rv"]
+[ext_resource type="Resource" uid="uid://v2scv2e307i1" path="res://data/effects/detox0.tres" id="1_lvk2d"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_n0xle"]
+[ext_resource type="Texture2D" uid="uid://b8rn1ou13dwr5" path="res://img/icons/skills/heal.png" id="2_nxs3n"]
+
+[resource]
+script = ExtResource("1_n0xle")
+c_name = "Detox"
+id = ""
+description = "(One) Cure Poison/Paralysis"
+is_basic_attack = false
+icon = ExtResource("2_nxs3n")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 3
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 3
+effects = Array[ExtResource("1_7u2rv")]([ExtResource("1_lvk2d")])
+can_target_dead = false
+skips_effects_on_miss = false
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 0
+damage_type = 0
+notes = ""
+music_override = ""

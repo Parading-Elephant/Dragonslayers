@@ -1,0 +1,2 @@
+extends EffectData
+class_name EmptyEffect

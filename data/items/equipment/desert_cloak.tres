@@ -1,0 +1,56 @@
+[gd_resource type="Resource" script_class="EquipmentData" load_steps=7 format=3 uid="uid://bf0b3f8ryodat"]
+
+[ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="1_38xuw"]
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_52pr4"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_aodaa"]
+[ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="2_tw2su"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="4_h4q2d"]
+
+[sub_resource type="Resource" id="Resource_raf87"]
+script = ExtResource("1_52pr4")
+none = 1.0
+bleed = 1.0
+poison = 1.0
+stun = 1.0
+sleep = 1.0
+paralysis = 1.0
+blind = 0.0
+fear = 1.0
+rage = 1.0
+death = 1.0
+wound = 1.0
+curse = 1.0
+petrify = 1.0
+
+[resource]
+script = ExtResource("2_tw2su")
+type = 3
+w_class = 0
+a_class = 0
+a_subtype = 0
+character_locked = false
+characters = Array[String]([])
+replaces_basic_attack = false
+granted_skills = Array[ExtResource("2_aodaa")]([])
+innate_states = Array[ExtResource("4_h4q2d")]([])
+max_hp_e = 0
+max_mp_e = 0
+patk_e = 0
+pdef_e = 0
+matk_e = 0
+mdef_e = 8
+aatk_e = 0
+adef_e = 0
+eva_e = 0
+spd_e = 0
+ailment_resistances = SubResource("Resource_raf87")
+c_name = "Desert Cloak"
+id = ""
+description = "M.DEF +8
+Ward: Blind"
+usable_in_battle = false
+usable_in_dungeon = false
+consumed_on_use = true
+is_material = false
+value = 0
+icon = ExtResource("1_38xuw")

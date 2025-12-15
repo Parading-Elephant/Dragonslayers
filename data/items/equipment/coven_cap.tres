@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="EquipmentData" load_steps=6 format=3 uid="uid://c72i5osm82j31"]
+
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_h53ap"]
+[ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="1_snbcx"]
+[ext_resource type="Resource" uid="uid://gva1iiblx42s" path="res://data/states/resonating.tres" id="2_heve3"]
+[ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="2_n4ofo"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="3_5qq2w"]
+
+[resource]
+script = ExtResource("2_n4ofo")
+type = 2
+w_class = 0
+a_class = 1
+a_subtype = 3
+character_locked = false
+characters = Array[String]([])
+replaces_basic_attack = false
+granted_skills = Array[ExtResource("1_h53ap")]([])
+innate_states = Array[ExtResource("3_5qq2w")]([ExtResource("2_heve3")])
+max_hp_e = 0
+max_mp_e = 0
+patk_e = 0
+pdef_e = 0
+matk_e = 0
+mdef_e = 5
+aatk_e = 0
+adef_e = 0
+eva_e = 0
+spd_e = 0
+c_name = "Coven Cap"
+id = ""
+description = "M.DEF +5
+Innate: Tri-Resonance (M.ATK * 1.25  if exactly two other living allies have Tri-Resonance)"
+usable_in_battle = false
+usable_in_dungeon = false
+consumed_on_use = true
+is_material = false
+value = 0
+icon = ExtResource("1_snbcx")

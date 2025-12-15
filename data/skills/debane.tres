@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://cje58cm76ym4w"]
+
+[ext_resource type="Resource" uid="uid://gr2b8w2tmne3" path="res://data/effects/debane0.tres" id="1_g3j8m"]
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_m7tl2"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_m7wse"]
+[ext_resource type="Texture2D" uid="uid://b8rn1ou13dwr5" path="res://img/icons/skills/heal.png" id="2_48jlt"]
+
+[resource]
+script = ExtResource("1_m7wse")
+c_name = "Debane"
+id = ""
+description = "(Ally) Remove stat debuffs"
+is_basic_attack = false
+icon = ExtResource("2_48jlt")
+ignores_cant_act = false
+cost_type = 0
+cost_value = 6
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 3
+effects = Array[ExtResource("1_m7tl2")]([ExtResource("1_g3j8m")])
+can_target_dead = false
+skips_effects_on_miss = false
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 0
+damage_type = 0
+notes = ""
+music_override = ""

@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://dmxxjw2t0puem"]
+
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_jdy5c"]
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_tp1yr"]
+[ext_resource type="Resource" uid="uid://b1gfx0ls7w1l3" path="res://data/effects/berserk0.tres" id="1_vypai"]
+[ext_resource type="Texture2D" uid="uid://b8dldswfkl8ql" path="res://img/icons/items/empty.png" id="2_eqyr4"]
+
+[resource]
+script = ExtResource("1_jdy5c")
+c_name = "Berserk"
+id = "berserk"
+description = "(Self) ATK+, Rage (4 turns)"
+is_basic_attack = false
+icon = ExtResource("2_eqyr4")
+ignores_cant_act = false
+cost_type = 2
+cost_value = 0
+required_state = ""
+speed_multiplier = 1.0
+priority = 0
+targeting_type = 6
+effects = Array[ExtResource("1_tp1yr")]([ExtResource("1_vypai")])
+can_target_dead = false
+skips_effects_on_miss = false
+skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
+selects_random_effect = false
+element = 0
+damage_type = 0
+notes = ""
+music_override = ""

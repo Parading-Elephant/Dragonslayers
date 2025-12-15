@@ -1,0 +1,83 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=15 format=3 uid="uid://dheqguvyt42g"]
+
+[ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_f4jps"]
+[ext_resource type="Script" uid="uid://c7pn0ftabih21" path="res://data/resource_bases/ai_script.gd" id="1_trl10"]
+[ext_resource type="Resource" uid="uid://b0gttyppkpbu3" path="res://data/skills/majesty.tres" id="2_gutop"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_m8dxy"]
+[ext_resource type="Texture2D" uid="uid://cstimblr3g1wm" path="res://img/Enemies/basilisk.png" id="3_cv4n1"]
+[ext_resource type="Resource" uid="uid://brgpbhuidxa8p" path="res://data/skills/wither.tres" id="3_puw5g"]
+[ext_resource type="Resource" uid="uid://bshherp4habtt" path="res://data/skills/lash.tres" id="4_h8r3v"]
+[ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="5_wijk2"]
+[ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="6_b13io"]
+[ext_resource type="Script" uid="uid://busvd8u01g3dx" path="res://data/resource_bases/ai_step.gd" id="6_k12gv"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="9_8pkpd"]
+
+[sub_resource type="Resource" id="Resource_4n1q3"]
+script = ExtResource("1_trl10")
+action_count = 1
+skills = Array[ExtResource("2_m8dxy")]([ExtResource("2_gutop"), ExtResource("3_puw5g"), ExtResource("4_h8r3v")])
+skills_alt = Array[ExtResource("2_m8dxy")]([])
+skills_2D = Array[ExtResource("6_k12gv")]([])
+skills_2D_alt = Array[ExtResource("6_k12gv")]([])
+random_reroll_rate = 1.0
+post_loop_index = 0
+func_name = "z_basilisk"
+func2_name = "random"
+extra_action_at_round_end = false
+round_end_func_name = ""
+death_action_func = ""
+targeting_algorithm = "none"
+
+[sub_resource type="Resource" id="Resource_njq5n"]
+script = ExtResource("5_wijk2")
+none = 1.0
+bleed = 1.0
+poison = 1.0
+stun = 0.5
+sleep = 0.5
+paralysis = 0.25
+blind = 0.5
+fear = 0.5
+rage = 0.5
+death = 0.0
+wound = 1.0
+curse = 1.0
+petrify = 0.0
+
+[sub_resource type="Resource" id="Resource_m14gd"]
+script = ExtResource("6_b13io")
+none = 1.0
+force = 1.0
+fire = 1.0
+ice = 1.0
+lightning = 1.0
+dark = 1.0
+holy = 2.0
+
+[resource]
+script = ExtResource("1_f4jps")
+c_name = "Basilisk"
+id = ""
+ai_script = SubResource("Resource_4n1q3")
+innate_states = Array[ExtResource("9_8pkpd")]([])
+phylum = 2
+element_resistances = SubResource("Resource_m14gd")
+ailment_resistances = SubResource("Resource_njq5n")
+level = 0
+max_hp = 1600
+max_mp = 0
+patk = 40
+pdef = 40
+matk = 40
+mdef = 40
+aatk = 0
+adef = 0
+eva = 0
+spd = 20
+xp = 0
+gold = 0
+number_of_drops = 0
+item_drops = Array[String]([])
+drop_rates = Array[int]([])
+sprite = ExtResource("3_cv4n1")
+exclude_from_spreadsheet_view = false

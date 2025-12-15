@@ -1,0 +1,115 @@
+[gd_scene load_steps=4 format=3 uid="uid://bttylotvbr7p1"]
+
+[ext_resource type="Script" uid="uid://dacnqpus4fk7v" path="res://main_menu.gd" id="1_vfgfp"]
+[ext_resource type="Script" uid="uid://b2bg3gwrbw4i3" path="res://item_list_custom.gd" id="2_krdib"]
+[ext_resource type="Texture2D" uid="uid://d1vy0ixkh56gk" path="res://img/title_logo.png" id="3_t34hi"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vfgfp")
+metadata/_edit_horizontal_guides_ = []
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 832.0
+offset_bottom = 640.0
+color = Color(0, 0, 0, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 0
+offset_left = 280.0
+offset_top = 424.0
+offset_right = 552.0
+offset_bottom = 637.0
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="ButtonContainer" type="VBoxContainer" parent="MarginContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="NewGame" type="Button" parent="MarginContainer/ButtonContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "New Game"
+
+[node name="LoadGame" type="Button" parent="MarginContainer/ButtonContainer"]
+layout_mode = 2
+text = "Load Game"
+
+[node name="Quit" type="Button" parent="MarginContainer/ButtonContainer"]
+layout_mode = 2
+text = "Quit"
+
+[node name="Label2" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 107.0
+offset_top = 228.0
+offset_right = 801.0
+offset_bottom = 436.0
+text = "this is a prototype; please report any bugs you find
+
+known bugs and bug-like omissions:
+- purchased rumors aren't saved
+- the level-up screen is a bit garbled in the web version
+- shop stock isn't saved
+- most menus don't have sound effects"
+
+[node name="Label4" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 233.0
+offset_top = 573.0
+offset_right = 596.0
+offset_bottom = 621.0
+theme_override_font_sizes/font_size = 32
+text = "save regularly or perish"
+
+[node name="Label5" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 302.0
+offset_top = 452.0
+offset_right = 616.0
+offset_bottom = 556.0
+text = "Controls:
+- Z/Enter/bottom face button to accept
+- X/Escape/right face button to cancel
+- X/Escape/right face button on the map to open the menu"
+
+[node name="Label3" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "v0.1.2"
+
+[node name="FileMenu" type="ItemList" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.154
+anchor_bottom = 0.525
+offset_left = 24.0
+offset_top = 448.0
+offset_right = -0.128006
+offset_bottom = 280.0
+script = ExtResource("2_krdib")
+
+[node name="TitleLogo" type="Sprite2D" parent="."]
+position = Vector2(416, 175)
+texture = ExtResource("3_t34hi")
+
+[connection signal="pressed" from="MarginContainer/ButtonContainer/NewGame" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="MarginContainer/ButtonContainer/LoadGame" to="." method="_on_swoosh_pressed"]
+[connection signal="pressed" from="MarginContainer/ButtonContainer/Quit" to="." method="_on_quit_pressed"]
+[connection signal="cancelled" from="FileMenu" to="." method="_on_file_menu_cancelled"]
+[connection signal="item_activated" from="FileMenu" to="." method="_on_file_menu_item_activated"]
