@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="AIScript" load_steps=22 format=3 uid="uid://bwu5u08mi3m5d"]
+[gd_resource type="Resource" script_class="AIScript" format=3 uid="uid://bwu5u08mi3m5d"]
 
 [ext_resource type="Script" uid="uid://c7pn0ftabih21" path="res://data/resource_bases/ai_script.gd" id="1_o2s3h"]
 [ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_cxlku"]
@@ -11,99 +11,62 @@
 [sub_resource type="Resource" id="Resource_h4jrg"]
 script = ExtResource("2_e1j8c")
 skill = ExtResource("3_2a7cj")
-weight = 1.0
-targeting_algorithm = ""
 
 [sub_resource type="Resource" id="Resource_desfr"]
 script = ExtResource("2_e1j8c")
 skill = ExtResource("4_61qcm")
 weight = 2.0
-targeting_algorithm = ""
 
 [sub_resource type="Resource" id="Resource_xxg0c"]
 script = ExtResource("5_d82at")
 options = Array[ExtResource("2_e1j8c")]([SubResource("Resource_h4jrg"), SubResource("Resource_desfr")])
-skills = Array[ExtResource("2_cxlku")]([])
-weights = Array[int]([])
 
 [sub_resource type="Resource" id="Resource_jhnko"]
 script = ExtResource("2_e1j8c")
 skill = ExtResource("3_2a7cj")
 weight = 2.0
-targeting_algorithm = ""
 
 [sub_resource type="Resource" id="Resource_7svyh"]
 script = ExtResource("2_e1j8c")
 skill = ExtResource("4_61qcm")
-weight = 1.0
-targeting_algorithm = ""
 
 [sub_resource type="Resource" id="Resource_mswgf"]
 script = ExtResource("5_d82at")
 options = Array[ExtResource("2_e1j8c")]([SubResource("Resource_jhnko"), SubResource("Resource_7svyh")])
-skills = Array[ExtResource("2_cxlku")]([])
-weights = Array[int]([])
 
 [sub_resource type="Resource" id="Resource_rxh37"]
 script = ExtResource("2_e1j8c")
 skill = ExtResource("6_i7xei")
-weight = 1.0
-targeting_algorithm = ""
 
 [sub_resource type="Resource" id="Resource_chfmm"]
 script = ExtResource("5_d82at")
 options = Array[ExtResource("2_e1j8c")]([SubResource("Resource_rxh37")])
-skills = Array[ExtResource("2_cxlku")]([])
-weights = Array[int]([])
 
 [sub_resource type="Resource" id="Resource_v4rms"]
 script = ExtResource("5_d82at")
 options = Array[ExtResource("2_e1j8c")]([SubResource("Resource_h4jrg"), SubResource("Resource_desfr")])
-skills = Array[ExtResource("2_cxlku")]([])
-weights = Array[int]([])
 
 [sub_resource type="Resource" id="Resource_4gfs1"]
 script = ExtResource("5_d82at")
 options = Array[ExtResource("2_e1j8c")]([SubResource("Resource_jhnko"), SubResource("Resource_7svyh")])
-skills = Array[ExtResource("2_cxlku")]([])
-weights = Array[int]([])
 
 [sub_resource type="Resource" id="Resource_53g1e"]
 script = ExtResource("5_d82at")
 options = Array[ExtResource("2_e1j8c")]([SubResource("Resource_h4jrg"), SubResource("Resource_desfr")])
-skills = Array[ExtResource("2_cxlku")]([])
-weights = Array[int]([])
 
 [sub_resource type="Resource" id="Resource_lf5c0"]
 script = ExtResource("5_d82at")
 options = Array[ExtResource("2_e1j8c")]([SubResource("Resource_jhnko"), SubResource("Resource_7svyh")])
-skills = Array[ExtResource("2_cxlku")]([])
-weights = Array[int]([])
 
 [sub_resource type="Resource" id="Resource_xc3rs"]
 script = ExtResource("5_d82at")
 options = Array[ExtResource("2_e1j8c")]([SubResource("Resource_h4jrg"), SubResource("Resource_desfr")])
-skills = Array[ExtResource("2_cxlku")]([])
-weights = Array[int]([])
 
 [sub_resource type="Resource" id="Resource_15fuk"]
 script = ExtResource("5_d82at")
 options = Array[ExtResource("2_e1j8c")]([SubResource("Resource_jhnko"), SubResource("Resource_7svyh")])
-skills = Array[ExtResource("2_cxlku")]([])
-weights = Array[int]([])
 
 [resource]
 script = ExtResource("1_o2s3h")
-action_count = 1
-skills = Array[ExtResource("2_cxlku")]([])
-skills_alt = Array[ExtResource("2_cxlku")]([])
 skills_2D = Array[ExtResource("5_d82at")]([SubResource("Resource_xxg0c"), SubResource("Resource_mswgf"), SubResource("Resource_chfmm"), SubResource("Resource_v4rms"), SubResource("Resource_4gfs1"), SubResource("Resource_53g1e"), SubResource("Resource_lf5c0"), SubResource("Resource_xc3rs"), SubResource("Resource_15fuk")])
-skills_2D_alt = Array[ExtResource("5_d82at")]([])
-random_reroll_rate = 1.0
-post_loop_index = 0
 func_name = "z_nessus"
-func2_name = "random"
-extra_action_at_round_end = false
-round_end_func_name = ""
-death_action_func = ""
-targeting_algorithm = "none"

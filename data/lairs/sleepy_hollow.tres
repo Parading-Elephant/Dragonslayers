@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="LairData" load_steps=13 format=3 uid="uid://bp13hlh2lagju"]
+[gd_resource type="Resource" script_class="LairData" format=3 uid="uid://bp13hlh2lagju"]
 
 [ext_resource type="Texture2D" uid="uid://1eb1xgau36pu" path="res://img/backgrounds/battle.png" id="1_btaef"]
 [ext_resource type="Script" uid="uid://7p31sugxyrxy" path="res://data/resource_bases/event_data.gd" id="2_fibh5"]
@@ -14,47 +14,22 @@
 [sub_resource type="Resource" id="Resource_vy8qr"]
 script = ExtResource("2_fibh5")
 c_name = "Sleepy Hollow Prebattle"
-id = ""
 next_screen = 3
-priority = 0
 type = 1
-weight = 1.0
-general_pool = false
-tags = Array[String]([])
-repeatable = false
-minimum_player_level = 1
-minimum_fame = 0
-minimum_gold = 0
-skippable = false
-bgm_id = "none"
 function_name = "zz_sleepy_hollow_prebattle"
-encounter_at_end = false
 
 [sub_resource type="Resource" id="Resource_xvrao"]
 script = ExtResource("3_ypfoj")
 enemies = Array[ExtResource("3_mmqck")]([ExtResource("2_k52xd")])
-can_flee = false
-enemy_sprite_positions = Array[Vector2]([Vector2(410, 288)])
-summon_blacklisted = Array[bool]([])
-type = 0
-music_override = ""
 
 [resource]
 script = ExtResource("2_kefmk")
-is_cleared = false
-background = ExtResource("1_btaef")
 formation = SubResource("Resource_xvrao")
 entry_event = SubResource("Resource_vy8qr")
 gold = 2000
 fame = 2000
-xp = 0
 items = Array[ExtResource("6_7yl6h")]([ExtResource("4_s0xcp")])
-has_skill = true
 skill_absorbed = ExtResource("6_l1ie3")
-absorb_penalty_stat = 0
 absorb_penalty_value = 10
-locations_unlocked = Array[ExtResource("8_llhwf")]([])
 c_name = "Sleepy Hollow"
 id = "sleepy_hollow"
-initially_known = false
-coordinates = Vector2i(0, 0)

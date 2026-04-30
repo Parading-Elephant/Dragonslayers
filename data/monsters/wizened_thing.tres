@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="EnemyData" load_steps=9 format=3 uid="uid://pbt8xxqn08eo"]
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://pbt8xxqn08eo"]
 
 [ext_resource type="Resource" uid="uid://bxlfc6v1mkscb" path="res://data/monsters/ai_scripts/z_wizened_thing.tres" id="1_2cym1"]
 [ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_smici"]
@@ -9,54 +9,24 @@
 
 [sub_resource type="Resource" id="Resource_jgfkm"]
 script = ExtResource("1_smici")
-none = 1.0
-bleed = 1.0
-poison = 1.0
-stun = 1.0
-sleep = 1.0
-paralysis = 1.0
-blind = 1.0
-fear = 1.0
-rage = 1.0
 death = 0.0
-wound = 1.0
-curse = 1.0
-petrify = 1.0
 
 [sub_resource type="Resource" id="Resource_fx7ip"]
 script = ExtResource("3_2ap7d")
-none = 1.0
-force = 1.0
-fire = 1.0
-ice = 1.0
-lightning = 1.0
-dark = 1.0
-holy = 1.0
 
 [resource]
 script = ExtResource("1_vgb8n")
 c_name = "Wizened Thing"
-id = ""
 ai_script = ExtResource("1_2cym1")
-innate_states = Array[ExtResource("4_oxsr7")]([])
 phylum = 1
 element_resistances = SubResource("Resource_fx7ip")
 ailment_resistances = SubResource("Resource_jgfkm")
 level = 40
 max_hp = 1500
-max_mp = 0
-patk = 0
 pdef = -20
 matk = 35
 mdef = 5
-aatk = 0
-adef = 0
 eva = -20
-spd = 0
-xp = 0
 gold = 200
-number_of_drops = 0
 item_drops = Array[String](["Tarnished Crown"])
-drop_rates = Array[int]([])
 sprite = ExtResource("11_r3n7b")
-exclude_from_spreadsheet_view = false

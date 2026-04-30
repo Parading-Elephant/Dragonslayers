@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="EnemyData" load_steps=9 format=3 uid="uid://dbnb4ujqjsdty"]
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://dbnb4ujqjsdty"]
 
 [ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_cj4a1"]
 [ext_resource type="Resource" uid="uid://bjypaglm4ba7l" path="res://data/monsters/ai_scripts/witch_mother_script.tres" id="1_x5n3u"]
@@ -25,38 +25,22 @@ petrify = 0.0
 
 [sub_resource type="Resource" id="Resource_6bkwi"]
 script = ExtResource("3_hyl88")
-none = 1.0
-force = 1.0
 fire = 0.0
 ice = 2.0
-lightning = 1.0
 dark = 0.5
 holy = 2.0
 
 [resource]
 script = ExtResource("1_cj4a1")
 c_name = "Mother"
-id = ""
 ai_script = ExtResource("1_x5n3u")
-innate_states = Array[ExtResource("4_iluwb")]([])
 phylum = 1
 element_resistances = SubResource("Resource_6bkwi")
 ailment_resistances = SubResource("Resource_8vmai")
 level = 20
 max_hp = 1500
-max_mp = 0
-patk = 0
 pdef = 38
 matk = 50
 mdef = 50
-aatk = 0
-adef = 0
-eva = 0
 spd = 30
-xp = 0
-gold = 0
-number_of_drops = 0
-item_drops = Array[String]([])
-drop_rates = Array[int]([])
 sprite = ExtResource("3_y175k")
-exclude_from_spreadsheet_view = false

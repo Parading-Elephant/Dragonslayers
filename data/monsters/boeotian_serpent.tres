@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="EnemyData" load_steps=9 format=3 uid="uid://dgp2msblrmg71"]
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://dgp2msblrmg71"]
 
 [ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_12srr"]
 [ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_5748d"]
@@ -9,54 +9,25 @@
 
 [sub_resource type="Resource" id="Resource_wryti"]
 script = ExtResource("1_5748d")
-none = 1.0
-bleed = 1.0
 poison = 0.0
-stun = 1.0
-sleep = 1.0
 paralysis = 0.5
-blind = 1.0
-fear = 1.0
-rage = 1.0
-death = 1.0
-wound = 1.0
-curse = 1.0
-petrify = 1.0
 
 [sub_resource type="Resource" id="Resource_n3b4y"]
 script = ExtResource("2_xpkb5")
-none = 1.0
-force = 1.0
-fire = 1.0
 ice = 2.0
-lightning = 1.0
-dark = 1.0
-holy = 1.0
 
 [resource]
 script = ExtResource("1_12srr")
 c_name = "Boeotian Serpent"
-id = ""
 ai_script = ExtResource("1_yw71j")
-innate_states = Array[ExtResource("4_j2cqv")]([])
 phylum = 2
 element_resistances = SubResource("Resource_n3b4y")
 ailment_resistances = SubResource("Resource_wryti")
 level = 20
 max_hp = 1150
-max_mp = 0
 patk = 40
 pdef = 20
 matk = 36
 mdef = 10
-aatk = 0
-adef = 0
-eva = 0
 spd = 20
-xp = 0
-gold = 0
-number_of_drops = 0
-item_drops = Array[String]([])
-drop_rates = Array[int]([])
 sprite = ExtResource("3_dr0oq")
-exclude_from_spreadsheet_view = false

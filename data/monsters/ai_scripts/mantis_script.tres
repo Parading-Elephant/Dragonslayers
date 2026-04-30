@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="AIScript" load_steps=12 format=3 uid="uid://b6v73ca545g7l"]
+[gd_resource type="Resource" script_class="AIScript" format=3 uid="uid://b6v73ca545g7l"]
 
 [ext_resource type="Script" uid="uid://c7pn0ftabih21" path="res://data/resource_bases/ai_script.gd" id="1_u531y"]
 [ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_airys"]
@@ -13,19 +13,14 @@
 script = ExtResource("4_5a8mc")
 skill = ExtResource("5_4vfsk")
 weight = 2.0
-targeting_algorithm = ""
 
 [sub_resource type="Resource" id="Resource_ea37k"]
 script = ExtResource("4_5a8mc")
 skill = ExtResource("6_7mrwa")
-weight = 1.0
-targeting_algorithm = ""
 
 [sub_resource type="Resource" id="Resource_fb3xy"]
 script = ExtResource("6_r8vdj")
 options = Array[ExtResource("4_5a8mc")]([SubResource("Resource_8nyd3"), SubResource("Resource_ea37k")])
-skills = Array[ExtResource("2_airys")]([])
-weights = Array[int]([])
 
 [resource]
 script = ExtResource("1_u531y")

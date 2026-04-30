@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="EquipmentData" load_steps=11 format=3 uid="uid://dweqnr2tnmnw6"]
+[gd_resource type="Resource" script_class="EquipmentData" format=3 uid="uid://dweqnr2tnmnw6"]
 
 [ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="1_lioxj"]
 [ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_okflv"]
@@ -10,29 +10,10 @@
 
 [sub_resource type="Resource" id="Resource_yotpu"]
 script = ExtResource("1_okflv")
-none = 1.0
 bleed = 0.0
-poison = 1.0
-stun = 1.0
-sleep = 1.0
-paralysis = 1.0
-blind = 1.0
-fear = 1.0
-rage = 1.0
-death = 1.0
-wound = 1.0
-curse = 1.0
-petrify = 1.0
 
 [sub_resource type="Resource" id="Resource_2yxsx"]
 script = ExtResource("2_tnwwx")
-none = 1.0
-force = 1.0
-fire = 1.0
-ice = 1.0
-lightning = 1.0
-dark = 1.0
-holy = 1.0
 
 [sub_resource type="Resource" id="Resource_aw1no"]
 script = ExtResource("3_l6mli")
@@ -41,74 +22,16 @@ id = "regen"
 is_indefinite = true
 base_turns = 5
 type = 1
-ailment_subtype = 0
 icon = ExtResource("2_c6bcy")
-is_hidden = false
-hide_duration = false
-ends_on_death = true
-ends_on_damage_taken = false
-ends_on_action_taken = false
-stackable = false
-irremovable = false
-modifies_stats = false
-prevents_action = false
-prevents_targeting_enemies = false
-prevents_targeting_allies = false
-blocks_buffs = false
-flat_damage_at_end_of_turn = false
-percentile_damage_at_end_of_turn = false
-flat_healing_at_end_of_turn = false
 percentile_healing_at_end_of_turn = true
-prevents_healing = false
-reduces_priority = false
-prevents_skill_use = false
-prevents_item_use = false
-triggers_effect = false
-is_defeated = false
-required_allies_with_same_state = 0
-magnitude = 0
-outgoing_pdmg_mod = 1.0
-incoming_pdmg_mod = 1.0
-outgoing_mdmg_mod = 1.0
-incoming_mdmg_mod = 1.0
-spd_mod = 1.0
-hit_mod = 0
-eva_mod = 0
-a_eva_mod = 0
-outgoing_healing_mod = 1.0
-incoming_healing_mod = 1.0
-effect_trigger = 0
 
 [resource]
 script = ExtResource("2_08286")
 type = 3
-w_class = 0
-a_class = 0
-a_subtype = 0
-character_locked = false
-characters = Array[String]([])
-replaces_basic_attack = false
-granted_skills = Array[ExtResource("3_0ms5a")]([])
 innate_states = Array[ExtResource("3_l6mli")]([SubResource("Resource_aw1no")])
-max_hp_e = 0
-max_mp_e = 0
-patk_e = 0
-pdef_e = 0
-matk_e = 0
-mdef_e = 0
-aatk_e = 0
-adef_e = 0
-eva_e = 0
-spd_e = 0
 element_resistances = SubResource("Resource_2yxsx")
 ailment_resistances = SubResource("Resource_yotpu")
 c_name = "Ring of Regeneration"
 id = "ring_of_regeneration"
 description = "Ward: Bleed
 Innate: Regen"
-usable_in_battle = false
-usable_in_dungeon = false
-consumed_on_use = true
-is_material = false
-value = 0
-icon = ExtResource("1_lioxj")

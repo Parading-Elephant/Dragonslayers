@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="EnemyData" load_steps=9 format=3 uid="uid://b18wh006m5tsy"]
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://b18wh006m5tsy"]
 
 [ext_resource type="Resource" uid="uid://d3tenq0bynce2" path="res://data/monsters/ai_scripts/lion_regal_script.tres" id="1_7te2w"]
 [ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_8alog"]
@@ -9,54 +9,28 @@
 
 [sub_resource type="Resource" id="Resource_qqkne"]
 script = ExtResource("1_q6mbn")
-none = 1.0
-bleed = 1.0
-poison = 1.0
-stun = 1.0
-sleep = 1.0
-paralysis = 1.0
-blind = 1.0
-fear = 1.0
-rage = 1.0
-death = 1.0
-wound = 1.0
-curse = 1.0
-petrify = 1.0
 
 [sub_resource type="Resource" id="Resource_orrcb"]
 script = ExtResource("2_vynh6")
-none = 1.0
-force = 1.0
 fire = 0.5
 ice = 1.5
-lightning = 1.0
 dark = 1.5
 holy = 0.5
 
 [resource]
 script = ExtResource("1_8alog")
 c_name = "Regal Lion"
-id = ""
 ai_script = ExtResource("1_7te2w")
-innate_states = Array[ExtResource("4_eiotf")]([])
 phylum = 2
 element_resistances = SubResource("Resource_orrcb")
 ailment_resistances = SubResource("Resource_qqkne")
 level = 10
 max_hp = 800
-max_mp = 0
 patk = 60
 pdef = 40
 matk = 40
 mdef = 20
 aatk = 20
 adef = 20
-eva = 0
 spd = 18
-xp = 0
-gold = 0
-number_of_drops = 0
-item_drops = Array[String]([])
-drop_rates = Array[int]([])
 sprite = ExtResource("6_33l2o")
-exclude_from_spreadsheet_view = false

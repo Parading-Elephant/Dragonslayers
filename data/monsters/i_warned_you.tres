@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="EnemyData" load_steps=7 format=3 uid="uid://cs43rkayt0q50"]
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://cs43rkayt0q50"]
 
 [ext_resource type="Script" uid="uid://c7pn0ftabih21" path="res://data/resource_bases/ai_script.gd" id="1_2pj7r"]
 [ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_4bent"]
@@ -25,24 +25,13 @@ targeting_algorithm = null
 [resource]
 script = ExtResource("1_4bent")
 c_name = "I warned you"
-id = ""
 ai_script = SubResource("Resource_dtr8e")
-innate_states = Array[ExtResource("4_2etl6")]([])
-phylum = 0
 level = 99
 max_hp = 9999
-max_mp = 0
 patk = 99
 pdef = 99
 matk = 99
 mdef = 99
-aatk = 0
-adef = 0
 eva = 20
 spd = 69
-xp = 0
-gold = 0
-number_of_drops = 0
-item_drops = Array[String]([])
-drop_rates = Array[int]([])
 exclude_from_spreadsheet_view = true

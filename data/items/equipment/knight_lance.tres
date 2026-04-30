@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="EquipmentData" load_steps=9 format=3 uid="uid://efnuh8nwofmd"]
+[gd_resource type="Resource" script_class="EquipmentData" format=3 uid="uid://efnuh8nwofmd"]
 
 [ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_dcd1b"]
 [ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="1_kj8p6"]
@@ -9,59 +9,17 @@
 
 [sub_resource type="Resource" id="Resource_ic04p"]
 script = ExtResource("1_dcd1b")
-none = 1.0
-bleed = 1.0
-poison = 1.0
-stun = 1.0
-sleep = 1.0
-paralysis = 1.0
-blind = 1.0
-fear = 1.0
-rage = 1.0
-death = 1.0
-wound = 1.0
-curse = 1.0
-petrify = 1.0
 
 [sub_resource type="Resource" id="Resource_bq0e4"]
 script = ExtResource("2_lltst")
-none = 1.0
-force = 1.0
-fire = 1.0
-ice = 1.0
-lightning = 1.0
-dark = 1.0
-holy = 1.0
 
 [resource]
 script = ExtResource("2_a02pj")
 type = 1
 w_class = 5
-a_class = 0
-a_subtype = 0
-character_locked = false
-characters = Array[String]([])
-replaces_basic_attack = false
-granted_skills = Array[ExtResource("3_s018e")]([])
-innate_states = Array[ExtResource("5_0jq6j")]([])
-max_hp_e = 0
-max_mp_e = 0
 patk_e = 20
-pdef_e = 0
-matk_e = 0
-mdef_e = 0
-aatk_e = 0
-adef_e = 0
-eva_e = 0
 spd_e = -12
 element_resistances = SubResource("Resource_bq0e4")
 ailment_resistances = SubResource("Resource_ic04p")
 c_name = "Knight Lance"
-id = ""
 description = "P.ATK +20, SPD -12"
-usable_in_battle = false
-usable_in_dungeon = false
-consumed_on_use = true
-is_material = false
-value = 0
-icon = ExtResource("1_kj8p6")

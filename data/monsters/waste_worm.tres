@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="EnemyData" load_steps=9 format=3 uid="uid://dh5fc0b73qlgx"]
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://dh5fc0b73qlgx"]
 
 [ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_s08q8"]
 [ext_resource type="Resource" uid="uid://corn247k54p6p" path="res://data/monsters/ai_scripts/waste_worm_script.tres" id="1_yda13"]
@@ -9,15 +9,12 @@
 
 [sub_resource type="Resource" id="Resource_eq2xy"]
 script = ExtResource("2_gnkvn")
-none = 1.0
 bleed = 0.5
-poison = 1.0
 stun = 0.5
 sleep = 0.5
 paralysis = 0.25
 blind = 0.5
 fear = 0.25
-rage = 1.0
 death = 0.0
 wound = 0.5
 curse = 0.0
@@ -25,38 +22,22 @@ petrify = 0.0
 
 [sub_resource type="Resource" id="Resource_nevg3"]
 script = ExtResource("3_v6nr3")
-none = 1.0
-force = 1.0
 fire = 0.5
 ice = 2.0
 lightning = 0.5
-dark = 1.0
-holy = 1.0
 
 [resource]
 script = ExtResource("1_s08q8")
 c_name = "Waste Worm"
-id = ""
 ai_script = ExtResource("1_yda13")
-innate_states = Array[ExtResource("4_r3j1h")]([])
 phylum = 2
 element_resistances = SubResource("Resource_nevg3")
 ailment_resistances = SubResource("Resource_eq2xy")
 level = 31
 max_hp = 3000
-max_mp = 0
 patk = 100
 pdef = 100
 matk = 100
 mdef = 100
-aatk = 0
-adef = 0
-eva = 0
 spd = 1
-xp = 0
-gold = 0
-number_of_drops = 0
-item_drops = Array[String]([])
-drop_rates = Array[int]([])
 sprite = ExtResource("5_2knyn")
-exclude_from_spreadsheet_view = false

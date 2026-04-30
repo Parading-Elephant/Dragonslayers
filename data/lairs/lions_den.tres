@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="LairData" load_steps=20 format=3 uid="uid://b3khdmldy6opl"]
+[gd_resource type="Resource" script_class="LairData" format=3 uid="uid://b3khdmldy6opl"]
 
 [ext_resource type="Resource" uid="uid://b18wh006m5tsy" path="res://data/monsters/lion_regal.tres" id="1_gy50e"]
 [ext_resource type="Script" uid="uid://cupllfpeo2yg4" path="res://data/resource_bases/lair_data.gd" id="1_n7aj0"]
@@ -22,16 +22,11 @@
 [sub_resource type="Resource" id="Resource_kg5qc"]
 script = ExtResource("3_ogbyf")
 enemies = Array[ExtResource("3_wbfkw")]([ExtResource("1_gy50e"), ExtResource("2_rygly")])
-can_flee = false
 enemy_sprite_positions = Array[Vector2]([Vector2(350, 288), Vector2(550, 288)])
-summon_blacklisted = Array[bool]([])
-type = 0
-music_override = ""
 
 [resource]
 script = ExtResource("1_n7aj0")
 is_cleared = null
-background = ExtResource("1_w2p6j")
 formation = SubResource("Resource_kg5qc")
 entry_event = ExtResource("2_2qn1p")
 gold = 3000

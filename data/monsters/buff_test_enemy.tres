@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="EnemyData" load_steps=8 format=3 uid="uid://kb1ncowv2rli"]
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://kb1ncowv2rli"]
 
 [ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_jdvix"]
 [ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="2_cmw3b"]
@@ -8,53 +8,26 @@
 
 [sub_resource type="Resource" id="Resource_npk0p"]
 script = ExtResource("1_jdvix")
-none = 1.0
-bleed = 1.0
-poison = 1.0
-stun = 1.0
-sleep = 1.0
-paralysis = 1.0
-blind = 1.0
-fear = 1.0
-rage = 1.0
-death = 1.0
-wound = 1.0
-curse = 1.0
-petrify = 1.0
 
 [sub_resource type="Resource" id="Resource_7neq4"]
 script = ExtResource("3_aqddt")
-none = 1.0
-force = 1.0
-fire = 1.0
-ice = 1.0
-lightning = 1.0
-dark = 1.0
-holy = 1.0
 
 [resource]
 script = ExtResource("2_cmw3b")
 c_name = "Buff Test"
-id = ""
-innate_states = Array[ExtResource("3_2qbmc")]([])
 phylum = 2
 element_resistances = SubResource("Resource_7neq4")
 ailment_resistances = SubResource("Resource_npk0p")
 level = 3
 max_hp = 999999
-max_mp = 0
 patk = 23
 pdef = 11
 matk = 21
 mdef = 35
 aatk = 12
 adef = 13
-eva = 0
 spd = 30
 xp = 400
 gold = 100
-number_of_drops = 0
-item_drops = Array[String]([])
-drop_rates = Array[int]([])
 sprite = ExtResource("3_m44by")
 exclude_from_spreadsheet_view = true

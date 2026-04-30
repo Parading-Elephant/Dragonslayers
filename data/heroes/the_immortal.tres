@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://celiraktw4juj"]
+
+[ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="1_2fmi8"]
+[ext_resource type="Resource" uid="uid://bhknkombpvwee" path="res://data/items/equipment/empty.tres" id="2_6cwvv"]
+[ext_resource type="Script" uid="uid://dkjeje4pblgiq" path="res://data/resource_bases/hero_data.gd" id="3_4nkm0"]
+[ext_resource type="Resource" uid="uid://d3p60fyolloaj" path="res://data/items/equipment/rags.tres" id="3_6cwvv"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="4_6ulrf"]
+
+[resource]
+script = ExtResource("3_4nkm0")
+c_name = "The Immortal"
+id = "the_immortal"
+level = 40
+initial_level = 40
+share = 15.0
+leave_quote = "I can't say I blame you."
+gender = 1
+blocks_unicorn = true
+equipped_items = Array[ExtResource("1_2fmi8")]([ExtResource("2_6cwvv"), ExtResource("3_6cwvv"), ExtResource("2_6cwvv"), ExtResource("2_6cwvv")])
+metadata/_custom_type_script = "uid://dkjeje4pblgiq"

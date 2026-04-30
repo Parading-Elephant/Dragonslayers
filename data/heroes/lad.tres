@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="HeroData" load_steps=17 format=3 uid="uid://c6e53dq211w2l"]
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://c6e53dq211w2l"]
 
 [ext_resource type="Resource" uid="uid://c3w7xo8hl4l3n" path="res://data/skills/attack.tres" id="1_lkbxe"]
 [ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="2_bg3cm"]
@@ -17,29 +17,9 @@
 
 [sub_resource type="Resource" id="Resource_kxnvp"]
 script = ExtResource("6_vmdhf")
-none = 1.0
-bleed = 1.0
-poison = 1.0
-stun = 1.0
-sleep = 1.0
-paralysis = 1.0
-blind = 1.0
-fear = 1.0
-rage = 1.0
-death = 1.0
-wound = 1.0
-curse = 1.0
-petrify = 1.0
 
 [sub_resource type="Resource" id="Resource_5o3rw"]
 script = ExtResource("7_kye0y")
-none = 1.0
-force = 1.0
-fire = 1.0
-ice = 1.0
-lightning = 1.0
-dark = 1.0
-holy = 1.0
 
 [resource]
 script = ExtResource("2_f76v7")
@@ -47,8 +27,6 @@ c_name = "Lad"
 id = "lad"
 level = 1
 initial_level = 1
-exp_requirements = Array[int]([0, 41, 100, 171, 248, 332, 421, 514, 612, 713, 818, 925, 1036, 1150, 1266, 1385, 1507, 1630, 1756, 1884, 2014, 2146, 2279, 2415, 2553, 2692, 2833, 2975, 3119, 3265, 3412, 3560, 3710, 3862, 4015, 4169, 4324, 4481, 4639, 4799, 4959, 5121, 5284, 5448, 5613, 5780, 5947, 6116, 6286, 6457, 6628, 6801, 6975, 7150, 7326, 7503, 7681, 7859, 8039, 8220, 8401, 8584, 8767, 8952, 9137, 9323, 9510, 9697, 9886, 10075, 10266, 10457, 10649, 10841, 11035, 11229, 11424, 11620, 11816, 12014, 12212, 12411, 12610, 12811, 13012, 13213, 13416, 13619, 13823, 14027, 14233, 14439, 14645, 14852, 15060, 15269, 15478, 15688, 15899, 16110])
-xp = 0
 skill_learn_list = {
 4: ExtResource("6_scx4r"),
 8: ExtResource("7_mjemc")
@@ -65,21 +43,12 @@ weapon_proficiencies = Array[bool]([false, true, false, false, false, true, fals
 armor_proficiencies = Array[bool]([false, true, true, false])
 weapon_proficiencies_as_string = "Clubs, Knives, Spears"
 armor_proficiency_as_string = "Medium"
-has_monster_abilities = false
-gender = 0
-high_damage_variance = false
-hikes_share_after_2_battles = false
-blocks_unicorn = false
 equipped_items = Array[ExtResource("2_bg3cm")]([ExtResource("2_ru6tt"), ExtResource("3_lslxb"), ExtResource("4_bqjkb"), ExtResource("2_hvpox")])
-locked_equipment_slots = Array[bool]([false, false, false, false])
 max_hp_i = 75.0
-max_mp_i = 0.0
 patk_i = 22.0
 pdef_i = 19.0
 matk_i = 8.0
 mdef_i = 3.0
-aatk_i = 0.0
-adef_i = 0.0
 eva_i = 10.0
 spd_i = 31.0
 max_hp_g = 3.75
@@ -88,19 +57,6 @@ patk_g = 1.1
 pdef_g = 0.9
 matk_g = 0.4
 mdef_g = 0.3
-aatk_g = 0.0
-adef_g = 0.0
-eva_g = 0.0
 spd_g = 1.1
-max_hp_m = 0.0
-max_mp_m = 0.0
-patk_m = 0.0
-pdef_m = 0.0
-matk_m = 0.0
-mdef_m = 0.0
-aatk_m = 0.0
-adef_m = 0.0
-eva_m = 0.0
-spd_m = 0.0
 innate_element_resistances = SubResource("Resource_5o3rw")
 innate_ailment_resistances = SubResource("Resource_kxnvp")

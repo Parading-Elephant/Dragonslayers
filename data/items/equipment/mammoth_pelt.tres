@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="EquipmentData" load_steps=9 format=3 uid="uid://c8vuvmrdqwe34"]
+[gd_resource type="Resource" script_class="EquipmentData" format=3 uid="uid://c8vuvmrdqwe34"]
 
 [ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_h5b5n"]
 [ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="1_lkrxi"]
@@ -9,62 +9,22 @@
 
 [sub_resource type="Resource" id="Resource_8l5wy"]
 script = ExtResource("1_h5b5n")
-none = 1.0
-bleed = 1.0
-poison = 1.0
-stun = 1.0
-sleep = 1.0
-paralysis = 1.0
-blind = 1.0
-fear = 1.0
-rage = 1.0
-death = 1.0
-wound = 1.0
-curse = 1.0
-petrify = 1.0
 
 [sub_resource type="Resource" id="Resource_a721w"]
 script = ExtResource("2_86oc7")
-none = 1.0
-force = 1.0
-fire = 1.0
 ice = 0.5
-lightning = 1.0
-dark = 1.0
-holy = 1.0
 
 [resource]
 script = ExtResource("2_5s5dk")
 type = 2
-w_class = 0
 a_class = 1
 a_subtype = 1
-character_locked = false
-characters = Array[String]([])
-replaces_basic_attack = false
-granted_skills = Array[ExtResource("3_fmaib")]([])
-innate_states = Array[ExtResource("5_2xp87")]([])
 max_hp_e = 80
-max_mp_e = 0
-patk_e = 0
-pdef_e = 0
-matk_e = 0
-mdef_e = 0
-aatk_e = 0
-adef_e = 0
-eva_e = 0
 spd_e = -20
 element_resistances = SubResource("Resource_a721w")
 ailment_resistances = SubResource("Resource_8l5wy")
 c_name = "Mammoth Pelt"
-id = ""
 description = "HP +80, SPD -20
 Resist: Ice
 [Medium: Torso]
 The latest in winter fashion."
-usable_in_battle = false
-usable_in_dungeon = false
-consumed_on_use = true
-is_material = false
-value = 0
-icon = ExtResource("1_lkrxi")

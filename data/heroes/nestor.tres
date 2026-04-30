@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="HeroData" load_steps=17 format=3 uid="uid://b3j048vrsc7s4"]
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://b3j048vrsc7s4"]
 
 [ext_resource type="Resource" uid="uid://c3w7xo8hl4l3n" path="res://data/skills/attack.tres" id="1_bqswe"]
 [ext_resource type="Resource" uid="uid://bhknkombpvwee" path="res://data/items/equipment/empty.tres" id="1_v7s7t"]
@@ -17,29 +17,9 @@
 
 [sub_resource type="Resource" id="Resource_uard2"]
 script = ExtResource("3_4nlts")
-none = 1.0
-bleed = 1.0
-poison = 1.0
-stun = 1.0
-sleep = 1.0
-paralysis = 1.0
-blind = 1.0
-fear = 1.0
-rage = 1.0
-death = 1.0
-wound = 1.0
-curse = 1.0
-petrify = 1.0
 
 [sub_resource type="Resource" id="Resource_u3loq"]
 script = ExtResource("4_uk247")
-none = 1.0
-force = 1.0
-fire = 1.0
-ice = 1.0
-lightning = 1.0
-dark = 1.0
-holy = 1.0
 
 [resource]
 script = ExtResource("2_ei01m")
@@ -47,34 +27,24 @@ c_name = "Nestor"
 id = "nestor"
 level = 15
 initial_level = 15
-exp_requirements = Array[int]([0, 41, 100, 171, 248, 332, 421, 514, 612, 713, 818, 925, 1036, 1150, 1266, 1385, 1507, 1630, 1756, 1884, 2014, 2146, 2279, 2415, 2553, 2692, 2833, 2975, 3119, 3265, 3412, 3560, 3710, 3862, 4015, 4169, 4324, 4481, 4639, 4799, 4959, 5121, 5284, 5448, 5613, 5780, 5947, 6116, 6286, 6457, 6628, 6801, 6975, 7150, 7326, 7503, 7681, 7859, 8039, 8220, 8401, 8584, 8767, 8952, 9137, 9323, 9510, 9697, 9886, 10075, 10266, 10457, 10649, 10841, 11035, 11229, 11424, 11620, 11816, 12014, 12212, 12411, 12610, 12811, 13012, 13213, 13416, 13619, 13823, 14027, 14233, 14439, 14645, 14852, 15060, 15269, 15478, 15688, 15899, 16110])
-xp = 0
-skill_learn_list = {}
 portrait = ExtResource("3_nurfq")
 share = 0.25
 loot_quotes = Array[String](["Pah! You call that a monster? The beasties of yesteryear could kill it with a look!	", "Hoo, hah... Bracing!", "This is going to be hell on my knees."])
-leave_quote = "Be you well, boy."
+leave_quote = "Be you well, lad."
 basic_attack = ExtResource("1_bqswe")
 skills = Array[ExtResource("10_7g8vt")]([ExtResource("4_i73yf"), ExtResource("5_witbq"), ExtResource("6_ofihd"), ExtResource("7_2nt1t")])
 weapon_proficiencies = Array[bool]([false, false, true, false, false, false, false, true])
 armor_proficiencies = Array[bool]([false, true, true, true])
 weapon_proficiencies_as_string = "Swords, Axes"
 armor_proficiency_as_string = "Heavy"
-has_monster_abilities = false
 gender = 1
-high_damage_variance = false
-hikes_share_after_2_battles = false
 blocks_unicorn = true
 equipped_items = Array[ExtResource("2_m1ft6")]([ExtResource("2_4f6oo"), ExtResource("3_qumge"), ExtResource("1_v7s7t"), ExtResource("1_v7s7t")])
-locked_equipment_slots = Array[bool]([false, false, false, false])
 max_hp_i = 50.0
 max_mp_i = 20.0
 patk_i = 10.0
 pdef_i = 13.0
-matk_i = 0.0
 mdef_i = 18.0
-aatk_i = 0.0
-adef_i = 0.0
 eva_i = -10.0
 spd_i = 16.0
 max_hp_g = 5.0
@@ -83,19 +53,6 @@ patk_g = 1.0
 pdef_g = 1.0
 matk_g = 0.2
 mdef_g = 1.0
-aatk_g = 0.0
-adef_g = 0.0
-eva_g = 0.0
 spd_g = -0.2
-max_hp_m = 0.0
-max_mp_m = 0.0
-patk_m = 0.0
-pdef_m = 0.0
-matk_m = 0.0
-mdef_m = 0.0
-aatk_m = 0.0
-adef_m = 0.0
-eva_m = 0.0
-spd_m = 0.0
 innate_element_resistances = SubResource("Resource_u3loq")
 innate_ailment_resistances = SubResource("Resource_uard2")

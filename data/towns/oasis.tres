@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="TownData" load_steps=8 format=3 uid="uid://5fxlply20450"]
+[gd_resource type="Resource" script_class="TownData" format=3 uid="uid://5fxlply20450"]
 
 [ext_resource type="Texture2D" uid="uid://d1vvodyecpwq" path="res://img/backgrounds/town.png" id="1_s6djh"]
 [ext_resource type="Script" uid="uid://diojspm6dy7uc" path="res://data/resource_bases/facility_data.gd" id="2_5ogef"]
@@ -10,13 +10,9 @@
 [sub_resource type="Resource" id="Resource_0f6o7"]
 script = ExtResource("4_acbkb")
 c_name = "Exit"
-id = ""
 
 [resource]
 script = ExtResource("2_d7djf")
-background = ExtResource("1_s6djh")
 facilities = Array[ExtResource("2_5ogef")]([ExtResource("2_suri8"), ExtResource("3_own6e"), SubResource("Resource_0f6o7")])
 c_name = "Oasis"
 id = "oasis"
-initially_known = false
-coordinates = Vector2i(0, 0)

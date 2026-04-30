@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="EquipmentData" load_steps=10 format=3 uid="uid://drkcu7aru67ig"]
+[gd_resource type="Resource" script_class="EquipmentData" format=3 uid="uid://drkcu7aru67ig"]
 
 [ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_swmw6"]
 [ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="1_v2b3y"]
@@ -10,62 +10,21 @@
 
 [sub_resource type="Resource" id="Resource_p5tgf"]
 script = ExtResource("1_swmw6")
-none = 1.0
-bleed = 1.0
-poison = 1.0
-stun = 1.0
-sleep = 1.0
-paralysis = 1.0
-blind = 1.0
-fear = 1.0
-rage = 1.0
-death = 1.0
-wound = 1.0
-curse = 1.0
-petrify = 1.0
 
 [sub_resource type="Resource" id="Resource_d4hic"]
 script = ExtResource("1_v2b3y")
-none = 1.0
-force = 1.0
-fire = 1.0
-ice = 1.0
-lightning = 1.0
-dark = 1.0
-holy = 1.0
 
 [resource]
 script = ExtResource("2_xvhwc")
 type = 3
-w_class = 0
-a_class = 0
-a_subtype = 0
-character_locked = false
-characters = Array[String]([])
-replaces_basic_attack = false
 granted_skills = Array[ExtResource("3_0ms8d")]([ExtResource("3_pq3et")])
-innate_states = Array[ExtResource("6_cad7p")]([])
-max_hp_e = 0
-max_mp_e = 0
-patk_e = 0
-pdef_e = 0
-matk_e = 0
 mdef_e = 10
-aatk_e = 0
-adef_e = 0
-eva_e = 0
-spd_e = 0
 element_resistances = SubResource("Resource_d4hic")
 ailment_resistances = SubResource("Resource_p5tgf")
 c_name = "Little Winter"
-id = ""
 description = "M.DEF +10
 Impart: Flurry
 [Accessory]
 Chills air, freezes flesh. Winter in a glass sphere."
-usable_in_battle = false
-usable_in_dungeon = false
 consumed_on_use = false
-is_material = false
-value = 0
 icon = ExtResource("2_o72l7")

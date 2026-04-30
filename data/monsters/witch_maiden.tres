@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="EnemyData" load_steps=9 format=3 uid="uid://cmba86ob15tjj"]
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://cmba86ob15tjj"]
 
 [ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_gul4i"]
 [ext_resource type="Resource" uid="uid://cvhdbwk1tqemb" path="res://data/monsters/ai_scripts/witch_maiden_script.tres" id="1_xif7w"]
@@ -9,7 +9,6 @@
 
 [sub_resource type="Resource" id="Resource_log7c"]
 script = ExtResource("2_njy7j")
-none = 1.0
 bleed = 0.5
 poison = 0.5
 stun = 0.5
@@ -25,10 +24,7 @@ petrify = 0.0
 
 [sub_resource type="Resource" id="Resource_vqh7f"]
 script = ExtResource("3_1hixt")
-none = 1.0
-force = 1.0
 fire = 2.0
-ice = 1.0
 lightning = 0.0
 dark = 0.5
 holy = 2.0
@@ -36,27 +32,15 @@ holy = 2.0
 [resource]
 script = ExtResource("1_gul4i")
 c_name = "Maiden"
-id = ""
 ai_script = ExtResource("1_xif7w")
-innate_states = Array[ExtResource("4_yakq4")]([])
 phylum = 1
 element_resistances = SubResource("Resource_vqh7f")
 ailment_resistances = SubResource("Resource_log7c")
 level = 20
 max_hp = 1200
-max_mp = 0
 patk = 24
 pdef = 30
 matk = 50
 mdef = 40
-aatk = 0
-adef = 0
-eva = 0
 spd = 40
-xp = 0
-gold = 0
-number_of_drops = 0
-item_drops = Array[String]([])
-drop_rates = Array[int]([])
 sprite = ExtResource("2_xtcox")
-exclude_from_spreadsheet_view = false

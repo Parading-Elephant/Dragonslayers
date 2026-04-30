@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="TavernData" load_steps=6 format=3 uid="uid://xpmlb5laj7bb"]
+[gd_resource type="Resource" script_class="TavernData" format=3 uid="uid://xpmlb5laj7bb"]
 
 [ext_resource type="Script" uid="uid://c5qsoeiqce1gs" path="res://data/resource_bases/facilities/tavern_data.gd" id="1_bujwj"]
 [ext_resource type="Script" uid="uid://b4pb7sg5nne1f" path="res://data/resource_bases/facilities/rumor_data.gd" id="1_vdfiq"]
@@ -8,9 +8,6 @@
 [sub_resource type="Resource" id="Resource_orkp0"]
 script = ExtResource("1_vdfiq")
 c_name = "Unicorn"
-type = 0
-cost = 0
-purchased = false
 teaser = "aaaaaaaaaaa	"
 info = "aaaaaaaaaaaaaaaa"
 
@@ -18,7 +15,5 @@ info = "aaaaaaaaaaaaaaaa"
 script = ExtResource("1_bujwj")
 patrons = Array[ExtResource("2_x4e4r")]([ExtResource("2_e0qlm")])
 lair_rumors = Array[ExtResource("1_vdfiq")]([SubResource("Resource_orkp0")])
-monster_rumors = Array[ExtResource("1_vdfiq")]([])
-treasure_rumors = Array[ExtResource("1_vdfiq")]([])
 c_name = "Tourney's End"
 id = "royal_city_tavern"

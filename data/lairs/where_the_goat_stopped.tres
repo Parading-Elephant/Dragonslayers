@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="LairData" load_steps=12 format=3 uid="uid://d1cls8et7jb8y"]
+[gd_resource type="Resource" script_class="LairData" format=3 uid="uid://d1cls8et7jb8y"]
 
 [ext_resource type="Resource" uid="uid://dgp2msblrmg71" path="res://data/monsters/boeotian_serpent.tres" id="1_ig53v"]
 [ext_resource type="Texture2D" uid="uid://1eb1xgau36pu" path="res://img/backgrounds/battle.png" id="1_kuegy"]
@@ -14,16 +14,10 @@
 [sub_resource type="Resource" id="Resource_qieol"]
 script = ExtResource("2_36etw")
 enemies = Array[ExtResource("3_8500u")]([ExtResource("1_ig53v")])
-can_flee = false
-enemy_sprite_positions = Array[Vector2]([Vector2(410, 288)])
-summon_blacklisted = Array[bool]([])
-type = 0
-music_override = ""
 
 [resource]
 script = ExtResource("1_v0ys5")
 is_cleared = null
-background = ExtResource("1_kuegy")
 formation = SubResource("Resource_qieol")
 entry_event = ExtResource("2_2sqnq")
 gold = 2000

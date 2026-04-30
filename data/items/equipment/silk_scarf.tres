@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="EquipmentData" load_steps=7 format=3 uid="uid://ccc0whq0o7pyi"]
+[gd_resource type="Resource" script_class="EquipmentData" format=3 uid="uid://ccc0whq0o7pyi"]
 
 [ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="1_0fjsd"]
 [ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="1_57peh"]
@@ -8,43 +8,15 @@
 
 [sub_resource type="Resource" id="Resource_okv2m"]
 script = ExtResource("1_57peh")
-none = 1.0
-force = 1.0
-fire = 1.0
 ice = 0.5
-lightning = 1.0
-dark = 1.0
-holy = 1.0
 
 [resource]
 script = ExtResource("2_80e3h")
 type = 2
-w_class = 0
 a_class = 1
 a_subtype = 3
-character_locked = false
-characters = Array[String]([])
-replaces_basic_attack = false
-granted_skills = Array[ExtResource("2_vevg8")]([])
-innate_states = Array[ExtResource("4_i8tb7")]([])
-max_hp_e = 0
-max_mp_e = 0
-patk_e = 0
-pdef_e = 0
-matk_e = 0
 mdef_e = 7
-aatk_e = 0
-adef_e = 0
-eva_e = 0
-spd_e = 0
 element_resistances = SubResource("Resource_okv2m")
 c_name = "Silk Scarf"
-id = ""
 description = "M.DEF +7
 Resist: Ice"
-usable_in_battle = false
-usable_in_dungeon = false
-consumed_on_use = true
-is_material = false
-value = 0
-icon = ExtResource("1_0fjsd")

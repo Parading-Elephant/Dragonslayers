@@ -44,6 +44,11 @@ var outgoing_mdmg_mod : float
 var incoming_mdmg_mod : float
 var outgoing_healing_mod : float
 var incoming_healing_mod : float
+
+var patk_mod : float
+var pdef_mod : float
+var matk_mod : float
+var mdef_mod : float
 var spd_mod : float
 var hit_mod : int
 var eva_mod : int
@@ -93,6 +98,11 @@ func _init(d : StateData, has_custom_duration := false, has_custom_intensity := 
 	incoming_pdmg_mod = d.incoming_pdmg_mod
 	outgoing_mdmg_mod = d.outgoing_mdmg_mod
 	incoming_mdmg_mod = d.incoming_mdmg_mod
+	
+	patk_mod = d.patk_mod
+	pdef_mod = d.pdef_mod
+	matk_mod = d.matk_mod
+	mdef_mod = d.mdef_mod
 	spd_mod = d.spd_mod
 	hit_mod = d.hit_mod
 	eva_mod = d.eva_mod

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="EquipmentData" format=3 uid="uid://d3p60fyolloaj"]
+
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_mtvef"]
+[ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="2_7gwt2"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="3_xdkmf"]
+[ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="4_t00yf"]
+
+[resource]
+script = ExtResource("4_t00yf")
+type = 2
+a_class = 1
+a_subtype = 1
+pdef_e = 1
+description = "P.DEF +1"
+metadata/_custom_type_script = "uid://b3pymbe8nl8yo"

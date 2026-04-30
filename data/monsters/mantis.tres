@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="EnemyData" load_steps=9 format=3 uid="uid://b6hi66t81ekib"]
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://b6hi66t81ekib"]
 
 [ext_resource type="Resource" uid="uid://b6v73ca545g7l" path="res://data/monsters/ai_scripts/mantis_script.tres" id="1_7pa4j"]
 [ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_an1kw"]
@@ -9,54 +9,23 @@
 
 [sub_resource type="Resource" id="Resource_uod2g"]
 script = ExtResource("1_an1kw")
-none = 1.0
-bleed = 1.0
-poison = 1.0
-stun = 1.0
-sleep = 1.0
-paralysis = 1.0
-blind = 1.0
-fear = 1.0
-rage = 1.0
-death = 1.0
-wound = 1.0
-curse = 1.0
-petrify = 1.0
 
 [sub_resource type="Resource" id="Resource_owhae"]
 script = ExtResource("2_1s3w5")
-none = 1.0
-force = 1.0
-fire = 1.0
-ice = 1.0
 lightning = 2.0
-dark = 1.0
-holy = 1.0
 
 [resource]
 script = ExtResource("1_b1j5n")
 c_name = "Mantis"
-id = ""
 ai_script = ExtResource("1_7pa4j")
-innate_states = Array[ExtResource("4_a8ntl")]([])
 phylum = 2
 element_resistances = SubResource("Resource_owhae")
 ailment_resistances = SubResource("Resource_uod2g")
 level = 10
 max_hp = 1200
-max_mp = 0
 patk = 50
 pdef = 35
-matk = 0
 mdef = 30
-aatk = 0
-adef = 0
 eva = 5
 spd = 25
-xp = 0
-gold = 0
-number_of_drops = 0
-item_drops = Array[String]([])
-drop_rates = Array[int]([])
 sprite = ExtResource("5_fajhc")
-exclude_from_spreadsheet_view = false

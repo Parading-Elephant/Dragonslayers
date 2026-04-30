@@ -46,6 +46,11 @@ enum Types { NONE, BUFF, DEBUFF, AILMENT }
 @export var incoming_mdmg_mod := 1.0
 @export var spd_mod := 1.0
 
+@export var patk_mod: float = 0
+@export var pdef_mod: float = 0
+@export var matk_mod: float = 0
+@export var mdef_mod: float = 0
+
 @export var hit_mod := 0
 @export var eva_mod := 0
 @export var a_eva_mod := 0

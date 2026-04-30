@@ -922,9 +922,8 @@ func _execute_effect_on_target(u : Combatant, t: Combatant, e: EffectData) -> bo
 			
 			if(e.damage_formula == e.Types.STAT):
 				# calculate base damage
-				print("%s %s %s %s" % [u.patk, u.pdef, u.matk, u.mdef])
-				base_dmg = (e.user_patk_weight * u.patk + e.user_matk_weight * u.matk
-						- e.target_pdef_weight * t.pdef - e.target_mdef_weight * t.mdef)
+				base_dmg = (e.user_patk_weight * u.patk_postmod() + e.user_matk_weight * u.matk_postmod()
+						- e.target_pdef_weight * t.pdef_postmod() - e.target_mdef_weight * t.mdef_postmod())
 
 				# calculate damage multiplier
 				if(e.damage_type == DamageTypes.NONE):
@@ -1064,7 +1063,7 @@ func _execute_effect_on_target(u : Combatant, t: Combatant, e: EffectData) -> bo
 		elif(e.formula_type == e.HealingFormulaTypes.PERCENTILE):
 			base_healing = int(t.max_hp * e.percentile_healing)
 		elif(e.formula_type == e.HealingFormulaTypes.STAT):
-			base_healing = int(u.patk * u.outgoing_pdmg_multiplier() * e.patk_weight + u.matk * e.matk_weight * u.outgoing_mdmg_multiplier() + u.hp * e.current_hp_weight) * random_factor
+			base_healing = int(u.patk_postmod() * u.outgoing_pdmg_multiplier() * e.patk_weight + u.matk_postmod() * e.matk_weight * u.outgoing_mdmg_multiplier() + u.hp * e.current_hp_weight) * random_factor
 		elif(e.formula_type == e.HealingFormulaTypes.DRAIN):
 			base_healing = last_effect_damage
 		
@@ -1136,10 +1135,10 @@ func _execute_effect_on_target(u : Combatant, t: Combatant, e: EffectData) -> bo
 				state_to_add.magnitude = e.flat_magnitude
 			elif e.magnitude_formula == e.MagnitudeFormulas.STAT:
 				if u is HeroCombatant:
-					state_to_add.magnitude = int(u.matk * e.matk_weight * randf_range(damage_variance_low_bound, damage_variance_high_bound))
+					state_to_add.magnitude = int(u.matk_postmod() * e.matk_weight * randf_range(damage_variance_low_bound, damage_variance_high_bound))
 				elif u is EnemyCombatant:
 					# increase if enemy
-					state_to_add.magnitude = int(1.25 * u.matk * e.matk_weight * randf_range(damage_variance_low_bound, damage_variance_high_bound))
+					state_to_add.magnitude = int(1.25 * u.matk_postmod() * e.matk_weight * randf_range(damage_variance_low_bound, damage_variance_high_bound))
 				
 			# remove nonstackable states with same ID
 			var states_to_remove : Array[State] = []

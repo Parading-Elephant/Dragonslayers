@@ -1,19 +1,19 @@
-[gd_scene load_steps=5 format=3 uid="uid://da0i7shcl7hyr"]
+[gd_scene format=3 uid="uid://da0i7shcl7hyr"]
 
 [ext_resource type="Script" uid="uid://c46p4jkekfrff" path="res://main.gd" id="1_1bvp3"]
 [ext_resource type="Script" uid="uid://d35o7d0cxtmjm" path="res://game.gd" id="2_lquwl"]
 [ext_resource type="PackedScene" uid="uid://bbwehlx2o3sfi" path="res://opening.tscn" id="3_7mycd"]
 [ext_resource type="PackedScene" uid="uid://bttylotvbr7p1" path="res://main_menu.tscn" id="4_272bh"]
 
-[node name="Main" type="Node"]
+[node name="Main" type="Node" unique_id=2090515418]
 script = ExtResource("1_1bvp3")
 
-[node name="Game" type="Node" parent="."]
+[node name="Game" type="Node" parent="." unique_id=348253523]
 script = ExtResource("2_lquwl")
 
-[node name="Opening" parent="." instance=ExtResource("3_7mycd")]
+[node name="Opening" parent="." unique_id=239733463 instance=ExtResource("3_7mycd")]
 
-[node name="MainMenu" parent="." instance=ExtResource("4_272bh")]
+[node name="MainMenu" parent="." unique_id=673298634 instance=ExtResource("4_272bh")]
 visible = false
 
 [connection signal="finished" from="Opening" to="." method="_on_opening_finished"]

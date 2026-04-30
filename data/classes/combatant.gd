@@ -29,6 +29,35 @@ var adef : int
 var spd : int
 var eva : int
 
+#modified stats
+func patk_postmod() -> int:
+	var result = patk
+	for state: State in States:
+		if state.modifies_stats:
+			result += patk * state.patk_mod
+	return result
+
+func pdef_postmod() -> int:
+	var result = pdef
+	for state: State in States:
+		if state.modifies_stats:
+			result += pdef * state.pdef_mod
+	return result
+
+func matk_postmod() -> int:
+	var result = matk
+	for state: State in States:
+		if state.modifies_stats:
+			result += matk * state.matk_mod
+	return result
+
+func mdef_postmod() -> int:
+	var result = mdef
+	for state: State in States:
+		if state.modifies_stats:
+			result += mdef * state.mdef_mod
+	return result
+
 #skills
 var basic_attack : SkillData
 var skills : Array[SkillData]

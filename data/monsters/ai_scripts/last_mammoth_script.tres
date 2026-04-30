@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="AIScript" load_steps=16 format=3 uid="uid://dl6yiphxri4wh"]
+[gd_resource type="Resource" script_class="AIScript" format=3 uid="uid://dl6yiphxri4wh"]
 
 [ext_resource type="Script" uid="uid://c7pn0ftabih21" path="res://data/resource_bases/ai_script.gd" id="1_x5lrm"]
 [ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="2_agf2l"]
@@ -12,25 +12,20 @@
 [sub_resource type="Resource" id="Resource_1neeg"]
 script = ExtResource("2_t178v")
 skill = ExtResource("3_sxw7e")
-weight = 1.0
 targeting_algorithm = "target_random_enemy"
 
 [sub_resource type="Resource" id="Resource_hnp1w"]
 script = ExtResource("2_t178v")
 skill = ExtResource("4_mg3d0")
-weight = 1.0
 targeting_algorithm = "target_random_enemy"
 
 [sub_resource type="Resource" id="Resource_1uwgm"]
 script = ExtResource("5_d7n3x")
 options = Array[ExtResource("2_t178v")]([SubResource("Resource_1neeg"), SubResource("Resource_hnp1w")])
-skills = Array[ExtResource("2_agf2l")]([])
-weights = Array[int]([])
 
 [sub_resource type="Resource" id="Resource_m48g0"]
 script = ExtResource("2_t178v")
 skill = ExtResource("6_i7soj")
-weight = 1.0
 targeting_algorithm = "target_random_enemy"
 
 [sub_resource type="Resource" id="Resource_6bqhw"]
@@ -42,14 +37,10 @@ targeting_algorithm = "target_self"
 [sub_resource type="Resource" id="Resource_3t1dx"]
 script = ExtResource("5_d7n3x")
 options = Array[ExtResource("2_t178v")]([SubResource("Resource_m48g0"), SubResource("Resource_6bqhw")])
-skills = Array[ExtResource("2_agf2l")]([])
-weights = Array[int]([])
 
 [sub_resource type="Resource" id="Resource_3gh0u"]
 script = ExtResource("5_d7n3x")
 options = Array[ExtResource("2_t178v")]([SubResource("Resource_1neeg"), SubResource("Resource_hnp1w")])
-skills = Array[ExtResource("2_agf2l")]([])
-weights = Array[int]([])
 
 [resource]
 script = ExtResource("1_x5lrm")

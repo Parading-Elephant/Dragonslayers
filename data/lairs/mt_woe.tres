@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="LairData" load_steps=9 format=3 uid="uid://cvuxi4cgwqt7j"]
+[gd_resource type="Resource" script_class="LairData" format=3 uid="uid://cvuxi4cgwqt7j"]
 
 [ext_resource type="Texture2D" uid="uid://1eb1xgau36pu" path="res://img/backgrounds/battle.png" id="1_c44kc"]
 [ext_resource type="Script" uid="uid://cupllfpeo2yg4" path="res://data/resource_bases/lair_data.gd" id="2_5k806"]
@@ -11,16 +11,10 @@
 [sub_resource type="Resource" id="Resource_p6xx3"]
 script = ExtResource("3_w5jhi")
 enemies = Array[ExtResource("3_8o1ix")]([ExtResource("2_d25on")])
-can_flee = false
-enemy_sprite_positions = Array[Vector2]([Vector2(410, 288)])
-summon_blacklisted = Array[bool]([])
-type = 0
-music_override = ""
 
 [resource]
 script = ExtResource("2_5k806")
 is_cleared = true
-background = ExtResource("1_c44kc")
 formation = SubResource("Resource_p6xx3")
 entry_event = ExtResource("2_r5l55")
 gold = 2000

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="WorkshopData" load_steps=14 format=3 uid="uid://c2mc7eke4dbe3"]
+[gd_resource type="Resource" script_class="WorkshopData" format=3 uid="uid://c2mc7eke4dbe3"]
 
 [ext_resource type="Script" uid="uid://dmwpwnq0c1njp" path="res://data/resource_bases/facilities/workshop_data.gd" id="1_0o1gu"]
 [ext_resource type="Resource" uid="uid://hwpspuxnwuau" path="res://data/items/consumables/silk.tres" id="1_jxuys"]

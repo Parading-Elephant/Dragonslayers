@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="TownData" load_steps=9 format=3 uid="uid://bmerv18od3oq7"]
+[gd_resource type="Resource" script_class="TownData" format=3 uid="uid://bmerv18od3oq7"]
 
 [ext_resource type="Texture2D" uid="uid://d1vvodyecpwq" path="res://img/backgrounds/town.png" id="1_c8idr"]
 [ext_resource type="Resource" uid="uid://xpmlb5laj7bb" path="res://data/towns/taverns/royal_city_tavern.tres" id="2_1ox2g"]
@@ -11,13 +11,9 @@
 [sub_resource type="Resource" id="Resource_7m71n"]
 script = ExtResource("4_4wymo")
 c_name = "Exit"
-id = ""
 
 [resource]
 script = ExtResource("2_s6dbh")
-background = ExtResource("1_c8idr")
 facilities = Array[ExtResource("2_4vayx")]([ExtResource("3_k15nl"), ExtResource("2_1ox2g"), ExtResource("4_vhqyi"), SubResource("Resource_7m71n")])
 c_name = "Royal Capital"
 id = "royal_capital"
-initially_known = false
-coordinates = Vector2i(0, 0)

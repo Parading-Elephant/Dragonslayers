@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="EnemyData" load_steps=7 format=3 uid="uid://db1lbclvwh45q"]
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://db1lbclvwh45q"]
 
 [ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_1r8uj"]
 [ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_njqiy"]
@@ -7,52 +7,12 @@
 
 [sub_resource type="Resource" id="Resource_x5m2h"]
 script = ExtResource("1_njqiy")
-none = 1.0
-bleed = 1.0
-poison = 1.0
-stun = 1.0
-sleep = 1.0
-paralysis = 1.0
-blind = 1.0
-fear = 1.0
-rage = 1.0
-death = 1.0
-wound = 1.0
-curse = 1.0
-petrify = 1.0
 
 [sub_resource type="Resource" id="Resource_yr164"]
 script = ExtResource("2_4f7n8")
-none = 1.0
-force = 1.0
-fire = 1.0
-ice = 1.0
-lightning = 1.0
-dark = 1.0
-holy = 1.0
 
 [resource]
 script = ExtResource("1_1r8uj")
-c_name = ""
-id = ""
-innate_states = Array[ExtResource("3_7vhcu")]([])
 phylum = 3
 element_resistances = SubResource("Resource_yr164")
 ailment_resistances = SubResource("Resource_x5m2h")
-level = 0
-max_hp = 0
-max_mp = 0
-patk = 0
-pdef = 0
-matk = 0
-mdef = 0
-aatk = 0
-adef = 0
-eva = 0
-spd = 0
-xp = 0
-gold = 0
-number_of_drops = 0
-item_drops = Array[String]([])
-drop_rates = Array[int]([])
-exclude_from_spreadsheet_view = false

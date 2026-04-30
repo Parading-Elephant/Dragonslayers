@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="LairData" load_steps=10 format=3 uid="uid://caf4vgl54jyst"]
+[gd_resource type="Resource" script_class="LairData" format=3 uid="uid://caf4vgl54jyst"]
 
 [ext_resource type="Texture2D" uid="uid://1eb1xgau36pu" path="res://img/backgrounds/battle.png" id="1_wno31"]
 [ext_resource type="Resource" uid="uid://k7m0ws5wp7vb" path="res://data/monsters/troll.tres" id="2_e643o"]
@@ -12,16 +12,10 @@
 [sub_resource type="Resource" id="Resource_qcoqm"]
 script = ExtResource("3_iewxm")
 enemies = Array[ExtResource("2_nnx5s")]([ExtResource("2_e643o")])
-can_flee = false
-enemy_sprite_positions = Array[Vector2]([Vector2(410, 288)])
-summon_blacklisted = Array[bool]([])
-type = 0
-music_override = ""
 
 [resource]
 script = ExtResource("2_tf0ij")
 is_cleared = null
-background = ExtResource("1_wno31")
 formation = SubResource("Resource_qcoqm")
 gold = 3000
 fame = 200

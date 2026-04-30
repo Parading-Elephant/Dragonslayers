@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="EquipmentData" load_steps=9 format=3 uid="uid://bqohpwhbid5ht"]
+[gd_resource type="Resource" script_class="EquipmentData" format=3 uid="uid://bqohpwhbid5ht"]
 
 [ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="1_7isp3"]
 [ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_ieqem"]
@@ -9,60 +9,19 @@
 
 [sub_resource type="Resource" id="Resource_2hv84"]
 script = ExtResource("1_ieqem")
-none = 1.0
-bleed = 1.0
-poison = 1.0
-stun = 1.0
-sleep = 1.0
-paralysis = 1.0
-blind = 1.0
-fear = 1.0
-rage = 1.0
-death = 1.0
-wound = 1.0
-curse = 1.0
-petrify = 1.0
 
 [sub_resource type="Resource" id="Resource_dc5k4"]
 script = ExtResource("2_t4mid")
-none = 1.0
-force = 1.0
-fire = 1.0
-ice = 1.0
-lightning = 1.0
-dark = 1.0
-holy = 1.0
 
 [resource]
 script = ExtResource("1_7isp3")
 type = 2
-w_class = 0
 a_class = 3
 a_subtype = 1
-character_locked = false
-characters = Array[String]([])
-replaces_basic_attack = false
-granted_skills = Array[ExtResource("3_g8l1l")]([])
-innate_states = Array[ExtResource("5_n5ijb")]([])
-max_hp_e = 0
-max_mp_e = 0
-patk_e = 0
 pdef_e = 12
-matk_e = 0
-mdef_e = 0
-aatk_e = 0
-adef_e = 0
-eva_e = 0
 spd_e = -5
 element_resistances = SubResource("Resource_dc5k4")
 ailment_resistances = SubResource("Resource_2hv84")
 c_name = "Breastplate"
-id = ""
 description = "P.DEF +12, SPD -5
 [Heavy: Torso]"
-usable_in_battle = false
-usable_in_dungeon = false
-consumed_on_use = true
-is_material = false
-value = 0
-icon = ExtResource("1_uus0d")

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="EnemyData" load_steps=13 format=3 uid="uid://dqxudv4yjbrc7"]
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://dqxudv4yjbrc7"]
 
 [ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_7648o"]
 [ext_resource type="Script" uid="uid://c7pn0ftabih21" path="res://data/resource_bases/ai_script.gd" id="1_b8uuv"]
@@ -12,70 +12,28 @@
 
 [sub_resource type="Resource" id="Resource_10esn"]
 script = ExtResource("1_b8uuv")
-action_count = 1
 skills = Array[ExtResource("2_0kphj")]([ExtResource("2_1pcjs")])
-skills_alt = Array[ExtResource("2_0kphj")]([])
-skills_2D = Array[ExtResource("4_mwowf")]([])
-skills_2D_alt = Array[ExtResource("4_mwowf")]([])
-random_reroll_rate = 1.0
-post_loop_index = 0
 func_name = "z_cockatrice"
-func2_name = "random"
-extra_action_at_round_end = false
-round_end_func_name = ""
-death_action_func = ""
-targeting_algorithm = "none"
 
 [sub_resource type="Resource" id="Resource_eewpn"]
 script = ExtResource("3_jba48")
-none = 1.0
-bleed = 1.0
-poison = 1.0
-stun = 1.0
-sleep = 1.0
-paralysis = 1.0
-blind = 1.0
-fear = 1.0
-rage = 1.0
-death = 1.0
-wound = 1.0
-curse = 1.0
-petrify = 1.0
 
 [sub_resource type="Resource" id="Resource_p0cy0"]
 script = ExtResource("4_cni2g")
-none = 1.0
-force = 1.0
-fire = 1.0
-ice = 1.0
-lightning = 1.0
-dark = 1.0
-holy = 1.0
 
 [resource]
 script = ExtResource("1_7648o")
 c_name = "Cockatrice"
 id = "cockatrice"
 ai_script = SubResource("Resource_10esn")
-innate_states = Array[ExtResource("7_2apvp")]([])
 phylum = 2
 element_resistances = SubResource("Resource_p0cy0")
 ailment_resistances = SubResource("Resource_eewpn")
 level = 10
 max_hp = 400
-max_mp = 0
 patk = 40
 pdef = 25
 matk = 40
 mdef = 25
-aatk = 0
-adef = 0
-eva = 0
 spd = 25
-xp = 0
-gold = 0
-number_of_drops = 0
-item_drops = Array[String]([])
-drop_rates = Array[int]([])
 sprite = ExtResource("6_5ve1s")
-exclude_from_spreadsheet_view = false

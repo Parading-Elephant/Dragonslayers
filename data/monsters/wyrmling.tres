@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="EnemyData" load_steps=9 format=3 uid="uid://w1d32jbleloy"]
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://w1d32jbleloy"]
 
 [ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_bganm"]
 [ext_resource type="Resource" uid="uid://cw2l1csmnqaxn" path="res://data/monsters/ai_scripts/wyrmling_script.tres" id="1_bktap"]
@@ -9,54 +9,28 @@
 
 [sub_resource type="Resource" id="Resource_wyo1h"]
 script = ExtResource("1_vjur6")
-none = 1.0
-bleed = 1.0
-poison = 1.0
 stun = 0.5
-sleep = 1.0
 paralysis = 0.5
-blind = 1.0
 fear = 2.0
-rage = 1.0
 death = 0.0
-wound = 1.0
-curse = 1.0
-petrify = 1.0
 
 [sub_resource type="Resource" id="Resource_5frfw"]
 script = ExtResource("2_aoq0w")
-none = 1.0
-force = 1.0
 fire = 0.5
 ice = 2.0
-lightning = 1.0
-dark = 1.0
-holy = 1.0
 
 [resource]
 script = ExtResource("1_bganm")
 c_name = "Wyrmling"
-id = ""
 ai_script = ExtResource("1_bktap")
-innate_states = Array[ExtResource("4_raakf")]([])
 phylum = 1
 element_resistances = SubResource("Resource_5frfw")
 ailment_resistances = SubResource("Resource_wyo1h")
 level = 10
 max_hp = 1500
-max_mp = 0
 patk = 40
 pdef = 30
 matk = 35
 mdef = 30
-aatk = 0
-adef = 0
-eva = 0
 spd = 20
-xp = 0
-gold = 0
-number_of_drops = 0
-item_drops = Array[String]([])
-drop_rates = Array[int]([])
 sprite = ExtResource("5_bqimg")
-exclude_from_spreadsheet_view = false

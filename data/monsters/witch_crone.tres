@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="EnemyData" load_steps=9 format=3 uid="uid://cek13sr1xpxtr"]
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://cek13sr1xpxtr"]
 
 [ext_resource type="Script" uid="uid://1dx27u0nr7bc" path="res://data/resource_bases/enemy_data.gd" id="1_af6o2"]
 [ext_resource type="Resource" uid="uid://bwj05epyxxii0" path="res://data/monsters/ai_scripts/witch_crone_script.tres" id="1_p0ryg"]
@@ -9,10 +9,8 @@
 
 [sub_resource type="Resource" id="Resource_slt25"]
 script = ExtResource("2_nye2v")
-none = 1.0
 bleed = 1.5
 poison = 1.5
-stun = 1.0
 sleep = 2.0
 paralysis = 0.8
 blind = 2.0
@@ -25,9 +23,6 @@ petrify = 0.0
 
 [sub_resource type="Resource" id="Resource_7rwdo"]
 script = ExtResource("3_phj28")
-none = 1.0
-force = 1.0
-fire = 1.0
 ice = 0.0
 lightning = 2.0
 dark = 0.0
@@ -36,27 +31,14 @@ holy = 2.0
 [resource]
 script = ExtResource("1_af6o2")
 c_name = "Crone"
-id = ""
 ai_script = ExtResource("1_p0ryg")
-innate_states = Array[ExtResource("4_vflc6")]([])
-phylum = 0
 element_resistances = SubResource("Resource_7rwdo")
 ailment_resistances = SubResource("Resource_slt25")
-level = 0
 max_hp = 1000
-max_mp = 0
 patk = 10
 pdef = 30
 matk = 60
 mdef = 60
-aatk = 0
-adef = 0
 eva = -10
 spd = 15
-xp = 0
-gold = 0
-number_of_drops = 0
-item_drops = Array[String]([])
-drop_rates = Array[int]([])
 sprite = ExtResource("2_d3a31")
-exclude_from_spreadsheet_view = false

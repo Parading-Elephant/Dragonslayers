@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="LairData" load_steps=9 format=3 uid="uid://b8u5ny6lfcolp"]
+[gd_resource type="Resource" script_class="LairData" format=3 uid="uid://b8u5ny6lfcolp"]
 
 [ext_resource type="Texture2D" uid="uid://1eb1xgau36pu" path="res://img/backgrounds/battle.png" id="1_yiryf"]
 [ext_resource type="Script" uid="uid://cupllfpeo2yg4" path="res://data/resource_bases/lair_data.gd" id="2_13qv7"]
@@ -11,26 +11,7 @@
 [sub_resource type="Resource" id="Resource_36kbq"]
 script = ExtResource("3_j7rt4")
 enemies = Array[ExtResource("2_e5543")]([ExtResource("2_tolvf")])
-can_flee = false
-enemy_sprite_positions = Array[Vector2]([Vector2(410, 288)])
-summon_blacklisted = Array[bool]([])
-type = 0
-music_override = ""
 
 [resource]
 script = ExtResource("2_13qv7")
-is_cleared = false
-background = ExtResource("1_yiryf")
 formation = SubResource("Resource_36kbq")
-gold = 0
-fame = 0
-xp = 0
-items = Array[ExtResource("5_66lgs")]([])
-has_skill = true
-absorb_penalty_stat = 0
-absorb_penalty_value = 0
-locations_unlocked = Array[ExtResource("6_q47jc")]([])
-c_name = ""
-id = ""
-initially_known = false
-coordinates = Vector2i(0, 0)
