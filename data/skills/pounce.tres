@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://b7dhwvri2trqb"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://b7dhwvri2trqb"]
 
 [ext_resource type="Resource" uid="uid://bfb6j67k1djkk" path="res://data/effects/pounce0.tres" id="1_jlnw0"]
 [ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_wh6ic"]
@@ -9,23 +9,11 @@
 [resource]
 script = ExtResource("1_wh6ic")
 c_name = "Pounce"
-id = ""
+id = "pounce"
 description = "(One) Damage + Stun"
-is_basic_attack = false
-icon = ExtResource("4_yu4g3")
-ignores_cant_act = false
-cost_type = 0
 cost_value = 8
-required_state = ""
 speed_multiplier = 1.5
-priority = 0
-targeting_type = 0
 effects = Array[ExtResource("1_xh80k")]([ExtResource("1_jlnw0"), ExtResource("2_ldleu")])
-can_target_dead = false
 skips_effects_on_miss = true
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
 element = 1
 damage_type = 1
-notes = ""
-music_override = ""

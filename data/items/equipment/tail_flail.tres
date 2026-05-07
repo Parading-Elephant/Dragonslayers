@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="EquipmentData" load_steps=11 format=3 uid="uid://psy8qnubffii"]
+[gd_resource type="Resource" script_class="EquipmentData" format=3 uid="uid://psy8qnubffii"]
 
 [ext_resource type="Texture2D" uid="uid://c4m8wxmqpkn8y" path="res://img/icons/sword_icon.png" id="1_0hbwd"]
 [ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="1_1blsx"]
@@ -11,62 +11,21 @@
 
 [sub_resource type="Resource" id="Resource_sdqm6"]
 script = ExtResource("1_1blsx")
-none = 1.0
-bleed = 1.0
-poison = 1.0
-stun = 1.0
-sleep = 1.0
-paralysis = 1.0
-blind = 1.0
-fear = 1.0
-rage = 1.0
-death = 1.0
-wound = 1.0
-curse = 1.0
-petrify = 1.0
 
 [sub_resource type="Resource" id="Resource_gmwjc"]
 script = ExtResource("3_quhug")
-none = 1.0
-force = 1.0
-fire = 1.0
-ice = 1.0
-lightning = 1.0
-dark = 1.0
-holy = 1.0
 
 [resource]
 script = ExtResource("2_ljnhf")
 type = 1
 w_class = 3
-a_class = 0
-a_subtype = 0
-character_locked = false
-characters = Array[String]([])
 replaces_basic_attack = true
 custom_basic_attack = ExtResource("1_hak3c")
 granted_skills = Array[ExtResource("4_7hl85")]([ExtResource("2_i8q42")])
-innate_states = Array[ExtResource("7_tnnii")]([])
-max_hp_e = 0
-max_mp_e = 0
 patk_e = 16
-pdef_e = 0
-matk_e = 0
-mdef_e = 0
-aatk_e = 0
-adef_e = 0
-eva_e = 0
-spd_e = 0
 element_resistances = SubResource("Resource_gmwjc")
 ailment_resistances = SubResource("Resource_sdqm6")
 c_name = "Tail Flail"
-id = ""
 description = "P.ATK +16
 Add: Bleed
 Impart: Spike Rain"
-usable_in_battle = false
-usable_in_dungeon = false
-consumed_on_use = true
-is_material = false
-value = 0
-icon = ExtResource("1_0hbwd")

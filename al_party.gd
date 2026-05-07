@@ -24,14 +24,15 @@ var character_dictionary : Dictionary = {}
 var patron_dictionary : Dictionary = {"joe" : preload("res://data/towns/patrons/joe_p.tres"), "lad" : preload("res://data/towns/patrons/lad_p.tres"), "werdna" : preload("res://data/towns/patrons/werdna_p.tres"), "dee" : preload("res://data/towns/patrons/dee_p.tres"),
 	"eleanor" : preload("res://data/towns/patrons/eleanor_p.tres"), "fahrenheit" : preload("res://data/towns/patrons/fahrenheit_p.tres"), "fighter1" : preload("res://data/towns/patrons/fighter1_p.tres"), "nestor" : preload("res://data/towns/patrons/nestor_p.tres"),
 	"player" : preload("res://data/towns/patrons/player_p.tres"), "edward" : preload("res://data/towns/patrons/edward_p.tres"), "chef" : preload("res://data/towns/patrons/chef_p.tres"), "bronte" : preload("res://data/towns/patrons/bronte_p.tres"),
-	"black_knight" : preload("res://data/towns/patrons/black_knight_p.tres"), "rip_van_winkle" : preload("res://data/towns/patrons/rip_van_winkle_p.tres"), "ray" : preload("res://data/towns/patrons/ray_p.tres"), "pierre" : preload("res://data/towns/patrons/pierre_p.tres")}
+	"black_knight" : preload("res://data/towns/patrons/black_knight_p.tres"), "rip_van_winkle" : preload("res://data/towns/patrons/rip_van_winkle_p.tres"), "ray" : preload("res://data/towns/patrons/ray_p.tres"), "pierre" : preload("res://data/towns/patrons/pierre_p.tres"),
+	"the_immortal" : preload("res://data/towns/patrons/the_immortal_p.tres")}
 var patron_met : Dictionary = {}
 # patron.id : tavern.id
 var patron_locations : Dictionary = {"joe" : "test_tavern_1", "lad" : "test_tavern_1", 
 	"werdna" : "null", "dee" : "town_2_tavern", "eleanor" : "royal_city_tavern", "fighter1" : "town_2_tavern", "fahrenheit" : "town_2_tavern", 
 	"nestor" : "test_tavern_1", "chef" : "town_2_tavern", "edward" : "royal_city_tavern", "bronte" : "royal_city_tavern", 
 	"black_knight" : "town_4_tavern", "rip_van_winkle" : "town_4_tavern", "ray" : "royal_city_tavern", 
-	"pierre" : "oasis_tavern", "player" : "nowhere"}
+	"pierre" : "oasis_tavern", "player" : "nowhere", "the_immortal_p" : "nowhere"}
 # lair.id : bool
 var location_dictionary : Dictionary = {"lions_den": preload("res://data/lairs/lions_den.tres"), "test_lair_ogre" : preload("res://data/lairs/test_lair_ogre.tres"), "pleistocene_vestige" : preload("res://data/lairs/pleistocene_vestige.tres"), 
 	"where_the_goat_stopped" : preload("res://data/lairs/where_the_goat_stopped.tres"), "test_town_1" : preload("res://data/towns/test_town_1.tres"), "test_lair" : preload("res://data/lairs/test_lair.tres"), "nameless_ruin" : preload("res://data/lairs/nameless_ruin.tres"),
@@ -53,6 +54,7 @@ var currently_traveling : bool = false
 var queued_event : EventData
 var selected_location : String
 var last_location : String
+var event_flags: EventFlags = EventFlags.new()
 
 # IDK
 var fame : int = 0
@@ -61,6 +63,8 @@ var lairs_cleared : int = 0
 var empty_item = preload("res://data/items/equipment/empty.tres")
 var skill_dictionary : Dictionary = {}
 
+var main
+
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	for save_dir in save_dirs:
@@ -68,7 +72,7 @@ func _ready():
 		DirAccess.make_dir_absolute("user://%s/heroes" % save_dir)
 		DirAccess.make_dir_absolute("user://%s/shops" % save_dir)
 	
-	initialize_file()
+	#initialize_file()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta):
@@ -100,7 +104,7 @@ func new_game():
 	open_map_screen()
 
 func save_game(save_dir : String):
-	EventFlags.save_game(save_dir)
+	event_flags.save_game(save_dir)
 	
 	var new_save = GameSave.new()
 	new_save.gold = party_data.gold
@@ -129,7 +133,7 @@ func save_game(save_dir : String):
 
 func load_game(save_dir : String):
 	var save : GameSave = load("user://%s/save.tres" % save_dir)
-	EventFlags.load_game(save_dir)
+	event_flags.load_game(save_dir)
 	
 	party_data.gold = save.gold
 	fame = save.fame
@@ -163,10 +167,10 @@ func load_game(save_dir : String):
 				lair_clear_statuses.merge({key : false})
 	
 	# set Nestor's profs based on OldWarriorStatus event flag
-	if EventFlags.nestor_stage >= 1:
+	if event_flags.nestor_stage >= 1:
 		# disable axe prof
 		character_dictionary["nestor"].weapon_proficiencies[7] = false
-	if EventFlags.nestor_stage >= 2:
+	if event_flags.nestor_stage >= 2:
 		# disable heavy prof
 		character_dictionary["nestor"].armor_proficiencies[3] = false
 	
@@ -212,7 +216,7 @@ func load_shop(sv : ShopSave):
 	sh.purchase_counts = sv.purchase_counts
 
 func initialize_file():
-	EventFlags.initialize()
+	event_flags.initialize()
 	# build skill dictionary
 	var skilldata_dir = DirAccess.open("res://data/skills/")
 	
@@ -222,8 +226,13 @@ func initialize_file():
 		if file_name.ends_with(".tres"):
 			print("Found file: %s" % file_name)
 			var current_skill = ResourceLoader.load("res://data/skills/%s" % file_name)
-			current_skill.id = file_name.replace(".tres", "")
-			skill_dictionary.merge({current_skill.id : current_skill})
+			#current_skill.id = file_name.replace(".tres", "") # horrible hack, gone now
+			if !current_skill.id || current_skill.id == "":
+				printerr("Skill has no id!")
+			elif skill_dictionary.has(current_skill.id):
+				printerr("Dictionary already has skill id '%s'" % current_skill.id)
+			else:
+				skill_dictionary.merge({current_skill.id : current_skill})
 		
 		file_name = skilldata_dir.get_next()
 	
@@ -269,7 +278,7 @@ func initialize_file():
 	lairs_cleared = 0
 	party_data.gold = initial_gold
 	
-	# map shit
+	# map stuff
 	selected_location = "test_town_1"
 	last_location = "test_town_1"
 
@@ -279,7 +288,7 @@ func load_location(location : Location):
 			lair_to_load = location.location_data
 			encounter_formation = lair_to_load.formation
 			queued_event = lair_to_load.entry_event
-			EventFlags.next_event = queued_event
+			event_flags.next_event = queued_event
 			Transition.fade_to_color(Color.WHITE)
 			await Transition.fade_complete
 			get_tree().change_scene_to_file("res://event.tscn")
@@ -300,7 +309,8 @@ func on_battle_end(outcome : BattleScreen.BattleOutcomes, formation : FormationD
 		# TODO: game over
 		Transition.fade_to_color(Color.RED)
 		await Transition.fade_complete
-		get_tree().change_scene_to_file("res://game_over.tscn")
+		#get_tree().change_scene_to_file("res://game_over.tscn")
+		main.show_game_over()
 	elif(outcome == BattleScreen.BattleOutcomes.ESCAPE):
 		open_map_screen()
 	elif(outcome == BattleScreen.BattleOutcomes.VICTORY):
@@ -321,12 +331,12 @@ func on_looting_end():
 	# if lair has skill, trigger flesh scene
 	if lair_to_load.has_skill:
 		queued_event = preload("res://data/events/flesh.tres")
-		EventFlags.next_event = queued_event
+		event_flags.next_event = queued_event
 		open_event_screen()
 	# otherwise, skip to the map
 	else:
 		queued_event = preload("res://data/events/flesh_fake.tres")
-		EventFlags.next_event = queued_event
+		event_flags.next_event = queued_event
 		open_event_screen()
 		#open_map_screen()
 

@@ -5,10 +5,10 @@ class_name EventSave
 @export var nestor_stage : EventFlags.NestorStages
 @export var event_occurred_dict : String
 
-func _init():
-	joe_stage = EventFlags.joe_stage
-	nestor_stage = EventFlags.joe_stage
-	event_occurred_dict = var_to_str(EventFlags.event_occurred_dict)
+func _init(_joe_stage: EventFlags.JoeStages, _nestor_stage:EventFlags.NestorStages, _event_occurred_dict: Dictionary):
+	joe_stage = _joe_stage
+	nestor_stage = _nestor_stage
+	event_occurred_dict = var_to_str(_event_occurred_dict)
 
 static func save_game_path(save_subdir):
 	return "user://%s/event_save.tres" % save_subdir

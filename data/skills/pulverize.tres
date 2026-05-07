@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://bdw7jnneb2cbk"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://bdw7jnneb2cbk"]
 
 [ext_resource type="Resource" uid="uid://cikhpq3vpv3h" path="res://data/effects/pulverize0.tres" id="1_0t0gj"]
 [ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_cy2h6"]
@@ -9,24 +9,10 @@
 [resource]
 script = ExtResource("2_ulxmy")
 c_name = "Pulverize"
-id = ""
+id = "pulverize"
 description = "[Foe/One] Heavy physical damage + P.ATK-
 [HIT: 90%/--%]"
-is_basic_attack = false
 icon = ExtResource("3_vhxvi")
-ignores_cant_act = false
-cost_type = 0
 cost_value = 12
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
-targeting_type = 0
 effects = Array[ExtResource("1_cy2h6")]([ExtResource("1_0t0gj"), ExtResource("2_dffo1")])
-can_target_dead = false
 skips_effects_on_miss = true
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

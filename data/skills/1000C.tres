@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://cj5kc0ocyol53"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://cj5kc0ocyol53"]
 
 [ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_1w67i"]
 [ext_resource type="Resource" uid="uid://btl1cy3d1q1ij" path="res://data/effects/1000C0.tres" id="1_b02n0"]
@@ -8,24 +8,12 @@
 [resource]
 script = ExtResource("3_3qd1k")
 c_name = "1000°C"
-id = ""
-description = "(All Enemies) Fire damage
+id = "1000C"
+description = "(All Enemies) Massive fire damage
 [HIT: 110%]"
-is_basic_attack = false
 icon = ExtResource("2_ney0c")
-ignores_cant_act = false
-cost_type = 0
 cost_value = 25
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
 targeting_type = 1
 effects = Array[ExtResource("1_1w67i")]([ExtResource("1_b02n0")])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
 element = 2
 damage_type = 2
-notes = ""
-music_override = ""

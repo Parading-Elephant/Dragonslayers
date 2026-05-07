@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=3 uid="uid://bbwehlx2o3sfi"]
+[gd_scene format=3 uid="uid://bbwehlx2o3sfi"]
 
 [ext_resource type="Script" uid="uid://dfsa6oa5dvtvh" path="res://opening.gd" id="1_fb0yg"]
 
@@ -60,7 +60,7 @@ _data = {
 &"opening": SubResource("Animation_2y26c")
 }
 
-[node name="opening" type="Control"]
+[node name="opening" type="Control" unique_id=1563406973]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -69,13 +69,13 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_fb0yg")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=508234693]
 layout_mode = 0
 offset_right = 832.0
 offset_bottom = 640.0
 color = Color(0, 0, 0, 1)
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=1905002090]
 unique_name_in_owner = true
 self_modulate = Color(1, 1, 1, 0)
 layout_mode = 0
@@ -86,7 +86,7 @@ offset_bottom = 58.0
 theme_override_font_sizes/font_size = 30
 text = "It was an age of giants and wyrms,"
 
-[node name="Label2" type="Label" parent="."]
+[node name="Label2" type="Label" parent="." unique_id=1517127730]
 unique_name_in_owner = true
 self_modulate = Color(1, 1, 1, 0)
 layout_mode = 0
@@ -97,7 +97,7 @@ offset_bottom = 125.0
 theme_override_font_sizes/font_size = 30
 text = "of hero-kings and tyrants,"
 
-[node name="Label3" type="Label" parent="."]
+[node name="Label3" type="Label" parent="." unique_id=720987224]
 unique_name_in_owner = true
 self_modulate = Color(1, 1, 1, 0)
 layout_mode = 0
@@ -108,7 +108,7 @@ offset_bottom = 173.0
 theme_override_font_sizes/font_size = 30
 text = "of narrow roads and thick woods."
 
-[node name="Label4" type="Label" parent="."]
+[node name="Label4" type="Label" parent="." unique_id=122862552]
 unique_name_in_owner = true
 self_modulate = Color(1, 1, 1, 0)
 layout_mode = 0
@@ -119,11 +119,9 @@ offset_bottom = 253.0
 theme_override_font_sizes/font_size = 30
 text = "It was an age of..."
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1902004918]
 unique_name_in_owner = true
-libraries = {
-"": SubResource("AnimationLibrary_5iihf")
-}
+libraries/ = SubResource("AnimationLibrary_5iihf")
 
 [connection signal="gui_input" from="." to="." method="_on_gui_input"]
 [connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]

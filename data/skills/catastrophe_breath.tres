@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://cwwk3uc42cr85"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://cwwk3uc42cr85"]
 
 [ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_inaab"]
 [ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_noyj6"]
@@ -9,23 +9,8 @@
 [resource]
 script = ExtResource("1_inaab")
 c_name = "Catastrophe Breath"
-id = ""
-description = ""
-is_basic_attack = false
+id = "catastrophe_breath"
 icon = ExtResource("3_vth3n")
-ignores_cant_act = false
 cost_type = 2
-cost_value = 0
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
 targeting_type = 1
 effects = Array[ExtResource("1_noyj6")]([ExtResource("1_ss3hc"), ExtResource("2_h6127")])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

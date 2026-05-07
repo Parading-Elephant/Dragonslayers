@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://cqt0rwpmcwykb"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://cqt0rwpmcwykb"]
 
 [ext_resource type="Resource" uid="uid://cw0itwcfocpfi" path="res://data/effects/impale0.tres" id="1_jdbe5"]
 [ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_n7uiv"]
@@ -9,24 +9,12 @@
 [resource]
 script = ExtResource("1_o0ayo")
 c_name = "Impale"
-id = ""
+id = "impale"
 description = "(Enemy) Damage + Slow
 [HIT: 90%/90%]"
-is_basic_attack = false
 icon = ExtResource("3_nm0hu")
-ignores_cant_act = false
-cost_type = 0
 cost_value = 12
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
-targeting_type = 0
 effects = Array[ExtResource("1_n7uiv")]([ExtResource("1_jdbe5"), ExtResource("2_aabpw")])
-can_target_dead = false
 skips_effects_on_miss = true
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
 element = 1
 damage_type = 1
-notes = ""
-music_override = ""

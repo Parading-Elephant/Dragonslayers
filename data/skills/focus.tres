@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://7b52yqcqarbj"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://7b52yqcqarbj"]
 
 [ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_3t5f1"]
 [ext_resource type="Resource" uid="uid://bg27hggig7hrc" path="res://data/effects/focus0.tres" id="1_ehah5"]
@@ -8,23 +8,9 @@
 [resource]
 script = ExtResource("2_hdt74")
 c_name = "Focus"
-id = ""
+id = "focus"
 description = "(Self) Hit+ (4 turns)"
-is_basic_attack = false
 icon = ExtResource("1_fobll")
-ignores_cant_act = false
 cost_type = 2
-cost_value = 0
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
 targeting_type = 6
 effects = Array[ExtResource("1_3t5f1")]([ExtResource("1_ehah5")])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

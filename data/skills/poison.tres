@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://c3tx7nbs68qsy"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://c3tx7nbs68qsy"]
 
 [ext_resource type="Resource" uid="uid://bu857kl4ol0tc" path="res://data/effects/poison0.tres" id="1_hlirc"]
 [ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_k526l"]
@@ -8,23 +8,5 @@
 [resource]
 script = ExtResource("1_mp8k1")
 c_name = "Poison"
-id = ""
-description = ""
-is_basic_attack = false
-icon = ExtResource("2_wg4u0")
-ignores_cant_act = false
-cost_type = 0
-cost_value = 0
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
-targeting_type = 0
+id = "poison"
 effects = Array[ExtResource("1_k526l")]([ExtResource("1_hlirc")])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

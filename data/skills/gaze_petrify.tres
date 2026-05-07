@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://c2l3t03u4ju7n"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://c2l3t03u4ju7n"]
 
 [ext_resource type="Texture2D" uid="uid://b5qtwmln27m5b" path="res://img/icons/skills/ailment.png" id="1_3sg8f"]
 [ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_fdlti"]
@@ -8,24 +8,9 @@
 [resource]
 script = ExtResource("2_yt86b")
 c_name = "Gaze"
-id = ""
+id = "gaze_petrify"
 description = "One foe: Petrify
 [HIT: 100%]"
-is_basic_attack = false
 icon = ExtResource("1_3sg8f")
-ignores_cant_act = false
-cost_type = 0
 cost_value = 30
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
-targeting_type = 0
 effects = Array[ExtResource("1_fdlti")]([ExtResource("1_g8o08")])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

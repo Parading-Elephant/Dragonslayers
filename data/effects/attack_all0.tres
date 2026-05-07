@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="DamageEffect" format=3 uid="uid://d4m5mdo3k17mk"]
+
+[ext_resource type="Script" uid="uid://bprqqan3gwgq1" path="res://data/resource_bases/skill_effects/damage_effect.gd" id="1_7ptag"]
+
+[resource]
+script = ExtResource("1_7ptag")
+user_patk_weight = 2.0
+target_pdef_weight = 1.0
+can_miss = true
+base_accuracy = 100
+element = 1
+damage_type = 1
+animation = "atk_force"
+targeting_type = 1
+metadata/_custom_type_script = "uid://bprqqan3gwgq1"

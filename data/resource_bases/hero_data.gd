@@ -158,7 +158,10 @@ var spd_e : float
 func _init(_c_name : String = " ", _id : String = "x", _basic_attack : SkillData = load("res://data/skills/attack.tres"), 
 		_level : int = 0, _max_hp : int = 0, _max_mp : int = 0, 
 		_patk : int = 0, _pdef : int = 0, _matk : int = 0, _mdef : int = 0, _aatk : int = 0,
-		_adef : int = 0, _eva : int = 0, _spd : int = 0, _equipment : Array[EquipmentData] = [], i_e_r := ElementMultiplierSet.new(),
+		_adef : int = 0, _eva : int = 0, _spd : int = 0, _equipment : Array[EquipmentData] = [preload("res://data/items/equipment/empty.tres"),
+	preload("res://data/items/equipment/empty.tres"),
+	preload("res://data/items/equipment/empty.tres"),
+	preload("res://data/items/equipment/empty.tres")], i_e_r := ElementMultiplierSet.new(),
 		i_a_r := AilmentMultiplierSet.new(), _monster_abilites : Array[MonsterAbility] = []):
 	
 	c_name = _c_name

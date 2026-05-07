@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://egr853kda6fv"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://egr853kda6fv"]
 
 [ext_resource type="Texture2D" uid="uid://b8dldswfkl8ql" path="res://img/icons/items/empty.png" id="1_7q444"]
 [ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_phq4q"]
@@ -8,23 +8,7 @@
 [resource]
 script = ExtResource("2_524ks")
 c_name = "Summon Ogre"
-id = ""
+id = "summon_ogre"
 description = "[DEBUG] Summons an ogre"
-is_basic_attack = false
-icon = ExtResource("1_7q444")
-ignores_cant_act = false
 cost_type = 2
-cost_value = 0
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
-targeting_type = 0
 effects = Array[ExtResource("1_phq4q")]([ExtResource("1_rofng")])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

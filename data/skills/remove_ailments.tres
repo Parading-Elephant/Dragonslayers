@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://cjj8b2up8mamh"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://cjj8b2up8mamh"]
 
 [ext_resource type="Resource" uid="uid://da25ei6i5lls5" path="res://data/effects/remove_ailments0.tres" id="1_3hnft"]
 [ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_58xg7"]
@@ -8,23 +8,8 @@
 [resource]
 script = ExtResource("1_58xg7")
 c_name = "Remove Ailments"
-id = ""
+id = "remove_ailments"
 description = "[DEBUG] Remove ailments"
-is_basic_attack = false
-icon = ExtResource("2_ul1rk")
-ignores_cant_act = false
 cost_type = 2
-cost_value = 0
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
 targeting_type = 3
 effects = Array[ExtResource("1_624cj")]([ExtResource("1_3hnft")])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

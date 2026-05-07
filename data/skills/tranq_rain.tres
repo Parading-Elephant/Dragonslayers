@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://bpjhfiylbi48"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://bpjhfiylbi48"]
 
 [ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_7dcu1"]
 [ext_resource type="Resource" uid="uid://bsx84vfgiu8v2" path="res://data/effects/venom_rain0.tres" id="1_g6g6s"]
@@ -9,24 +9,11 @@
 [resource]
 script = ExtResource("4_l58io")
 c_name = "Tranq Rain"
-id = ""
+id = "tranq_rain"
 description = "[Foe/All] Damage + Sleep (3 turns)
 [HIT: 110%/70%]"
-is_basic_attack = false
 icon = ExtResource("3_ci62e")
-ignores_cant_act = false
-cost_type = 0
 cost_value = 16
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
 targeting_type = 1
 effects = Array[ExtResource("1_7dcu1")]([ExtResource("1_g6g6s"), ExtResource("2_63u47")])
-can_target_dead = false
 skips_effects_on_miss = true
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

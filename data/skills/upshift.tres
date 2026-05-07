@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=18 format=3 uid="uid://b40w46yuir3x4"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://b40w46yuir3x4"]
 
 [ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_6h1fp"]
 [ext_resource type="Script" uid="uid://b1g0w1c12c6m" path="res://data/resource_bases/skill_effects/state_removal_effect.gd" id="1_ung37"]
@@ -13,179 +13,63 @@
 [sub_resource type="Resource" id="Resource_01vqi"]
 script = ExtResource("1_ung37")
 removes_specific_id = "gear_4"
-removes_buffs = false
-removes_debuffs = false
-removes_ailments = false
-ailment_types_to_remove = Array[bool]([false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false])
-can_miss = false
-accuracy = 100
-c_name = ""
-notes = ""
 has_animation = false
-animation = ""
 targeting_type = 6
-can_target_dead = false
-cant_target_id = Array[String]([])
-required_target_state = ""
 
 [sub_resource type="Resource" id="Resource_bsv7h"]
 script = ExtResource("2_tg7tj")
 type = 3
-can_miss = false
-is_indefinite = false
-base_turns = 0
 state = ExtResource("6_2u0wl")
-base_accuracy = 100
-ailment_resistance_type = 0
-magnitude_formula = 0
-flat_magnitude = 0
-matk_weight = 0.0
-c_name = ""
-notes = ""
-has_animation = true
 animation = "buff"
 targeting_type = 6
-can_target_dead = false
-cant_target_id = Array[String]([])
-required_target_state = ""
 
 [sub_resource type="Resource" id="Resource_uwpan"]
 script = ExtResource("1_ung37")
 removes_specific_id = "gear_3"
-removes_buffs = false
-removes_debuffs = false
-removes_ailments = false
-ailment_types_to_remove = Array[bool]([false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false])
-can_miss = false
-accuracy = 100
-c_name = ""
-notes = ""
 has_animation = false
-animation = ""
 targeting_type = 6
-can_target_dead = false
-cant_target_id = Array[String]([])
-required_target_state = ""
 
 [sub_resource type="Resource" id="Resource_1mjig"]
 script = ExtResource("2_tg7tj")
 type = 3
-can_miss = false
-is_indefinite = false
-base_turns = 0
 state = ExtResource("5_eynyu")
-base_accuracy = 100
-ailment_resistance_type = 0
-magnitude_formula = 0
-flat_magnitude = 0
-matk_weight = 0.0
-c_name = ""
-notes = ""
-has_animation = true
 animation = "buff"
 targeting_type = 6
-can_target_dead = false
-cant_target_id = Array[String]([])
-required_target_state = ""
 
 [sub_resource type="Resource" id="Resource_fs3q0"]
 script = ExtResource("1_ung37")
 removes_specific_id = "gear_2"
-removes_buffs = false
-removes_debuffs = false
-removes_ailments = false
-ailment_types_to_remove = Array[bool]([false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false])
-can_miss = false
-accuracy = 100
-c_name = ""
-notes = ""
 has_animation = false
-animation = ""
 targeting_type = 6
-can_target_dead = false
-cant_target_id = Array[String]([])
-required_target_state = ""
 
 [sub_resource type="Resource" id="Resource_41u8l"]
 script = ExtResource("2_tg7tj")
 type = 3
-can_miss = false
-is_indefinite = false
-base_turns = 0
 state = ExtResource("4_b1irq")
-base_accuracy = 100
-ailment_resistance_type = 0
-magnitude_formula = 0
-flat_magnitude = 0
-matk_weight = 0.0
-c_name = ""
-notes = ""
-has_animation = true
 animation = "buff"
 targeting_type = 6
-can_target_dead = false
-cant_target_id = Array[String]([])
-required_target_state = ""
 
 [sub_resource type="Resource" id="Resource_xk8mh"]
 script = ExtResource("1_ung37")
 removes_specific_id = "gear_1"
-removes_buffs = false
-removes_debuffs = false
-removes_ailments = false
-ailment_types_to_remove = Array[bool]([false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false])
-can_miss = false
-accuracy = 100
-c_name = ""
-notes = ""
 has_animation = false
-animation = ""
 targeting_type = 6
-can_target_dead = false
-cant_target_id = Array[String]([])
-required_target_state = ""
 
 [sub_resource type="Resource" id="Resource_e6qa7"]
 script = ExtResource("2_tg7tj")
 type = 3
-can_miss = false
-is_indefinite = false
-base_turns = 0
 state = ExtResource("3_ce5jp")
-base_accuracy = 100
-ailment_resistance_type = 0
-magnitude_formula = 0
-flat_magnitude = 0
-matk_weight = 0.0
-c_name = ""
-notes = ""
-has_animation = true
 animation = "buff"
 targeting_type = 6
-can_target_dead = false
-cant_target_id = Array[String]([])
-required_target_state = ""
 
 [resource]
 script = ExtResource("2_x3wg5")
 c_name = "Upshift"
-id = ""
+id = "upshift"
 description = "[ENEMY ONLY] Gear +1"
-is_basic_attack = false
 icon = ExtResource("7_biwll")
 ignores_cant_act = true
-cost_type = 0
-cost_value = 0
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
 targeting_type = 6
 effects = Array[ExtResource("1_6h1fp")]([SubResource("Resource_01vqi"), SubResource("Resource_bsv7h"), SubResource("Resource_uwpan"), SubResource("Resource_1mjig"), SubResource("Resource_fs3q0"), SubResource("Resource_41u8l"), SubResource("Resource_xk8mh"), SubResource("Resource_e6qa7")])
-can_target_dead = false
 skips_effects_on_miss = true
 skip_effect_n_on_miss = Array[bool]([false, true, false, true, false, true, false, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://o0mjqe6uyf8q"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://o0mjqe6uyf8q"]
 
 [ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_y0ns0"]
 [ext_resource type="Texture2D" uid="uid://b8rn1ou13dwr5" path="res://img/icons/skills/heal.png" id="1_yntop"]
@@ -9,23 +9,9 @@
 [resource]
 script = ExtResource("2_o5bed")
 c_name = "Medicine"
-id = ""
+id = "medicine"
 description = "[INTERNAL] One ally: Restore 300 HP + cure ailments"
-is_basic_attack = false
 icon = ExtResource("1_yntop")
-ignores_cant_act = false
 cost_type = 2
-cost_value = 0
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
 targeting_type = 3
 effects = Array[ExtResource("1_y0ns0")]([ExtResource("1_yvh3u"), ExtResource("2_w3vxd")])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

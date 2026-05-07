@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://dmj4i4prullpu"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://dmj4i4prullpu"]
 
 [ext_resource type="Resource" uid="uid://xfoqbafrllvs" path="res://data/effects/dream0.tres" id="1_nc4hj"]
 [ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_wcdod"]
@@ -9,24 +9,8 @@
 [resource]
 script = ExtResource("2_r6xlx")
 c_name = "Dream"
-id = ""
+id = "dream"
 description = "[Foe/One] Sleep + Slow (3 turns)
 [HIT: 100%/100%]"
-is_basic_attack = false
 icon = ExtResource("3_ij3wk")
-ignores_cant_act = false
-cost_type = 0
-cost_value = 0
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
-targeting_type = 0
 effects = Array[ExtResource("1_wcdod")]([ExtResource("1_nc4hj"), ExtResource("2_geop7")])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

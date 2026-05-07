@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://cuvv744n8ad6a"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://cuvv744n8ad6a"]
 
 [ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_6hdvf"]
 [ext_resource type="Resource" uid="uid://cjjcllvke6i7s" path="res://data/effects/vital_force0.tres" id="1_mqtey"]
@@ -8,23 +8,9 @@
 [resource]
 script = ExtResource("2_nxfom")
 c_name = "Vital Force"
-id = ""
+id = "vital_force"
 description = "All allies: Regen (5 turns)"
-is_basic_attack = false
 icon = ExtResource("2_k1s2c")
-ignores_cant_act = false
-cost_type = 0
 cost_value = 12
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
 targeting_type = 4
 effects = Array[ExtResource("1_6hdvf")]([ExtResource("1_mqtey")])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

@@ -121,13 +121,14 @@ func _ready():
 			await get_tree().create_timer(0.2).timeout
 	for hero in heroes:
 		hero.battle_count += 1
-		if EventFlags.joe_stage == EventFlags.JoeStages.INITIAL && hero.id == "joe" && hero.battle_count >= 2:
-			EventFlags.joe_stage = EventFlags.JoeStages.EVENT_WAITING
+		if AlParty.event_flags.joe_stage == AlParty.event_flags.JoeStages.INITIAL && hero.id == "joe" && hero.battle_count >= 2:
+			AlParty.event_flags.joe_stage = AlParty.event_flags.JoeStages.EVENT_WAITING
 	
 	AlParty.lairs_cleared += 1
 	
 	# give recruitable characters half exp
 	for hero in AlParty.character_dictionary.values():
+ 
 		if AlParty.patron_dictionary[hero.id].fame_req_met() && !AlParty.party_data.includes(hero.id):
 			hero.xp += roundi(xp / 2)
 			while hero.can_level_up():

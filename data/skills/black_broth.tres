@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://bs1uypjho3qj7"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://bs1uypjho3qj7"]
 
 [ext_resource type="Resource" uid="uid://d2in238a4kure" path="res://data/effects/black_broth0.tres" id="1_chpwq"]
 [ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_uwwsb"]
@@ -9,23 +9,8 @@
 [resource]
 script = ExtResource("1_uwwsb")
 c_name = "Black Broth"
-id = ""
+id = "black_broth"
 description = "(Ally) P.ATK+, Poison"
-is_basic_attack = false
-icon = ExtResource("4_vfyt7")
-ignores_cant_act = false
 cost_type = 2
-cost_value = 0
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
 targeting_type = 3
 effects = Array[ExtResource("1_vfbbr")]([ExtResource("1_chpwq"), ExtResource("2_fttt4")])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

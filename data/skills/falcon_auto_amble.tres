@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=9 format=3 uid="uid://bafd3xeaejvlw"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://bafd3xeaejvlw"]
 
 [ext_resource type="Script" uid="uid://b1g0w1c12c6m" path="res://data/resource_bases/skill_effects/state_removal_effect.gd" id="1_4vn7j"]
 [ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_rdsel"]
@@ -10,62 +10,22 @@
 [sub_resource type="Resource" id="Resource_51kxh"]
 script = ExtResource("1_4vn7j")
 removes_specific_id = "falcon_hunting"
-removes_buffs = false
-removes_debuffs = false
-removes_ailments = false
-ailment_types_to_remove = Array[bool]([false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false])
-can_miss = false
-accuracy = 100
-c_name = ""
-notes = ""
 has_animation = false
-animation = ""
 targeting_type = 6
-can_target_dead = false
-cant_target_id = Array[String]([])
-required_target_state = ""
 
 [sub_resource type="Resource" id="Resource_v5li8"]
 script = ExtResource("2_q5a4k")
-type = 0
-can_miss = false
 is_indefinite = true
-base_turns = 0
 state = ExtResource("3_ir7pu")
-base_accuracy = 100
-ailment_resistance_type = 0
-magnitude_formula = 0
-flat_magnitude = 0
-matk_weight = 0.0
-c_name = ""
-notes = ""
 has_animation = false
-animation = ""
 targeting_type = 6
-can_target_dead = false
-cant_target_id = Array[String]([])
-required_target_state = ""
 
 [resource]
 script = ExtResource("2_jklxk")
 c_name = "Break Off"
-id = ""
+id = "falcon_auto_amble"
 description = "[INTERNAL] [FALCON] Triggers when Hunting times out; sets Ambling"
-is_basic_attack = false
-icon = ExtResource("1_sir2f")
 ignores_cant_act = true
 cost_type = 2
-cost_value = 0
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
 targeting_type = 6
 effects = Array[ExtResource("1_rdsel")]([SubResource("Resource_51kxh"), SubResource("Resource_v5li8")])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

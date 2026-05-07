@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://c1mfwn8riajke"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://c1mfwn8riajke"]
 
 [ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_ep8vc"]
 [ext_resource type="Resource" uid="uid://0r7tt7cu5018" path="res://data/effects/liftoff0.tres" id="1_vps2g"]
@@ -8,23 +8,7 @@
 [resource]
 script = ExtResource("1_wvnau")
 c_name = "Liftoff"
-id = ""
-description = ""
-is_basic_attack = false
-icon = ExtResource("3_xftjk")
-ignores_cant_act = false
-cost_type = 0
+id = "liftoff"
 cost_value = 25
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
 targeting_type = 6
 effects = Array[ExtResource("1_ep8vc")]([ExtResource("1_vps2g")])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

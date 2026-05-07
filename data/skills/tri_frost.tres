@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://s8hpakjh05jh"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://s8hpakjh05jh"]
 
 [ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_hb72m"]
 [ext_resource type="Resource" uid="uid://clohs2ehqxmbl" path="res://data/effects/tri_frost0.tres" id="1_l48vd"]
@@ -9,24 +9,12 @@
 [resource]
 script = ExtResource("2_ttqva")
 c_name = "Tri-Frost"
-id = ""
+id = "tri_frost"
 description = "Random enemies: Light ice damage + Paralysis (x3)
 [HIT: 100%/40%]"
-is_basic_attack = false
 icon = ExtResource("3_k0gp1")
-ignores_cant_act = false
-cost_type = 0
 cost_value = 50
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
 targeting_type = 2
 effects = Array[ExtResource("1_hb72m")]([ExtResource("1_l48vd"), ExtResource("2_84b2i"), ExtResource("1_l48vd"), ExtResource("2_84b2i"), ExtResource("1_l48vd"), ExtResource("2_84b2i")])
-can_target_dead = false
 skips_effects_on_miss = true
 skip_effect_n_on_miss = Array[bool]([false, true, false, true, false, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

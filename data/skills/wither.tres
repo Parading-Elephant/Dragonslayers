@@ -23,6 +23,7 @@ animation = "debuff"
 [resource]
 script = ExtResource("2_lwyy6")
 c_name = "Wither"
+id = "wither"
 description = "One foe: P.ATK * 0.5, P.DEF * 0.5 (4 turns)"
 icon = ExtResource("1_8y8wy")
 cost_value = 50

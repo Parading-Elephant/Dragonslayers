@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://cg0xg307lep4e"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://cg0xg307lep4e"]
 
 [ext_resource type="Resource" uid="uid://djt4e8vstv1es" path="res://data/effects/submerge0.tres" id="1_3rn0y"]
 [ext_resource type="Texture2D" uid="uid://cqjumomdigrnw" path="res://img/icons/skills/buff.png" id="1_mluts"]
@@ -8,23 +8,10 @@
 [resource]
 script = ExtResource("2_jwjx3")
 c_name = "Submerge"
-id = ""
+id = "submerge"
 description = "[Self] EVA+ (3 turns)"
-is_basic_attack = false
 icon = ExtResource("1_mluts")
-ignores_cant_act = false
-cost_type = 0
 cost_value = 5
-required_state = ""
 speed_multiplier = 5.0
-priority = 0
 targeting_type = 6
 effects = Array[ExtResource("1_xrh51")]([ExtResource("1_3rn0y")])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

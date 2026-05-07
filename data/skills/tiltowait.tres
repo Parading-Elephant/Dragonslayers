@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://c4pldv8n8m7kr"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://c4pldv8n8m7kr"]
 
 [ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_lcskt"]
 [ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_qjd12"]
@@ -8,23 +8,9 @@
 [resource]
 script = ExtResource("1_lcskt")
 c_name = "TILTOWAIT"
-id = ""
+id = "tiltowait"
 description = "(All Enemies) Massive non-elemental damage"
-is_basic_attack = false
-icon = ExtResource("2_t3tdr")
-ignores_cant_act = false
-cost_type = 0
 cost_value = 40
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
 targeting_type = 1
 effects = Array[ExtResource("1_qjd12")]([ExtResource("1_xukyw")])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
 damage_type = 2
-notes = ""
-music_override = ""

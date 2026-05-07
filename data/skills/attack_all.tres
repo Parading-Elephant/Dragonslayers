@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://41auwwe4p7tj"]
+
+[ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_k3gb2"]
+[ext_resource type="Resource" uid="uid://d4m5mdo3k17mk" path="res://data/effects/attack_all0.tres" id="2_d8buh"]
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="3_ih480"]
+[ext_resource type="Texture2D" uid="uid://c6y1oilja734j" path="res://img/icons/skills/force_attack.png" id="3_rr0m7"]
+
+[resource]
+script = ExtResource("3_ih480")
+c_name = "Attack All"
+id = "attack_all"
+description = "[INTERNAL] Attack all enemies at once"
+is_basic_attack = true
+icon = ExtResource("3_rr0m7")
+cost_type = 2
+targeting_type = 1
+effects = Array[ExtResource("1_k3gb2")]([ExtResource("2_d8buh")])
+metadata/_custom_type_script = "uid://dmmxl4e70hydq"

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="PatronData" format=3 uid="uid://cr0k3vv3oba0p"]
+
+[ext_resource type="Script" uid="uid://ceu1re5ietaw4" path="res://data/resource_bases/facilities/patron_data.gd" id="1_wnwnx"]
+
+[resource]
+script = ExtResource("1_wnwnx")
+c_name = "The Immortal"
+id = "the_immortal"
+initial_location_id = "town_4_tavern"
+prejoin_quote = "PLACEHOLDER
+
+(actual initial location will be penultimate town)"
+join_quote = "PLACEHOLDER"
+min_fame = 1000
+metadata/_custom_type_script = "uid://ceu1re5ietaw4"

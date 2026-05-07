@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="2_y4l12"]
 [ext_resource type="Script" uid="uid://cr2xwunfej358" path="res://data/resource_bases/ailment_multiplier_set.gd" id="3_2316t"]
 [ext_resource type="Script" uid="uid://bu5qs6mpldtr" path="res://data/resource_bases/element_multiplier_set.gd" id="4_62dhl"]
+[ext_resource type="Resource" uid="uid://cyrq2hnnbm3vr" path="res://data/items/equipment/crystal_compass.tres" id="4_a512o"]
 [ext_resource type="Texture2D" uid="uid://ch1w1hdl2vv8" path="res://img/portraits/portrait_player.png" id="5_nsj1l"]
 [ext_resource type="Script" uid="uid://dkjeje4pblgiq" path="res://data/resource_bases/hero_data.gd" id="6_ifawx"]
 [ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="8_a512o"]
@@ -28,7 +29,8 @@ armor_proficiencies = Array[bool]([false, true, true, true])
 weapon_proficiencies_as_string = "All"
 armor_proficiency_as_string = "Heavy"
 has_monster_abilities = true
-gender = 1
+gender = 3
+equipped_items = Array[ExtResource("2_y4l12")]([ExtResource("2_8mvey"), ExtResource("2_8mvey"), ExtResource("2_8mvey"), ExtResource("4_a512o")])
 max_hp_i = 97.0
 max_mp_i = 20.0
 patk_i = 28.0

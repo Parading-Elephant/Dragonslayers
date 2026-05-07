@@ -1,4 +1,8 @@
 extends Control
+class_name TitleScreen
+signal new_game_attempted
+signal load_game_attempted(file_index: int)
+signal quit_attempted
 
 @onready var file_menu = $FileMenu
 @onready var button_container = %ButtonContainer
@@ -26,7 +30,8 @@ func _process(_delta):
 func _on_start_pressed():
 	DirAccess.make_dir_absolute("user://heroes")
 	
-	AlParty.new_game()
+	#AlParty.new_game()
+	new_game_attempted.emit()
 
 
 func _on_swoosh_pressed():
@@ -35,7 +40,8 @@ func _on_swoosh_pressed():
 	file_menu.grab_focus()
 
 func _on_quit_pressed():
-	get_tree().quit()
+	#get_tree().quit()
+	quit_attempted.emit()
 
 func _on_file_menu_cancelled():
 	button_container.show()
@@ -47,6 +53,7 @@ func _on_file_menu_item_activated(index):
 	else:
 		var file_exists := FileAccess.file_exists("user://%s/save.tres" % AlParty.save_dirs[index])
 		if file_exists:
-			AlParty.load_game(AlParty.save_dirs[index])
+			#AlParty.load_game(AlParty.save_dirs[index])
+			load_game_attempted.emit()
 		else:
 			Gfx.draw_popup_band("File doesn't exist!")

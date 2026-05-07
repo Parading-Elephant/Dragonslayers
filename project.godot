@@ -25,7 +25,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 [application]
 
 config/name="Dragonslayer v0.2"
-run/main_scene="res://opening.tscn"
+run/main_scene="uid://da0i7shcl7hyr"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 
@@ -35,7 +35,6 @@ AlParty="*res://al_party.gd"
 Bgm="*res://bgm.gd"
 Transition="*res://transition.gd"
 Rng="*res://rng.gd"
-EventFlags="*res://event_flags.gd"
 Utilities="*res://utilities.gd"
 Sfx="*res://sfx.gd"
 BattleTracker="*res://battle_tracker.gd"

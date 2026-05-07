@@ -25,7 +25,7 @@ var next_scene_data : Resource
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	# load event from EventFlags
-	d = EventFlags.next_event
+	d = AlParty.event_flags.next_event
 	
 	# set next screen to event.next_screen
 	next_scene_type = d.next_screen
@@ -119,7 +119,7 @@ func _on_choice_list_item_activated(index):
 # called at the end of an event
 func wrapup():
 	# mark event as seen
-	EventFlags.event_occurred_dict[d.id] = true
+	AlParty.event_flags.event_occurred_dict[d.id] = true
 
 	AlParty.next_scene = next_scene_type
 	if next_scene_data != null:
@@ -244,11 +244,11 @@ func z_joe_demand():
 	
 	if outcome == 0:
 		AlParty.remove_from_party_by_id("joe")
-		EventFlags.joe_stage = EventFlags.JoeStages.NEW_SHARE_REJECTED
+		AlParty.event_flags.joe_stage = EventFlags.JoeStages.NEW_SHARE_REJECTED
 	
 	if outcome == 1:
 		AlParty.character_dictionary["joe"].share = 0.4
-		EventFlags.joe_stage = EventFlags.JoeStages.NEW_SHARE_ACCEPTED
+		AlParty.event_flags.joe_stage = EventFlags.JoeStages.NEW_SHARE_ACCEPTED
 
 func z_nestor_axe():
 	var nestor : HeroData = AlParty.character_dictionary["nestor"]
@@ -270,7 +270,7 @@ func z_nestor_axe():
 	await push("none", "Nestor can no longer equip axes.", Color.RED)
 	
 	# set event flag; remove axe prof and axe (if equipped)
-	EventFlags.nestor_stage = EventFlags.NestorStages.NO_AXE_PROF
+	AlParty.event_flags.nestor_stage = EventFlags.NestorStages.NO_AXE_PROF
 	
 	nestor.weapon_proficiencies[EquipmentData.WeaponClasses.AXE] = false
 	if nestor.equipped_items[0].w_class == EquipmentData.WeaponClasses.AXE:
@@ -289,7 +289,7 @@ func z_nestor_heavy():
 	await push("none", "Nestor can no longer equip heavy armor.", Color.RED)
 	
 	# set event flag; remove heavy armor prof and heavy armor (if equipped)
-	EventFlags.nestor_stage = EventFlags.NestorStages.NO_HEAVY_PROF
+	AlParty.event_flags.nestor_stage = EventFlags.NestorStages.NO_HEAVY_PROF
 	AlParty.character_dictionary["nestor"].armor_proficiencies[3] = false
 	
 	for i in range(1, 4):

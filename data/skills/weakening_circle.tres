@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://dxei57rx1ijxn"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://dxei57rx1ijxn"]
 
 [ext_resource type="Resource" uid="uid://did0fqwaruk86" path="res://data/effects/weakening_circle0.tres" id="1_87arg"]
 [ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_od8sb"]
@@ -8,23 +8,9 @@
 [resource]
 script = ExtResource("1_od8sb")
 c_name = "Dampening Circle"
-id = ""
+id = "weakening_circle"
 description = "All allies: M.DEF+, M.ATK— (4 turns)"
-is_basic_attack = false
 icon = ExtResource("2_4d7ek")
-ignores_cant_act = false
-cost_type = 0
 cost_value = 15
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
 targeting_type = 4
 effects = Array[ExtResource("1_vgegv")]([ExtResource("1_87arg")])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

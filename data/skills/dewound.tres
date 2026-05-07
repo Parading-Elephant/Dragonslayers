@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://dl7rw7qnf3cu0"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://dl7rw7qnf3cu0"]
 
 [ext_resource type="Resource" uid="uid://lvbpi33s6a7v" path="res://data/effects/dewound0.tres" id="1_0bp6i"]
 [ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_c40pg"]
@@ -8,23 +8,9 @@
 [resource]
 script = ExtResource("1_c40pg")
 c_name = "Dewound"
-id = ""
-description = "(One) Restore HP"
-is_basic_attack = false
+id = "dewound"
+description = "(Ally/One) Restore HP"
 icon = ExtResource("2_kjvul")
-ignores_cant_act = false
-cost_type = 0
 cost_value = 5
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
 targeting_type = 3
 effects = Array[ExtResource("1_e7q0h")]([ExtResource("1_0bp6i")])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

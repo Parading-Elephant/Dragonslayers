@@ -1,4 +1,5 @@
-extends Node
+extends Resource
+class_name EventFlags
 
 enum JoeStages { INITIAL, EVENT_WAITING, NEW_SHARE_ACCEPTED, NEW_SHARE_REJECTED }
 enum NestorStages { INITIAL, NO_AXE_PROF, NO_HEAVY_PROF, CONFIDED, POST_FRUIT_EVENT }
@@ -141,7 +142,7 @@ func _get_event() -> EventData:
 	return selected_event
 
 func save_game(save_subdir):
-	var save = EventSave.new()
+	var save = EventSave.new(joe_stage, nestor_stage, event_occurred_dict)
 	save.save_to_file(save_subdir)
 
 func load_game(save_subdir : String):

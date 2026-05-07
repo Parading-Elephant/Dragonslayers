@@ -30,6 +30,7 @@ animation = "ailment"
 [resource]
 script = ExtResource("2_0gi08")
 c_name = "Barbed Arrow"
+id = "barbed_arrow"
 description = "(Enemy) Physical damage + Bleed (4 turns)
 [HIT: 100%/80%]"
 icon = ExtResource("3_1rwhf")

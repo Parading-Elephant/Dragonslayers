@@ -15,7 +15,8 @@ targeting_type = 1
 
 [resource]
 script = ExtResource("1_7h251")
-c_name = "Painful End"
+c_name = "DEBUG_KILLALL"
+id = "painful_end"
 description = "[DEBUG] Death"
 cost_type = 2
 speed_multiplier = 999.0

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://dal13h2u7lsqm"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://dal13h2u7lsqm"]
 
 [ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_1yww7"]
 [ext_resource type="Resource" uid="uid://ca3ro3ykvdtvu" path="res://data/effects/sand_whip0.tres" id="1_2ambr"]
@@ -8,24 +8,9 @@
 [resource]
 script = ExtResource("2_cchur")
 c_name = "Sand Whip"
-id = ""
+id = "sand_whip"
 description = "[Foe/One] Blind (1 turn)
 [HIT: 120%]"
-is_basic_attack = false
 icon = ExtResource("1_vngbe")
-ignores_cant_act = false
-cost_type = 0
 cost_value = 4
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
-targeting_type = 0
 effects = Array[ExtResource("1_1yww7")]([ExtResource("1_2ambr")])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

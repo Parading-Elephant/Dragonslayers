@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://1mvm3cwra4cx"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://1mvm3cwra4cx"]
 
 [ext_resource type="Resource" uid="uid://b8w5jscmuu4kp" path="res://data/effects/wail0.tres" id="1_amekk"]
 [ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_dlbdg"]
@@ -8,24 +8,10 @@
 [resource]
 script = ExtResource("2_k01s1")
 c_name = "Wail"
-id = ""
+id = "wail"
 description = "All Enemies: Fear
 [HIT: 60%]"
-is_basic_attack = false
 icon = ExtResource("2_xxe4k")
-ignores_cant_act = false
-cost_type = 0
-cost_value = 0
-required_state = ""
 speed_multiplier = 0.5
-priority = 0
 targeting_type = 1
 effects = Array[ExtResource("1_dlbdg")]([ExtResource("1_amekk")])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

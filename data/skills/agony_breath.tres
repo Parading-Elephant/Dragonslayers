@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=6 format=3 uid="uid://cy6r55qn213bt"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://cy6r55qn213bt"]
 
 [ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_1gym0"]
 [ext_resource type="Resource" uid="uid://bmdo6gisgsfv8" path="res://data/effects/agony_breath0.tres" id="1_7t644"]
@@ -9,23 +9,7 @@
 [resource]
 script = ExtResource("1_8ausk")
 c_name = "Agony Breath"
-id = ""
-description = ""
-is_basic_attack = false
-icon = ExtResource("3_m3qht")
-ignores_cant_act = false
+id = "agony_breath"
 cost_type = 2
-cost_value = 0
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
 targeting_type = 1
 effects = Array[ExtResource("1_1gym0")]([ExtResource("1_7t644"), ExtResource("2_qqdtc")])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

@@ -635,6 +635,7 @@ func z_peluda(u : Combatant, allies : Array[EnemyCombatant], enemies : Array[Her
 	
 @warning_ignore("shadowed_global_identifier")
 func z_ogre(u : Combatant, allies : Array[EnemyCombatant], enemies : Array[HeroCombatant], round : int) -> SkillData:
+
 	if u.is_hp_under_f(0.25) && !flag_a:
 		set_on_action_executed("flag_a", true)
 		return AlParty.skill_dictionary["devour"]

@@ -12,6 +12,8 @@ base_success_rate = 2.0
 [resource]
 script = ExtResource("1_mi2vt")
 c_name = "Escape"
+id = "escape"
+description = "[INTERNAL] Escape command"
 speed_multiplier = 1.25
 targeting_type = 6
 effects = Array[ExtResource("1_bt0g3")]([SubResource("Resource_2sa10")])

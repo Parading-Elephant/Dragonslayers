@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=4 format=3 uid="uid://c451pi2rtvfc2"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://c451pi2rtvfc2"]
 
 [ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_b55jw"]
 [ext_resource type="Texture2D" uid="uid://b8dldswfkl8ql" path="res://img/icons/items/empty.png" id="1_qsqco"]
@@ -7,23 +7,9 @@
 [resource]
 script = ExtResource("1_b55jw")
 c_name = "Antipriority Attack"
-id = null
-description = ""
-is_basic_attack = false
-icon = ExtResource("1_qsqco")
-ignores_cant_act = false
+id = "antipriority_ttack"
 cost_type = 2
 cost_value = null
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
-targeting_type = 0
-effects = Array[ExtResource("1_ylntl")]([])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
 element = 1
 damage_type = 1
 notes = null
-music_override = ""

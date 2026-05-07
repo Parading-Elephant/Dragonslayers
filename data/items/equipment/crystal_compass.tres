@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="EquipmentData" format=3 uid="uid://cyrq2hnnbm3vr"]
+
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_1s1uv"]
+[ext_resource type="Texture2D" uid="uid://c8ypkgxg4yp5" path="res://img/icons/items/ring.png" id="2_1s1uv"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="3_md8ve"]
+[ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="4_fvrs2"]
+
+[resource]
+script = ExtResource("4_fvrs2")
+type = 3
+c_name = "Crystal Compass"
+id = "crystal_compass"
+description = "A compass without arrows."
+icon = ExtResource("2_1s1uv")
+metadata/_custom_type_script = "uid://b3pymbe8nl8yo"

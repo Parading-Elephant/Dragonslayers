@@ -1,8 +1,10 @@
 extends Resource
 class_name PartyData
 
-@export var heroes : Array[HeroData]
-@export var gold : int = 400
+@export var heroes: Array[HeroData]
+@export var gold: int = 0
+@export var fame: int = 0
+@export var inventory: Array[ItemData]
 
 func _init(_gold : int = 0):
 	gold = _gold

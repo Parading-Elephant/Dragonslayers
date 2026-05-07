@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://dvk6jt62at1vr"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://dvk6jt62at1vr"]
 
 [ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_jm8ua"]
 [ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_nlqus"]
@@ -6,35 +6,14 @@
 
 [sub_resource type="Resource" id="Resource_1y6pq"]
 script = ExtResource("1_nlqus")
-c_name = ""
-notes = ""
-has_animation = true
-animation = ""
 targeting_type = 3
-can_target_dead = false
-cant_target_id = Array[String]([])
-required_target_state = ""
 
 [resource]
 script = ExtResource("1_jm8ua")
 c_name = "Heal"
-id = ""
-description = ""
-is_basic_attack = false
-icon = ExtResource("2_8xpnj")
-ignores_cant_act = false
-cost_type = 0
-cost_value = 0
-required_state = ""
+id = "heal"
 speed_multiplier = 5.0
 priority = 1
 targeting_type = 3
 effects = Array[ExtResource("1_nlqus")]([SubResource("Resource_1y6pq")])
-can_target_dead = false
-skips_effects_on_miss = false
 skip_effect_n_on_miss = Array[bool]([false, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

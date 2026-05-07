@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://dw847o6i0v54y"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://dw847o6i0v54y"]
 
 [ext_resource type="Script" uid="uid://fayvc7fj3515" path="res://data/resource_bases/effect_data.gd" id="1_cp7ng"]
 [ext_resource type="Resource" uid="uid://c7rg4eiwns0g2" path="res://data/effects/black_surge0.tres" id="1_gahqy"]
@@ -8,23 +8,10 @@
 [resource]
 script = ExtResource("2_riva8")
 c_name = "Black Surge"
-id = ""
-description = "Self: P.ATK++, M.ATK++, lose HP each turn (4 turns)"
-is_basic_attack = false
+id = "black_surge"
+description = "(Self) P.ATK++, M.ATK++, lose HP each turn (4 turns)"
 icon = ExtResource("2_cx3uf")
-ignores_cant_act = false
 cost_type = 1
 cost_value = 30
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
 targeting_type = 6
 effects = Array[ExtResource("1_cp7ng")]([ExtResource("1_gahqy")])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

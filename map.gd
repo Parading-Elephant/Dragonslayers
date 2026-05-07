@@ -125,7 +125,7 @@ func _process(_delta):
 		# check if it's time to trigger an event
 		if event_queued && get_distance_from_origin() >= encounter_triggered_at:
 			print("Event triggered")
-			EventFlags.next_event = EventFlags._get_event()
+			AlParty.event_flags.next_event = AlParty.event_flags._get_event()
 			_trigger_event()
 			event_queued = false
 
@@ -238,7 +238,7 @@ func _move_hero(l : Location, resumed : bool):
 	if !resumed && randf_range(0, 1) < distance * event_rate_per_px && AlParty.lairs_cleared >= 1:
 		print("Event queued")
 		# if the event pool isn't empty:
-		if EventFlags._get_event():
+		if AlParty.event_flags._get_event():
 			pass
 			
 			# queue an event

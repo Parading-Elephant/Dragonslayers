@@ -1,19 +1,23 @@
 [gd_scene format=3 uid="uid://da0i7shcl7hyr"]
 
 [ext_resource type="Script" uid="uid://c46p4jkekfrff" path="res://main.gd" id="1_1bvp3"]
-[ext_resource type="Script" uid="uid://d35o7d0cxtmjm" path="res://game.gd" id="2_lquwl"]
-[ext_resource type="PackedScene" uid="uid://bbwehlx2o3sfi" path="res://opening.tscn" id="3_7mycd"]
-[ext_resource type="PackedScene" uid="uid://bttylotvbr7p1" path="res://main_menu.tscn" id="4_272bh"]
+[ext_resource type="Script" uid="uid://bi4mt0a5arbmu" path="res://data/resource_bases/initial_values.gd" id="2_0xm2m"]
+[ext_resource type="Script" uid="uid://dkjeje4pblgiq" path="res://data/resource_bases/hero_data.gd" id="2_7mycd"]
+[ext_resource type="Resource" uid="uid://bbympyyrse5g8" path="res://data/heroes/player.tres" id="3_272bh"]
+[ext_resource type="Script" uid="uid://bhodv5buy34i6" path="res://data/resource_bases/item_data.gd" id="4_5vw27"]
+[ext_resource type="Script" uid="uid://bfhebmrq8rwtd" path="res://data/resource_bases/party_data.gd" id="5_kek77"]
+
+[sub_resource type="Resource" id="Resource_4c57u"]
+script = ExtResource("5_kek77")
+heroes = Array[ExtResource("2_7mycd")]([ExtResource("3_272bh")])
+gold = 400
+metadata/_custom_type_script = "uid://bfhebmrq8rwtd"
+
+[sub_resource type="Resource" id="Resource_efxa6"]
+script = ExtResource("2_0xm2m")
+DEFAULT_PARTY_DATA = SubResource("Resource_4c57u")
+metadata/_custom_type_script = "uid://bi4mt0a5arbmu"
 
 [node name="Main" type="Node" unique_id=2090515418]
 script = ExtResource("1_1bvp3")
-
-[node name="Game" type="Node" parent="." unique_id=348253523]
-script = ExtResource("2_lquwl")
-
-[node name="Opening" parent="." unique_id=239733463 instance=ExtResource("3_7mycd")]
-
-[node name="MainMenu" parent="." unique_id=673298634 instance=ExtResource("4_272bh")]
-visible = false
-
-[connection signal="finished" from="Opening" to="." method="_on_opening_finished"]
+CONSTANTS = SubResource("Resource_efxa6")

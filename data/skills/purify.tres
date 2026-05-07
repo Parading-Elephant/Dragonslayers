@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=5 format=3 uid="uid://bonysfashests"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://bonysfashests"]
 
 [ext_resource type="Resource" uid="uid://bi2amwobmvbgv" path="res://data/effects/purify0.tres" id="1_a8s85"]
 [ext_resource type="Texture2D" uid="uid://b8rn1ou13dwr5" path="res://img/icons/skills/heal.png" id="1_cxxtf"]
@@ -8,23 +8,9 @@
 [resource]
 script = ExtResource("2_lpeo0")
 c_name = "Purify"
-id = ""
+id = "purify"
 description = "One ally: Remove buffs, debuffs, and status ailments"
-is_basic_attack = false
 icon = ExtResource("1_cxxtf")
-ignores_cant_act = false
-cost_type = 0
 cost_value = 9
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
 targeting_type = 3
 effects = Array[ExtResource("1_jjgx8")]([ExtResource("1_a8s85")])
-can_target_dead = false
-skips_effects_on_miss = false
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

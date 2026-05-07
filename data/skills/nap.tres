@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="SkillData" load_steps=7 format=3 uid="uid://dumrytsmh4h6u"]
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://dumrytsmh4h6u"]
 
 [ext_resource type="Resource" uid="uid://dwd57lrn27isf" path="res://data/effects/nap0.tres" id="1_8vs1a"]
 [ext_resource type="Texture2D" uid="uid://b8rn1ou13dwr5" path="res://img/icons/skills/heal.png" id="1_fqm30"]
@@ -10,25 +10,12 @@
 [resource]
 script = ExtResource("2_e6r23")
 c_name = "Nap"
-id = ""
+id = "nap"
 description = "One ally: Full heal, cure ailments, Sleep (3 turns)
 [HIT: 200%]
 "
-is_basic_attack = false
 icon = ExtResource("1_fqm30")
-ignores_cant_act = false
-cost_type = 0
 cost_value = 10
-required_state = ""
-speed_multiplier = 1.0
-priority = 0
 targeting_type = 3
 effects = Array[ExtResource("1_ud2cj")]([ExtResource("1_8vs1a"), ExtResource("2_gb0ej"), ExtResource("3_b66pj")])
-can_target_dead = false
 skips_effects_on_miss = true
-skip_effect_n_on_miss = Array[bool]([false, true, true, true, true, true, true, true])
-selects_random_effect = false
-element = 0
-damage_type = 0
-notes = ""
-music_override = ""

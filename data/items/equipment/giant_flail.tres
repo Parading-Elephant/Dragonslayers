@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="EquipmentData" format=3 uid="uid://btkb6wrv4cw8"]
+
+[ext_resource type="Script" uid="uid://dmmxl4e70hydq" path="res://data/resource_bases/skill_data.gd" id="1_ewgdv"]
+[ext_resource type="Resource" uid="uid://41auwwe4p7tj" path="res://data/skills/attack_all.tres" id="1_sxuj8"]
+[ext_resource type="Script" uid="uid://d02bvqjfj2bne" path="res://data/resource_bases/state_data.gd" id="3_rp6qg"]
+[ext_resource type="Texture2D" uid="uid://dh22k0gq6dr4s" path="res://img/icons/items/club.png" id="3_sxuj8"]
+[ext_resource type="Script" uid="uid://b3pymbe8nl8yo" path="res://data/resource_bases/equipment_data.gd" id="4_i0nrf"]
+
+[resource]
+script = ExtResource("4_i0nrf")
+type = 1
+w_class = 3
+replaces_basic_attack = true
+custom_basic_attack = ExtResource("1_sxuj8")
+patk_e = 15
+spd_e = -15
+c_name = "Giant Flail"
+description = "P.ATK +15, SPD -15
+
+SPECIAL: Basic attack hits all enemies"
+icon = ExtResource("3_sxuj8")
+metadata/_custom_type_script = "uid://b3pymbe8nl8yo"

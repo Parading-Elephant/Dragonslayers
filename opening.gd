@@ -12,13 +12,13 @@ func _ready():
 func _process(delta):
 	pass
 
-func _open_main_menu():
-	AlParty.open_title_screen()
+#func _open_main_menu():
+	#AlParty.open_title_screen()
 
 func _on_gui_input(event):
 	if(Input.is_action_just_pressed("ui_accept") || Input.is_action_just_pressed("ui_cancel") ||
 		Input.is_action_just_pressed("ui_skip")):
-			_open_main_menu()
+			finished.emit()
 
 
 func _on_animation_player_animation_finished(_anim_name):
